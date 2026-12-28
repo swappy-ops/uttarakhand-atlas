@@ -20,6 +20,29 @@ BLANK = {k: [[b["id"], b["name"], b["district"], b["category"]] for b in D["data
 HQ = [[d["hq_settlement"], float(d["hq_lat"]), float(d["hq_lon"]), d["district"], d["district_code"]]
       for d in D["districts"]]
 
+# Accommodation is not in visual-data.json (that pipeline predates it), so read it
+# straight from the dataset and append it as a fifth layer.
+order.append("accommodation")
+labels["accommodation"] = "Accommodation"
+colors["accommodation"] = "#0C7C90"
+_ACC = os.path.join(ROOT, "research", "accommodation", "accommodation.csv")
+if os.path.exists(_ACC):
+    import csv as _csv
+    with open(_ACC, encoding="utf-8", newline="") as f:
+        _acc_rows = list(_csv.DictReader(f))
+    _di = order.index("accommodation")
+    BLANK["accommodation"] = []
+    for r in _acc_rows:
+        _nm = (r.get("name") or "").strip() or "(unnamed OSM element)"
+        _lat, _lon = (r.get("lat") or "").strip(), (r.get("lon") or "").strip()
+        _d = r.get("district", "") or ""
+        _t = r.get("accommodation_type", "") or ""
+        if _lat and _lon:
+            P.append([r["accommodation_id"], _nm, _d, _t, float(_lat), float(_lon), _di])
+        else:
+            # no coordinate anywhere: listed as a deliberate blank, never faked
+            BLANK["accommodation"].append([r["accommodation_id"], _nm, _d, _t])
+
 payload = json.dumps({"P": P, "BLANK": BLANK, "HQ": HQ,
                       "labels": labels, "colors": colors, "order": order,
                       "bbox": D["bbox"]}, ensure_ascii=False, separators=(",", ":"))
