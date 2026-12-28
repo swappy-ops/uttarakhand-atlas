@@ -15,4 +15,44 @@ ACT-RPR-CAMP-001,ACT-RPR-CAMP-002,activities,cross-region id allocation collisio
 ACT-RPR-LAND-001,ACT-RPR-LAND-004,activities,cross-region id allocation collision: two agents both numbered Pauri/Rudraprayag from 001,re-keyed garhwal row to ACT-RPR-LAND-004,2026-12-28
 ACT-RPR-WATER-001,ACT-RPR-WATER-003,activities,cross-region id allocation collision: two agents both numbered Pauri/Rudraprayag from 001,re-keyed garhwal row to ACT-RPR-WATER-003,2026-12-28
 FAC-011,PA-CR-003,wildlife,same physical place recorded on two layers: Sitabani Eco Tourism Zone (facility) and Sitabani Conservation Reserve (protected area),"kept on both layers pending render decision; eco-tourism zone is the visitor facility, CR is the legal designation",2026-12-28
-FAC-011,SF-SITABANI-001,wildlife,"same physical place on two wildlife layers: facility record FAC-011 'Sitabani Eco Tourism Zone' and safari-zone record SF-SITABANI-001 'Sitabani Eco-tourism Zone' (zone of PA-CR-003) are one entity; normalised name containment 1.0","kept on two layers pending render decision; complements the existing FAC-011/PA-CR-003 entry - the safari layer also carries the Sitabani zone; ACT-NAI-SAFARI-006 activity row is structural (one row per safari zone) and not logged",2026-12-28
+FAC-011,SF-SITABANI-001,wildlife,same physical place on two wildlife layers: facility record FAC-011 'Sitabani Eco Tourism Zone' and safari-zone record SF-SITABANI-001 'Sitabani Eco-tourism Zone' (zone of PA-CR-003) are one entity; normalised name containment 1.0,kept on two layers pending render decision; complements the existing FAC-011/PA-CR-003 entry - the safari layer also carries the Sitabani zone; ACT-NAI-SAFARI-006 activity row is structural (one row per safari zone) and not logged,2026-12-28
+ACC-U-*,Gable Cottage Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-ALM-001,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Ganga Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-ALM-021,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Jungal House Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-ALM-022,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Nature Valley Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-ALM-094,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Dev Bhoomi Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-BGS-027,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Bhavishya View Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-CHM-053,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Bisht Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-CHM-056,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Buransh Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-CHM-058,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Danu Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-CHM-061,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Kuari Pass Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-CHM-095,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Negi Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-CHM-111,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Rudra Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-CHM-123,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Trishuli Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-CHM-013,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Sukoon Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-DD-188,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Atithi Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-NAI-110,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Atithi Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-NAI-110,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Blue Magpie Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-NAI-068,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Heal Farm Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-NAI-102,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,House of Hive Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-NAI-001,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Hriday Bhoomi Luxury Cottages and Villa in Jim Corbett,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-NAI-002,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Joshi Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-NAI-162,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Khushi Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-NAI-171,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Krishnaya Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-NAI-003,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Neelkanth Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-NAI-202,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Prashant Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-NAI-036,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Rudraksh Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-NAI-038,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Woodburry Mansion Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-NAI-004,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Bisht Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-PAU-034,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Bisht Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-PAU-034,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Bisht Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-PAU-034,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Bisht Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-PAU-034,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Dhyani Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-PAU-106,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Ganga Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-PAU-036,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Garhdesh Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-PAU-115,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Himalaya Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-PAU-041,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Krishna Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-PAU-045,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Nature Village Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-PAU-001,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Om Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-PAU-011,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Pahadi Villa Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-PAU-161,skipped - not duplicated into accommodation.csv,2026-12-29
+ACC-U-*,Shaurya Homestay,accommodation,Uttarastays catalogue vs OSM accommodation: already present as ACC-U-PAU-181,skipped - not duplicated into accommodation.csv,2026-12-29
