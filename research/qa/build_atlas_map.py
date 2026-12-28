@@ -32,18 +32,34 @@ if os.path.exists(_ACC):
         _acc_rows = list(_csv.DictReader(f))
     _di = order.index("accommodation")
     BLANK["accommodation"] = []
+    DET = {}
     for r in _acc_rows:
         _nm = (r.get("name") or "").strip() or "(unnamed OSM element)"
         _lat, _lon = (r.get("lat") or "").strip(), (r.get("lon") or "").strip()
         _d = r.get("district", "") or ""
         _t = r.get("accommodation_type", "") or ""
+        # listing detail, keyed by id so the P tuple shape stays unchanged
+        DET[r["accommodation_id"]] = {
+            "type": _t,
+            "phone": (r.get("phone") or "").strip(),
+            "price": (r.get("price_inr") or "").strip(),
+            "rating": (r.get("rating") or "").strip(),
+            "rc": (r.get("rating_count") or "").strip(),
+            "am": (r.get("amenities") or "").strip(),
+            "addr": (r.get("address") or "").strip(),
+            "pin": (r.get("pincode") or "").strip(),
+            "settle": (r.get("settlement") or "").strip(),
+            "status": (r.get("registration_status") or "").strip(),
+            "conf": (r.get("confidence") or "").strip(),
+            "prec": (r.get("coordinates_precision") or "").strip(),
+        }
         if _lat and _lon:
             P.append([r["accommodation_id"], _nm, _d, _t, float(_lat), float(_lon), _di])
         else:
             # no coordinate anywhere: listed as a deliberate blank, never faked
             BLANK["accommodation"].append([r["accommodation_id"], _nm, _d, _t])
 
-payload = json.dumps({"P": P, "BLANK": BLANK, "HQ": HQ,
+payload = json.dumps({"P": P, "BLANK": BLANK, "HQ": HQ, "D": DET,
                       "labels": labels, "colors": colors, "order": order,
                       "bbox": D["bbox"]}, ensure_ascii=False, separators=(",", ":"))
 
@@ -82,8 +98,26 @@ svg.dragging{cursor:grabbing}
 #zoom button:hover{background:#e2e8f0}
 #detail{position:absolute;left:12px;bottom:12px;max-width:340px;background:#fff;border:1px solid #cbd5e1;
  border-radius:8px;padding:10px 12px;font-size:12.5px;box-shadow:0 2px 10px #0001;display:none;z-index:4}
-#detail h3{margin:0 0 5px;font-size:13px;color:#0f172a}
+#detail h3{margin:0 0 5px;font-size:15px;color:#0f172a;font-weight:600}
 #detail button{float:right;border:none;background:none;cursor:pointer;color:#64748b;font-size:15px}
+#detail .pid{font:11px ui-monospace,Consolas,monospace;color:#94a3b8;margin-bottom:6px}
+#detail .badge{display:inline-block;padding:2px 7px;border:1px solid #cbd5e1;background:#f1f5f9;
+ font-size:11px;font-weight:600;color:#475569;border-radius:3px;margin-bottom:2px}
+#detail .kv{display:flex;align-items:baseline;gap:12px;margin-top:8px;flex-wrap:wrap}
+#detail .price{font-size:21px;font-weight:650;color:#0f172a;font-variant-numeric:tabular-nums}
+#detail .price i{font-size:11.5px;font-weight:400;color:#94a3b8;font-style:normal;margin-left:3px}
+#detail .rate{font-size:13px;font-weight:600;color:#0f172a}
+#detail .rate em{font-style:normal;font-weight:400;color:#94a3b8;font-size:11.5px}
+#detail .rate.none{font-weight:400;color:#94a3b8;font-size:12px}
+#detail .call{display:inline-block;margin-top:9px;padding:7px 11px;background:#0f172a;color:#f8fafc;
+ text-decoration:none;font-size:13px;font-weight:600;border-radius:3px}
+#detail .call:hover{background:#000}
+#detail .addr{margin-top:8px;font-size:12.5px;line-height:1.45;color:#475569}
+#detail .addr.sub{margin-top:2px;color:#94a3b8;font-size:12px}
+#detail .chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:9px}
+#detail .chips span{font-size:11px;padding:2px 7px;background:#f1f5f9;border:1px solid #e2e8f0;
+ color:#475569;border-radius:3px}
+#detail .meta{margin-top:10px;font-size:12.5px;line-height:1.5;color:#64748b}
 .sec{margin-bottom:15px}
 .sec h2{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:#64748b;margin:0 0 7px}
 .stat{display:flex;justify-content:space-between;align-items:center;padding:5px 8px;border-radius:6px;background:#f1f5f9;margin-bottom:4px;font-size:13px}
@@ -203,10 +237,33 @@ function showTip(e,p){
 function hideTip(){tip.style.display='none'}
 function showDetail(p){
  const k=DATA.order[p[6]];
- document.getElementById('detail').innerHTML='<button id="closeD">&times;</button><h3>'+esc(p[0])+'</h3>'+
-  '<div style="color:#334155">'+esc(p[1])+'</div><div style="margin-top:5px;color:#64748b">'+
-  'Dataset: '+DATA.labels[k]+'<br>District: '+esc(p[2])+'<br>Category: '+esc(p[3])+
-  '<br>Coords: '+p[4]+', '+p[5]+'</div>';
+ const det=(DATA.D||{})[p[0]];
+ let h='<button id="closeD">&times;</button><h3>'+esc(p[1])+'</h3><div class="pid">'+esc(p[0])+'</div>';
+ if(det){
+  /* same listing card as the coverage sheet: price, rating, call, address, amenities */
+  const price=parseInt(det.price||'0',10), rt=parseFloat(det.rating||'0');
+  h+='<div class="badge">'+esc(det.type||'accommodation')+'</div>';
+  h+='<div class="kv">';
+  if(price) h+='<span class="price">&#8377;'+price.toLocaleString('en-IN')+'<i>/night</i></span>';
+  if(rt>0) h+='<span class="rate">&#9733; '+rt.toFixed(1)+(det.rc&&det.rc!=='0'?' <em>'+det.rc+' reviews</em>':'')+'</span>';
+  else if(det.rc==='0') h+='<span class="rate none">no reviews yet</span>';
+  h+='</div>';
+  if(det.phone){ const tel=String(det.phone).replace(/[^\d+]/g,''); h+='<a class="call" href="tel:'+tel+'">&#9742; '+esc(det.phone)+'</a>'; }
+  const where=[det.settle, p[2]].filter(Boolean);
+  /* literal · / — inside esc(), never HTML entities: esc() turns & into &amp;
+     and the browser then prints "&middot;" as text */
+  if(det.addr||det.pin||where.length)
+    h+='<div class="addr">'+esc([det.addr,det.pin].filter(Boolean).join(' · ')||where.join(' · '))+'</div>';
+  if(det.settle&&p[2]&&det.settle!==p[2]) h+='<div class="addr sub">'+esc(det.settle)+' · '+esc(p[2])+'</div>';
+  if(det.am){ const chips=det.am.split(';').map(s=>s.trim()).filter(Boolean).slice(0,12);
+    if(chips.length) h+='<div class="chips">'+chips.map(c=>'<span>'+esc(c)+'</span>').join('')+'</div>'; }
+  h+='<div class="meta">Dataset: '+DATA.labels[k]+'<br>Registration: '+esc(det.status||'—')+
+     '<br>Confidence: '+esc(det.conf||'—')+'<br>Coords: '+p[4]+', '+p[5]+'</div>';
+ } else {
+  h+='<div class="meta">Dataset: '+DATA.labels[k]+'<br>District: '+esc(p[2])+
+     '<br>Category: '+esc(p[3])+'<br>Coords: '+p[4]+', '+p[5]+'</div>';
+ }
+ document.getElementById('detail').innerHTML=h;
  document.getElementById('detail').style.display='block';
  document.getElementById('closeD').onclick=()=>document.getElementById('detail').style.display='none';
 }
