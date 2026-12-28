@@ -103,6 +103,26 @@ h2 .hint{font:400 11px/1.3 var(--sans); color:var(--ink-3); font-weight:400}
 .lyr .nm{font:400 13.5px/1.3 var(--sans)}
 .lyr .ct{font:400 11.5px/1.3 var(--mono); color:var(--ink-3); font-variant-numeric:tabular-nums}
 .lyr input:focus-visible + .dot{outline:2px solid var(--ink); outline-offset:2px}
+/* accommodation sub-group swatches: shape carries the type, colour does not */
+.sw-shape{width:14px; height:14px; display:inline-block; flex:none; position:relative}
+.sw-shape.homestay{background:#0C7C90; border-radius:50%; box-shadow:0 0 0 1.5px var(--paper),0 0 0 2.5px #0C7C90}
+.sw-shape.hotel{background:#0C7C90; box-shadow:0 0 0 1.5px var(--paper),0 0 0 2.5px #0C7C90}
+.sw-shape.hostel{width:0; height:0; background:transparent; border-left:7px solid transparent;
+  border-right:7px solid transparent; border-bottom:13px solid #0C7C90; margin:0 1px}
+.sw-shape.other{background:#8FA6AC; border-radius:50%; box-shadow:0 0 0 1.5px var(--paper),0 0 0 2.5px #8FA6AC}
+/* map markers: divIcon gives square/triangle, which circleMarker cannot */
+.acc-mark{display:block; box-sizing:border-box}
+.acc-mark.homestay{width:11px; height:11px; border-radius:50%; background:#0C7C90;
+  border:1.5px solid #fff; box-shadow:0 0 0 .5px rgba(23,35,29,.55)}
+.acc-mark.hotel{width:11px; height:11px; background:#0C7C90;
+  border:1.5px solid #fff; box-shadow:0 0 0 .5px rgba(23,35,29,.55)}
+.acc-mark.hostel{width:0; height:0; background:transparent; border-left:6.5px solid transparent;
+  border-right:6.5px solid transparent; border-bottom:12px solid #0C7C90;
+  filter:drop-shadow(0 0 .5px rgba(23,35,29,.7))}
+.acc-mark.other{width:10px; height:10px; border-radius:50%; background:#8FA6AC;
+  border:1.5px solid #fff; box-shadow:0 0 0 .5px rgba(23,35,29,.55)}
+#accgrp .lyr{grid-template-columns:16px 16px 1fr auto}
+.acc-icon{display:flex; align-items:center; justify-content:center; background:transparent; border:0}
 
 /* ---------- controls ---------- */
 .controls{display:flex; flex-direction:column; gap:7px}
@@ -116,15 +136,8 @@ input[type=search]::placeholder{color:var(--ink-3)}
 .toggle input{accent-color:var(--gap); width:14px; height:14px; cursor:pointer}
 .shown{font:400 11.5px/1.4 var(--mono); color:var(--ink-3); min-height:16px}
 /* accommodation sub-filter: lets homestays be isolated from the flat layer */
-.types{display:flex; flex-wrap:wrap; gap:5px; margin-top:4px}
-.types button{
-  font:500 11.5px/1 var(--sans); padding:5px 9px; cursor:pointer;
-  background:var(--paper-hi); color:var(--ink-2);
-  border:1px solid var(--rule); border-radius:2px;
-}
-.types button:hover{border-color:var(--ink-3); color:var(--ink)}
-.types button[aria-pressed="true"]{background:var(--ink); color:var(--paper); border-color:var(--ink)}
-.types button:focus-visible{outline:2px solid var(--ink); outline-offset:1px}
+.note2{font:400 11.5px/1.5 var(--sans); color:var(--ink-3); margin:7px 0 0}
+.note2 b{color:var(--ink-2); font-size:12px}
 /* click-to-fly result list: without this you can search but never reach a record */
 .results{margin-top:9px; max-height:270px; overflow-y:auto; border-top:1px solid var(--rule-hi)}
 .results .hit{
@@ -300,6 +313,12 @@ tr.total td.dist{font-weight:600}
     </section>
 
     <section>
+      <h2>Accommodation <span class="hint">hotel · hostel · homestay</span></h2>
+      <div class="layers" id="accgrp"></div>
+      <p class="note2">Shape identifies the type: <b>&#9679;</b> homestay <b>&#9632;</b> hotel <b>&#9650;</b> hostel. One shared colour keeps accommodation visually apart from the other layers.</p>
+    </section>
+
+    <section>
       <h2>Symbol index</h2>
       <div class="layers" id="layers"></div>
     </section>
@@ -320,7 +339,6 @@ tr.total td.dist{font-weight:600}
         <select id="status"><option value="">Every status</option></select>
         <label class="toggle"><input type="checkbox" id="onlyApprox"> Show only what is not located</label>
         <div class="shown" id="shown"></div>
-        <div class="types" id="types" hidden></div>
         <div class="results" id="results"></div>
       </div>
     </section>
@@ -445,7 +463,7 @@ function popup(f){
 
 function passes(f){
   if(!layersOn[f.ds]) return false;
-  if(typeFilter && f.ds === 'accommodation' && (f.type||'') !== typeFilter) return false;
+  if(f.ds === 'accommodation' && !accOn[f.grp || 'other']) return false;
   var q = el('q').value.trim().toLowerCase();
   if(q){
     var hay = (f.id+' '+f.name+' '+(f.district||'')+' '+(f.sub||'')).toLowerCase();
@@ -470,6 +488,16 @@ function draw(){
       m = L.circleMarker([f.lat, f.lon], {
         radius:10, color:GAP, weight:2, dashArray:'3 3', fillColor:c, fillOpacity:.14,
         className:'m-gap-dot', _fid:f.id
+      });
+    } else if(f.ds === 'accommodation'){
+      /* circleMarker can only draw circles: divIcon gives square (hotel) and
+         triangle (hostel) so the three types are distinguishable at 11px */
+      m = L.marker([f.lat, f.lon], {
+        keyboard:false, _fid:f.id,
+        icon: L.divIcon({
+          className:'acc-icon', iconSize:[14,14], iconAnchor:[7,7],
+          html:'<span class="acc-mark '+(f.grp||'other')+'"></span>'
+        })
       });
     } else {
       m = L.circleMarker([f.lat, f.lon], {
@@ -561,25 +589,23 @@ var st = el('status');
   el(id).addEventListener('input', function(){ draw(); renderResults(); });
 });
 
-/* ---------- accommodation type sub-filter ---------- */
-var typeFilter = '';
-function renderTypes(){
-  var box = el('types');
-  var types = [...new Set(F.filter(function(f){ return f.ds==='accommodation'; })
-                          .map(function(f){ return f.type; }).filter(Boolean))].sort();
-  if(!types.length){ box.hidden = true; return; }
-  box.hidden = false;
-  var counts = {};
-  F.forEach(function(f){ if(f.ds==='accommodation' && f.type) counts[f.type] = (counts[f.type]||0)+1; });
-  var all = [['', 'All ' + F.filter(function(f){return f.ds==='accommodation';}).length]]
-            .concat(types.map(function(t){ return [t, t.replace(/_/g,' ') + ' ' + counts[t]]; }));
-  box.innerHTML = all.map(function(t){
-    return '<button type="button" data-t="'+esc(t[0])+'" aria-pressed="'+(typeFilter===t[0])+'">'+esc(t[1])+'</button>';
+/* ---------- accommodation sub-group toggles ---------- */
+var accOn = {homestay:true, hotel:true, hostel:true, other:true};
+var ACC_LABEL = {homestay:'Homestay', hotel:'Hotel', hostel:'Hostel', other:'Other accommodation'};
+function renderAcc(){
+  var box = el('accgrp');
+  var counts = {homestay:0, hotel:0, hostel:0, other:0};
+  F.forEach(function(f){ if(f.ds === 'accommodation') counts[f.grp || 'other']++; });
+  box.innerHTML = ['homestay','hotel','hostel','other'].map(function(g){
+    return '<label class="lyr"><input type="checkbox" data-g="'+g+'"'+(accOn[g]?' checked':'')+'>' +
+           '<span class="sw-shape '+g+'"></span>' +
+           '<span class="nm">'+ACC_LABEL[g]+'</span>' +
+           '<span class="ct">'+counts[g]+'</span></label>';
   }).join('');
-  box.querySelectorAll('button').forEach(function(b){
-    b.addEventListener('click', function(){
-      typeFilter = (typeFilter === b.dataset.t) ? '' : b.dataset.t;
-      renderTypes(); draw(); renderResults();
+  box.querySelectorAll('input[data-g]').forEach(function(cb){
+    cb.addEventListener('change', function(){
+      accOn[cb.dataset.g] = cb.checked;
+      draw(); renderResults();
     });
   });
 }
@@ -630,7 +656,7 @@ document.addEventListener('keydown', function(e){
   var open = document.querySelector('.leaflet-popup-close-button');
   if(open){ open.click(); e.stopPropagation(); }
 });
-map.whenReady(function(){ setTimeout(function(){ draw(); renderTypes(); renderResults(); }, 60); });
+map.whenReady(function(){ setTimeout(function(){ draw(); renderAcc(); renderResults(); }, 60); });
 })();
 </script>
 </body>

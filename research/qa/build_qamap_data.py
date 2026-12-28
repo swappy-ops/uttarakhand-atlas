@@ -85,18 +85,23 @@ for r in load('events/master.csv'):
          'status': r.get('event_status',''), 'conf': r.get('confidence',''),
          'prec': '', 'venue': r.get('venue',''), 'settle': r.get('settlement','')}, 'events')
 
-# --- accommodation (homestays / hotels / guest houses ...) ---
-# 8 homestays carry no coordinate anywhere: they fall through to the district
-# centroid and render as approximate, so the homestay gap stays visible.
+# --- accommodation (homestays / hotels / hostels ...) ---
+# Grouped for the map: homestay / hotel / hostel are shown as distinct shapes in
+# one shared teal so accommodation reads as a single group apart from the other
+# layers; the remaining types (guest_house, chalet, apartment, motel) collapse
+# into 'other' rather than being hidden.
+ACC_GRP = {'homestay': 'homestay', 'hotel': 'hotel', 'hostel': 'hostel'}
 for r in load('accommodation/accommodation.csv'):
     nm = (r.get('name') or '').strip() or '(unnamed OSM element)'
+    _t = (r.get('accommodation_type') or '').strip()
     add('accommodation', r.get('accommodation_id', ''), nm,
         num(r.get('lat')), num(r.get('lon')), r.get('district'),
-        {'label': nm, 'sub': r.get('accommodation_type', ''),
+        {'label': nm, 'sub': _t,
          'status': r.get('registration_status', '') or 'not verified',
          'conf': r.get('confidence', ''), 'prec': r.get('coordinates_precision', ''),
          'auth': r.get('registration_evidence', ''),
-         'type': r.get('accommodation_type', ''),
+         'type': _t,
+         'grp': ACC_GRP.get(_t, 'other'),
          # structured detail so the popup can render a real listing card
          'phone': (r.get('phone') or '').strip(),
          'price': (r.get('price_inr') or '').strip(),
