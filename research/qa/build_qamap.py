@@ -115,6 +115,29 @@ input[type=search]::placeholder{color:var(--ink-3)}
 .toggle{display:flex; align-items:center; gap:8px; font:400 13px/1.3 var(--sans); color:var(--ink-2); cursor:pointer; padding-top:2px}
 .toggle input{accent-color:var(--gap); width:14px; height:14px; cursor:pointer}
 .shown{font:400 11.5px/1.4 var(--mono); color:var(--ink-3); min-height:16px}
+/* accommodation sub-filter: lets homestays be isolated from the flat layer */
+.types{display:flex; flex-wrap:wrap; gap:5px; margin-top:4px}
+.types button{
+  font:500 11.5px/1 var(--sans); padding:5px 9px; cursor:pointer;
+  background:var(--paper-hi); color:var(--ink-2);
+  border:1px solid var(--rule); border-radius:2px;
+}
+.types button:hover{border-color:var(--ink-3); color:var(--ink)}
+.types button[aria-pressed="true"]{background:var(--ink); color:var(--paper); border-color:var(--ink)}
+.types button:focus-visible{outline:2px solid var(--ink); outline-offset:1px}
+/* click-to-fly result list: without this you can search but never reach a record */
+.results{margin-top:9px; max-height:270px; overflow-y:auto; border-top:1px solid var(--rule-hi)}
+.results .hit{
+  display:block; width:100%; text-align:left; cursor:pointer;
+  background:none; border:0; border-bottom:1px solid var(--rule-hi);
+  padding:7px 4px; font:400 12.5px/1.35 var(--sans); color:var(--ink);
+}
+.results .hit:hover,.results .hit:focus-visible{background:var(--paper-hi); outline:none}
+.results .hit:focus-visible{box-shadow:inset 0 0 0 2px var(--ink)}
+.results .hit b{font-weight:600; display:block}
+.results .hit span{color:var(--ink-3); font:400 11px/1.4 var(--mono)}
+.results .more{padding:7px 4px; font:400 11.5px/1.4 var(--sans); color:var(--ink-3)}
+.results .empty{padding:8px 4px; font:400 12px/1.4 var(--sans); color:var(--ink-3)}
 
 /* ---------- district index ---------- */
 table{border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums}
@@ -197,6 +220,24 @@ tr.total td.dist{font-weight:600}
 .pop h3{font:500 17px/1.24 var(--serif); margin:0 0 3px; letter-spacing:-.01em}
 .pop .pid{font:400 11px/1.4 var(--mono); color:var(--ink-3); letter-spacing:.02em}
 .pop dl{display:grid; grid-template-columns:auto 1fr; gap:3px 12px; margin:11px 0 0; font-size:12.5px}
+/* accommodation listing card */
+.pop .badge{display:inline-block; margin-top:5px; padding:2px 8px; border:1px solid var(--rule);
+  background:var(--paper-hi); font:500 11px/1.5 var(--sans); color:var(--ink-2); border-radius:2px}
+.pop .kv{display:flex; align-items:baseline; gap:12px; margin-top:9px; flex-wrap:wrap}
+.pop .price{font:500 21px/1 var(--serif); color:var(--ink); font-variant-numeric:tabular-nums}
+.pop .price i{font:400 11.5px/1 var(--sans); color:var(--ink-3); font-style:normal; margin-left:3px}
+.pop .rate{font:500 13px/1 var(--sans); color:var(--ink)}
+.pop .rate em{font-style:normal; font-weight:400; color:var(--ink-3); font-size:11.5px}
+.pop .rate.none{color:var(--ink-3); font-weight:400; font-size:12px}
+.pop .call{display:inline-block; margin-top:9px; padding:7px 11px; background:var(--ink); color:var(--paper);
+  text-decoration:none; font:500 13px/1 var(--sans); border-radius:2px}
+.pop .call:hover{background:#000}
+.pop .call:focus-visible{outline:2px solid var(--ink); outline-offset:2px}
+.pop .addr{margin-top:8px; font:400 12.5px/1.45 var(--sans); color:var(--ink-2)}
+.pop .addr.sub{margin-top:2px; color:var(--ink-3); font-size:12px}
+.pop .chips{display:flex; flex-wrap:wrap; gap:4px; margin-top:9px}
+.pop .chips span{font:400 11px/1.5 var(--sans); padding:2px 7px; background:var(--paper-hi);
+  border:1px solid var(--rule-hi); color:var(--ink-2); border-radius:2px}
 .pop dt{color:var(--ink-3); font-size:11.5px}
 .pop dd{margin:0; color:var(--ink)}
 .pop .flag{
@@ -279,6 +320,8 @@ tr.total td.dist{font-weight:600}
         <select id="status"><option value="">Every status</option></select>
         <label class="toggle"><input type="checkbox" id="onlyApprox"> Show only what is not located</label>
         <div class="shown" id="shown"></div>
+        <div class="types" id="types" hidden></div>
+        <div class="results" id="results"></div>
       </div>
     </section>
 
@@ -347,8 +390,42 @@ var layersOn = {};
 Object.keys(COLORS).forEach(function(k){ layersOn[k] = true; });
 
 function popup(f){
-  var h = '<div class="pop"><h3>'+esc(f.name)+'</h3><div class="pid">'+esc(f.id)+'</div><dl>';
+  var h = '<div class="pop"><h3>'+esc(f.name)+'</h3><div class="pid">'+esc(f.id)+'</div>';
   function put(k,v){ if(v) h += '<dt>'+k+'</dt><dd>'+esc(v)+'</dd>'; }
+
+  if(f.ds === 'accommodation'){
+    /* a listing card, not an attribute dump: price, rating, call button, address, amenities */
+    var price = parseInt(f.price||'0',10), rt = parseFloat(f.rating||'0');
+    h += '<div class="badge">'+esc(f.sub || 'accommodation')+'</div>';
+    h += '<div class="kv">';
+    if(price) h += '<span class="price">&#8377;'+price.toLocaleString('en-IN')+'<i>/night</i></span>';
+    if(rt > 0) h += '<span class="rate">&#9733; '+rt.toFixed(1)+(f.rc && f.rc!=='0'?' <em>'+f.rc+' reviews</em>':'')+'</span>';
+    else if(f.rc === '0') h += '<span class="rate none">no reviews yet</span>';
+    h += '</div>';
+    if(f.phone){
+      var tel = String(f.phone).replace(/[^\d+]/g,'');
+      h += '<a class="call" href="tel:'+tel+'">&#9742; '+esc(f.phone)+'</a>';
+    }
+    var where = [f.settle, f.district].filter(Boolean);
+    if(f.addr || f.pin || where.length)
+      h += '<div class="addr">'+esc([f.addr, f.pin].filter(Boolean).join(' · ') || where.join(' · '))+'</div>';
+    if(f.settle && f.district && f.settle !== f.district)
+      h += '<div class="addr sub">'+esc(f.settle)+' &middot; '+esc(f.district)+'</div>';
+    if(f.am){
+      var chips = f.am.split(';').map(function(s){return s.trim();}).filter(Boolean).slice(0,12);
+      if(chips.length) h += '<div class="chips">'+chips.map(function(c){return '<span>'+esc(c)+'</span>';}).join('')+'</div>';
+    }
+    h += '<dl>';
+    put('Registration', f.status);
+    put('Confidence', f.conf);
+    put('Located', f.prec);
+    h += '</dl>';
+    h += f.approx
+      ? '<div class="flag"><b>NOT LOCATED</b>'+esc(f.approx_note)+'</div>'
+      : '<div class="ok">Exact source coordinate'+(f.prec?' &mdash; '+esc(f.prec):'')+'.</div>';
+    return h + '</div>';
+  }
+
   put('District', f.district);
   put('Kind', f.sub);
   put('Status', f.status);
@@ -362,12 +439,13 @@ function popup(f){
   h += '</dl>';
   h += f.approx
     ? '<div class="flag"><b>NOT LOCATED</b>'+esc(f.approx_note)+'</div>'
-    : '<div class="ok">Exact source coordinate'+(f.prec?' — '+esc(f.prec):'')+'.</div>';
+    : '<div class="ok">Exact source coordinate'+(f.prec?' &mdash; '+esc(f.prec):'')+'.</div>';
   return h + '</div>';
 }
 
 function passes(f){
   if(!layersOn[f.ds]) return false;
+  if(typeFilter && f.ds === 'accommodation' && (f.type||'') !== typeFilter) return false;
   var q = el('q').value.trim().toLowerCase();
   if(q){
     var hay = (f.id+' '+f.name+' '+(f.district||'')+' '+(f.sub||'')).toLowerCase();
@@ -391,12 +469,12 @@ function draw(){
     if(f.approx){
       m = L.circleMarker([f.lat, f.lon], {
         radius:10, color:GAP, weight:2, dashArray:'3 3', fillColor:c, fillOpacity:.14,
-        className:'m-gap-dot'
+        className:'m-gap-dot', _fid:f.id
       });
     } else {
       m = L.circleMarker([f.lat, f.lon], {
         radius:6, color:PAPER, weight:1.4, fillColor:c, fillOpacity:.95,
-        className:'m-exact-dot'
+        className:'m-exact-dot', _fid:f.id
       });
     }
     m.bindPopup(popup(f), {maxWidth:320, closeButton:true});
@@ -440,6 +518,10 @@ distKeys.forEach(function(d){
     '<td class="num">'+e+'</td>' +
     '<td class="num '+(a?'gap':'zero')+'">'+(a||'—')+'</td>';
   function go(){
+    /* clicking a district filters to it as well as flying there, so the map
+       and the index agree instead of the index being a one-way jump */
+    el('district').value = d;
+    draw();
     var c = DATA.districts[d];
     if(c && c.lat != null) map.flyTo([c.lat, c.lon], 10, {duration:.85});
   }
@@ -476,8 +558,61 @@ var st = el('status');
   var o = document.createElement('option'); o.value = v; o.textContent = v; st.appendChild(o);
 });
 ['q','district','status','onlyApprox'].forEach(function(id){
-  el(id).addEventListener('input', draw);
+  el(id).addEventListener('input', function(){ draw(); renderResults(); });
 });
+
+/* ---------- accommodation type sub-filter ---------- */
+var typeFilter = '';
+function renderTypes(){
+  var box = el('types');
+  var types = [...new Set(F.filter(function(f){ return f.ds==='accommodation'; })
+                          .map(function(f){ return f.type; }).filter(Boolean))].sort();
+  if(!types.length){ box.hidden = true; return; }
+  box.hidden = false;
+  var counts = {};
+  F.forEach(function(f){ if(f.ds==='accommodation' && f.type) counts[f.type] = (counts[f.type]||0)+1; });
+  var all = [['', 'All ' + F.filter(function(f){return f.ds==='accommodation';}).length]]
+            .concat(types.map(function(t){ return [t, t.replace(/_/g,' ') + ' ' + counts[t]]; }));
+  box.innerHTML = all.map(function(t){
+    return '<button type="button" data-t="'+esc(t[0])+'" aria-pressed="'+(typeFilter===t[0])+'">'+esc(t[1])+'</button>';
+  }).join('');
+  box.querySelectorAll('button').forEach(function(b){
+    b.addEventListener('click', function(){
+      typeFilter = (typeFilter === b.dataset.t) ? '' : b.dataset.t;
+      renderTypes(); draw(); renderResults();
+    });
+  });
+}
+
+/* ---------- click-to-fly search results ---------- */
+function renderResults(){
+  var box = el('results'), q = el('q').value.trim().toLowerCase();
+  if(q.length < 2){ box.innerHTML = ''; return; }
+  var hits = F.filter(function(f){
+    if(!passes(f)) return false;
+    return (f.id+' '+f.name+' '+(f.district||'')+' '+(f.sub||'')+' '+(f.settle||'')).toLowerCase().indexOf(q) !== -1;
+  });
+  if(!hits.length){ box.innerHTML = '<div class="empty">No record matches &ldquo;'+esc(el('q').value.trim())+'&rdquo;.</div>'; return; }
+  var CAP = 40;
+  box.innerHTML = hits.slice(0, CAP).map(function(f, i){
+    return '<button type="button" class="hit" data-i="'+F.indexOf(f)+'"><b>'+esc(f.name)+'</b>' +
+           '<span>'+esc(f.id)+' &middot; '+esc(f.sub||f.ds)+' &middot; '+esc(f.district||'')+'</span></button>';
+  }).join('') + (hits.length > CAP ? '<div class="more">+ '+(hits.length-CAP)+' more &mdash; narrow the search</div>' : '');
+  box.querySelectorAll('.hit').forEach(function(b){
+    b.addEventListener('click', function(){
+      var f = F[+b.dataset.i];
+      if(!f) return;
+      map.flyTo([f.lat, f.lon], Math.max(map.getZoom(), 13), {duration:.7});
+      var layer = groups[f.ds];
+      /* open the popup on the matching marker once the layer has it */
+      setTimeout(function(){
+        layer.eachLayer(function(m){
+          if(m.options && m.options._fid === f.id) m.openPopup();
+        });
+      }, 780);
+    });
+  });
+}
 
 /* ---------- live grid reference ---------- */
 function pad(n, w, dec){ return Number(n).toFixed(dec); }
@@ -495,7 +630,7 @@ document.addEventListener('keydown', function(e){
   var open = document.querySelector('.leaflet-popup-close-button');
   if(open){ open.click(); e.stopPropagation(); }
 });
-map.whenReady(function(){ setTimeout(draw, 60); });
+map.whenReady(function(){ setTimeout(function(){ draw(); renderTypes(); renderResults(); }, 60); });
 })();
 </script>
 </body>

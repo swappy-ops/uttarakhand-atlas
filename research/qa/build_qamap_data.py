@@ -96,7 +96,16 @@ for r in load('accommodation/accommodation.csv'):
          'status': r.get('registration_status', '') or 'not verified',
          'conf': r.get('confidence', ''), 'prec': r.get('coordinates_precision', ''),
          'auth': r.get('registration_evidence', ''),
-         'type': r.get('accommodation_type', '')}, 'accommodation')
+         'type': r.get('accommodation_type', ''),
+         # structured detail so the popup can render a real listing card
+         'phone': (r.get('phone') or '').strip(),
+         'price': (r.get('price_inr') or '').strip(),
+         'rating': (r.get('rating') or '').strip(),
+         'rc': (r.get('rating_count') or '').strip(),
+         'am': (r.get('amenities') or '').strip(),
+         'addr': (r.get('address') or '').strip(),
+         'pin': (r.get('pincode') or '').strip(),
+         'settle': (r.get('settlement') or '').strip()}, 'accommodation')
 
 # --- per-district QA tally ---
 tally = collections.defaultdict(lambda: collections.defaultdict(lambda: [0, 0]))
