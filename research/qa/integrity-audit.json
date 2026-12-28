@@ -1,0 +1,1811 @@
+{
+  "generated": "2026-12-28T16:50:27",
+  "row_counts": {
+    "activities_master": 133,
+    "activities_garhwal": 57,
+    "activities_kumaon": 76,
+    "operators": 29,
+    "pa_master": 21,
+    "pa_terai": 10,
+    "pa_highlands": 11,
+    "facilities": 12,
+    "safari_master": 0,
+    "safari_terai": 21,
+    "events_master": 86,
+    "events_garhwal": 43,
+    "events_kumaon": 43,
+    "events_recurring_g": 16,
+    "events_recurring_k": 33,
+    "events_unconf_g": 23,
+    "events_unconf_k": 40,
+    "districts": 13,
+    "src_register": 214,
+    "dup_records": 17,
+    "missing_coords": 65,
+    "missing_evidence": 129
+  },
+  "issue_counts": {
+    "INFO": 295
+  },
+  "checks_failed": {
+    "coord_precision": 292,
+    "fk_duplicate_register": 1,
+    "source_register": 1,
+    "projection_overlap": 1
+  },
+  "issues": [
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-001",
+      "detail": "activities_master: latitude=30.1380758 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-001",
+      "detail": "activities_master: longitude=78.3921718 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-002",
+      "detail": "activities_master: latitude=30.1334132 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-002",
+      "detail": "activities_master: longitude=78.3315808 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-003",
+      "detail": "activities_master: latitude=30.0702824 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-003",
+      "detail": "activities_master: longitude=78.4502470 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-004",
+      "detail": "activities_master: latitude=30.1296603 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-004",
+      "detail": "activities_master: longitude=78.3221145 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-004",
+      "detail": "activities_master: latitude=30.1086537 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-004",
+      "detail": "activities_master: longitude=78.2916193 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-005",
+      "detail": "activities_master: latitude=30.1086537 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-005",
+      "detail": "activities_master: longitude=78.2916193 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-006",
+      "detail": "activities_master: latitude=30.1086537 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-006",
+      "detail": "activities_master: longitude=78.2916193 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-007",
+      "detail": "activities_master: latitude=30.1086537 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-007",
+      "detail": "activities_master: longitude=78.2916193 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-008",
+      "detail": "activities_master: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-008",
+      "detail": "activities_master: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-009",
+      "detail": "activities_master: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-009",
+      "detail": "activities_master: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-010",
+      "detail": "activities_master: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-010",
+      "detail": "activities_master: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-011",
+      "detail": "activities_master: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-011",
+      "detail": "activities_master: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-012",
+      "detail": "activities_master: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-012",
+      "detail": "activities_master: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-CAMP-001",
+      "detail": "activities_master: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-CAMP-001",
+      "detail": "activities_master: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-CAMP-002",
+      "detail": "activities_master: latitude=30.1535798 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-CAMP-002",
+      "detail": "activities_master: longitude=78.3445983 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-SAFARI-001",
+      "detail": "activities_master: latitude=30.0033358 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-SAFARI-001",
+      "detail": "activities_master: longitude=78.1905608 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-SAFARI-002",
+      "detail": "activities_master: latitude=30.1798057 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-SAFARI-002",
+      "detail": "activities_master: longitude=77.9069695 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-AIR-001",
+      "detail": "activities_master: latitude=30.3442391 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-AIR-001",
+      "detail": "activities_master: longitude=78.1237895 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-AIR-002",
+      "detail": "activities_master: latitude=30.4586313 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-AIR-002",
+      "detail": "activities_master: longitude=78.0228953 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-013",
+      "detail": "activities_master: latitude=30.3786644 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-013",
+      "detail": "activities_master: longitude=78.0631792 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-BIKE-001",
+      "detail": "activities_master: latitude=30.3255646 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-BIKE-001",
+      "detail": "activities_master: longitude=78.0436813 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-BIKE-002",
+      "detail": "activities_master: latitude=30.4569012 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-BIKE-002",
+      "detail": "activities_master: longitude=78.0782906 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-HAR-SAFARI-001",
+      "detail": "activities_master: latitude=29.9764680 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-HAR-SAFARI-001",
+      "detail": "activities_master: longitude=78.2199941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-HAR-WATER-001",
+      "detail": "activities_master: latitude=29.9566381 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-HAR-WATER-001",
+      "detail": "activities_master: longitude=78.1708619 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-001",
+      "detail": "activities_master: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-001",
+      "detail": "activities_master: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-002",
+      "detail": "activities_master: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-002",
+      "detail": "activities_master: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-003",
+      "detail": "activities_master: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-003",
+      "detail": "activities_master: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-004",
+      "detail": "activities_master: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-004",
+      "detail": "activities_master: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-005",
+      "detail": "activities_master: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-005",
+      "detail": "activities_master: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-006",
+      "detail": "activities_master: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-006",
+      "detail": "activities_master: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-007",
+      "detail": "activities_master: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-007",
+      "detail": "activities_master: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-008",
+      "detail": "activities_master: latitude=30.0747051 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-008",
+      "detail": "activities_master: longitude=78.5017856 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-AIR-001",
+      "detail": "activities_master: latitude=30.3761240 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-AIR-001",
+      "detail": "activities_master: longitude=78.4803790 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-LAND-001",
+      "detail": "activities_master: latitude=30.7210725 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-LAND-001",
+      "detail": "activities_master: longitude=78.4334237 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-SNOW-001",
+      "detail": "activities_master: latitude=30.8299004 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-SNOW-001",
+      "detail": "activities_master: longitude=78.5542687 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-WATER-001",
+      "detail": "activities_master: latitude=31.0369099 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-WATER-001",
+      "detail": "activities_master: longitude=78.7506484 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-WATER-002",
+      "detail": "activities_master: latitude=30.7291049 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-WATER-002",
+      "detail": "activities_master: longitude=78.4403495 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-CAMP-001",
+      "detail": "activities_master: latitude=30.8167240 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-CAMP-001",
+      "detail": "activities_master: longitude=78.6037914 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-SNOW-001",
+      "detail": "activities_master: latitude=30.5377872 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-SNOW-001",
+      "detail": "activities_master: longitude=79.5657242 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-SNOW-002",
+      "detail": "activities_master: latitude=30.5377872 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-SNOW-002",
+      "detail": "activities_master: longitude=79.5657242 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-WATER-001",
+      "detail": "activities_master: latitude=30.4087800 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-WATER-001",
+      "detail": "activities_master: longitude=79.3185500 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-LAND-001",
+      "detail": "activities_master: latitude=30.5553074 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-LAND-001",
+      "detail": "activities_master: longitude=79.5622911 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-BIKE-001",
+      "detail": "activities_master: latitude=30.1714075 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-BIKE-001",
+      "detail": "activities_master: longitude=78.8683723 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-LAND-003",
+      "detail": "activities_master: latitude=30.1714075 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-LAND-003",
+      "detail": "activities_master: longitude=78.8683723 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-CAMP-002",
+      "detail": "activities_master: latitude=30.1714075 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-CAMP-002",
+      "detail": "activities_master: longitude=78.8683723 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-WATER-002",
+      "detail": "activities_master: latitude=30.1479882 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-WATER-002",
+      "detail": "activities_master: longitude=78.7759518 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-LAND-004",
+      "detail": "activities_master: latitude=30.1479882 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-LAND-004",
+      "detail": "activities_master: longitude=78.7759518 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-CAMP-002",
+      "detail": "activities_master: latitude=30.3514012 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-CAMP-002",
+      "detail": "activities_master: longitude=79.0426792 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-SNOW-001",
+      "detail": "activities_master: latitude=30.3514012 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-SNOW-001",
+      "detail": "activities_master: longitude=79.0426792 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-LAND-004",
+      "detail": "activities_master: latitude=30.3514012 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-LAND-004",
+      "detail": "activities_master: longitude=79.0426792 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-WATER-003",
+      "detail": "activities_master: latitude=30.2865600 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-WATER-003",
+      "detail": "activities_master: longitude=78.9807200 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-001",
+      "detail": "facilities: lat=30.3892463 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-001",
+      "detail": "facilities: lon=78.0761150 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-002",
+      "detail": "facilities: lat=29.3805542 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-002",
+      "detail": "facilities: lon=79.4689039 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-004",
+      "detail": "facilities: lat=29.2871054 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-004",
+      "detail": "facilities: lon=79.5484132 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-006",
+      "detail": "facilities: lat=29.4193266 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-006",
+      "detail": "facilities: lon=78.9958233 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-009",
+      "detail": "facilities: lat=30.2168620 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-009",
+      "detail": "facilities: lon=78.1354797 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-012",
+      "detail": "facilities: lat=29.2778225 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "FAC-012",
+      "detail": "facilities: lon=79.3209773 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-001",
+      "detail": "events_master: latitude=30.1186950 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-001",
+      "detail": "events_master: longitude=78.3131900 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-002",
+      "detail": "events_master: latitude=30.1157472 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-002",
+      "detail": "events_master: longitude=78.3753645 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-HAR-001",
+      "detail": "events_master: latitude=29.9566381 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-HAR-001",
+      "detail": "events_master: longitude=78.1708619 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-004",
+      "detail": "events_master: latitude=30.1036082 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-004",
+      "detail": "events_master: longitude=78.3048596 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-005",
+      "detail": "events_master: latitude=30.1186950 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-005",
+      "detail": "events_master: longitude=78.3131900 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-006",
+      "detail": "events_master: latitude=30.4569012 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-006",
+      "detail": "events_master: longitude=78.0782906 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-007",
+      "detail": "events_master: latitude=30.3189294 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-007",
+      "detail": "events_master: longitude=78.0306863 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-HAR-002",
+      "detail": "events_master: latitude=29.9566381 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-HAR-002",
+      "detail": "events_master: longitude=78.1708619 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-CHM-003",
+      "detail": "events_master: latitude=30.2889024 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-CHM-003",
+      "detail": "events_master: longitude=79.1570761 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-PAU-003",
+      "detail": "events_master: latitude=30.2231321 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-PAU-003",
+      "detail": "events_master: longitude=78.7899494 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-004",
+      "detail": "events_master: latitude=30.3456100 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-004",
+      "detail": "events_master: longitude=78.3943200 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-UKT-005",
+      "detail": "events_master: latitude=30.9635733 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-UKT-005",
+      "detail": "events_master: longitude=78.6362521 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-010",
+      "detail": "events_master: latitude=30.3245166 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-010",
+      "detail": "events_master: longitude=78.0481160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-015",
+      "detail": "events_master: latitude=30.3099468 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-015",
+      "detail": "events_master: longitude=78.0949147 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-020",
+      "detail": "events_master: latitude=30.1186950 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-020",
+      "detail": "events_master: longitude=78.3131900 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-001",
+      "detail": "events_master: latitude=30.3744500 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-001",
+      "detail": "events_master: longitude=78.4327700 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-002",
+      "detail": "events_master: latitude=30.3744500 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-002",
+      "detail": "events_master: longitude=78.4327700 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-UKT-004",
+      "detail": "events_master: latitude=30.8167240 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-UKT-004",
+      "detail": "events_master: longitude=78.6037914 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-RPR-001",
+      "detail": "events_master: latitude=30.5845118 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-RPR-001",
+      "detail": "events_master: longitude=79.1287714 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-001",
+      "detail": "activities_garhwal: latitude=30.1380758 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-001",
+      "detail": "activities_garhwal: longitude=78.3921718 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-002",
+      "detail": "activities_garhwal: latitude=30.1334132 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-002",
+      "detail": "activities_garhwal: longitude=78.3315808 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-003",
+      "detail": "activities_garhwal: latitude=30.0702824 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-003",
+      "detail": "activities_garhwal: longitude=78.4502470 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-004",
+      "detail": "activities_garhwal: latitude=30.1296603 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-WATER-004",
+      "detail": "activities_garhwal: longitude=78.3221145 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-004",
+      "detail": "activities_garhwal: latitude=30.1086537 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-004",
+      "detail": "activities_garhwal: longitude=78.2916193 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-005",
+      "detail": "activities_garhwal: latitude=30.1086537 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-005",
+      "detail": "activities_garhwal: longitude=78.2916193 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-006",
+      "detail": "activities_garhwal: latitude=30.1086537 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-006",
+      "detail": "activities_garhwal: longitude=78.2916193 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-007",
+      "detail": "activities_garhwal: latitude=30.1086537 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-007",
+      "detail": "activities_garhwal: longitude=78.2916193 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-008",
+      "detail": "activities_garhwal: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-008",
+      "detail": "activities_garhwal: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-009",
+      "detail": "activities_garhwal: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-009",
+      "detail": "activities_garhwal: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-010",
+      "detail": "activities_garhwal: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-010",
+      "detail": "activities_garhwal: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-011",
+      "detail": "activities_garhwal: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-011",
+      "detail": "activities_garhwal: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-012",
+      "detail": "activities_garhwal: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-012",
+      "detail": "activities_garhwal: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-CAMP-001",
+      "detail": "activities_garhwal: latitude=30.4449862 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-CAMP-001",
+      "detail": "activities_garhwal: longitude=78.2029013 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-CAMP-002",
+      "detail": "activities_garhwal: latitude=30.1535798 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-CAMP-002",
+      "detail": "activities_garhwal: longitude=78.3445983 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-SAFARI-001",
+      "detail": "activities_garhwal: latitude=30.0033358 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-SAFARI-001",
+      "detail": "activities_garhwal: longitude=78.1905608 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-SAFARI-002",
+      "detail": "activities_garhwal: latitude=30.1798057 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-SAFARI-002",
+      "detail": "activities_garhwal: longitude=77.9069695 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-AIR-001",
+      "detail": "activities_garhwal: latitude=30.3442391 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-AIR-001",
+      "detail": "activities_garhwal: longitude=78.1237895 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-AIR-002",
+      "detail": "activities_garhwal: latitude=30.4586313 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-AIR-002",
+      "detail": "activities_garhwal: longitude=78.0228953 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-013",
+      "detail": "activities_garhwal: latitude=30.3786644 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-LAND-013",
+      "detail": "activities_garhwal: longitude=78.0631792 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-BIKE-001",
+      "detail": "activities_garhwal: latitude=30.3255646 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-BIKE-001",
+      "detail": "activities_garhwal: longitude=78.0436813 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-BIKE-002",
+      "detail": "activities_garhwal: latitude=30.4569012 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-DD-BIKE-002",
+      "detail": "activities_garhwal: longitude=78.0782906 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-HAR-SAFARI-001",
+      "detail": "activities_garhwal: latitude=29.9764680 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-HAR-SAFARI-001",
+      "detail": "activities_garhwal: longitude=78.2199941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-HAR-WATER-001",
+      "detail": "activities_garhwal: latitude=29.9566381 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-HAR-WATER-001",
+      "detail": "activities_garhwal: longitude=78.1708619 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-001",
+      "detail": "activities_garhwal: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-001",
+      "detail": "activities_garhwal: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-002",
+      "detail": "activities_garhwal: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-002",
+      "detail": "activities_garhwal: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-003",
+      "detail": "activities_garhwal: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-003",
+      "detail": "activities_garhwal: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-004",
+      "detail": "activities_garhwal: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-004",
+      "detail": "activities_garhwal: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-005",
+      "detail": "activities_garhwal: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-005",
+      "detail": "activities_garhwal: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-006",
+      "detail": "activities_garhwal: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-006",
+      "detail": "activities_garhwal: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-007",
+      "detail": "activities_garhwal: latitude=30.3535941 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-007",
+      "detail": "activities_garhwal: longitude=78.4470160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-008",
+      "detail": "activities_garhwal: latitude=30.0747051 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-WATER-008",
+      "detail": "activities_garhwal: longitude=78.5017856 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-AIR-001",
+      "detail": "activities_garhwal: latitude=30.3761240 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-TGH-AIR-001",
+      "detail": "activities_garhwal: longitude=78.4803790 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-LAND-001",
+      "detail": "activities_garhwal: latitude=30.7210725 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-LAND-001",
+      "detail": "activities_garhwal: longitude=78.4334237 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-SNOW-001",
+      "detail": "activities_garhwal: latitude=30.8299004 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-SNOW-001",
+      "detail": "activities_garhwal: longitude=78.5542687 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-WATER-001",
+      "detail": "activities_garhwal: latitude=31.0369099 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-WATER-001",
+      "detail": "activities_garhwal: longitude=78.7506484 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-WATER-002",
+      "detail": "activities_garhwal: latitude=30.7291049 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-WATER-002",
+      "detail": "activities_garhwal: longitude=78.4403495 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-CAMP-001",
+      "detail": "activities_garhwal: latitude=30.8167240 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-UKT-CAMP-001",
+      "detail": "activities_garhwal: longitude=78.6037914 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-SNOW-001",
+      "detail": "activities_garhwal: latitude=30.5377872 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-SNOW-001",
+      "detail": "activities_garhwal: longitude=79.5657242 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-SNOW-002",
+      "detail": "activities_garhwal: latitude=30.5377872 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-SNOW-002",
+      "detail": "activities_garhwal: longitude=79.5657242 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-WATER-001",
+      "detail": "activities_garhwal: latitude=30.4087800 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-WATER-001",
+      "detail": "activities_garhwal: longitude=79.3185500 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-LAND-001",
+      "detail": "activities_garhwal: latitude=30.5553074 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-CHM-LAND-001",
+      "detail": "activities_garhwal: longitude=79.5622911 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-BIKE-001",
+      "detail": "activities_garhwal: latitude=30.1714075 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-BIKE-001",
+      "detail": "activities_garhwal: longitude=78.8683723 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-LAND-003",
+      "detail": "activities_garhwal: latitude=30.1714075 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-LAND-003",
+      "detail": "activities_garhwal: longitude=78.8683723 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-CAMP-002",
+      "detail": "activities_garhwal: latitude=30.1714075 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-CAMP-002",
+      "detail": "activities_garhwal: longitude=78.8683723 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-WATER-002",
+      "detail": "activities_garhwal: latitude=30.1479882 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-WATER-002",
+      "detail": "activities_garhwal: longitude=78.7759518 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-LAND-004",
+      "detail": "activities_garhwal: latitude=30.1479882 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-PAU-LAND-004",
+      "detail": "activities_garhwal: longitude=78.7759518 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-CAMP-002",
+      "detail": "activities_garhwal: latitude=30.3514012 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-CAMP-002",
+      "detail": "activities_garhwal: longitude=79.0426792 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-SNOW-001",
+      "detail": "activities_garhwal: latitude=30.3514012 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-SNOW-001",
+      "detail": "activities_garhwal: longitude=79.0426792 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-LAND-004",
+      "detail": "activities_garhwal: latitude=30.3514012 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-LAND-004",
+      "detail": "activities_garhwal: longitude=79.0426792 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-WATER-003",
+      "detail": "activities_garhwal: latitude=30.2865600 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "ACT-RPR-WATER-003",
+      "detail": "activities_garhwal: longitude=78.9807200 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-001",
+      "detail": "events_garhwal: latitude=30.1186950 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-001",
+      "detail": "events_garhwal: longitude=78.3131900 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-002",
+      "detail": "events_garhwal: latitude=30.1157472 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-002",
+      "detail": "events_garhwal: longitude=78.3753645 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-HAR-001",
+      "detail": "events_garhwal: latitude=29.9566381 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-HAR-001",
+      "detail": "events_garhwal: longitude=78.1708619 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-004",
+      "detail": "events_garhwal: latitude=30.1036082 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-004",
+      "detail": "events_garhwal: longitude=78.3048596 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-005",
+      "detail": "events_garhwal: latitude=30.1186950 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-005",
+      "detail": "events_garhwal: longitude=78.3131900 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-006",
+      "detail": "events_garhwal: latitude=30.4569012 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-006",
+      "detail": "events_garhwal: longitude=78.0782906 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-007",
+      "detail": "events_garhwal: latitude=30.3189294 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-007",
+      "detail": "events_garhwal: longitude=78.0306863 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-HAR-002",
+      "detail": "events_garhwal: latitude=29.9566381 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-HAR-002",
+      "detail": "events_garhwal: longitude=78.1708619 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-CHM-003",
+      "detail": "events_garhwal: latitude=30.2889024 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-CHM-003",
+      "detail": "events_garhwal: longitude=79.1570761 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-PAU-003",
+      "detail": "events_garhwal: latitude=30.2231321 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-PAU-003",
+      "detail": "events_garhwal: longitude=78.7899494 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-004",
+      "detail": "events_garhwal: latitude=30.3456100 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-004",
+      "detail": "events_garhwal: longitude=78.3943200 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-UKT-005",
+      "detail": "events_garhwal: latitude=30.9635733 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-UKT-005",
+      "detail": "events_garhwal: longitude=78.6362521 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-010",
+      "detail": "events_garhwal: latitude=30.3245166 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-010",
+      "detail": "events_garhwal: longitude=78.0481160 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-015",
+      "detail": "events_garhwal: latitude=30.3099468 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-015",
+      "detail": "events_garhwal: longitude=78.0949147 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-020",
+      "detail": "events_garhwal: latitude=30.1186950 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-DD-020",
+      "detail": "events_garhwal: longitude=78.3131900 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-001",
+      "detail": "events_garhwal: latitude=30.3744500 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-001",
+      "detail": "events_garhwal: longitude=78.4327700 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-002",
+      "detail": "events_garhwal: latitude=30.3744500 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-TGH-002",
+      "detail": "events_garhwal: longitude=78.4327700 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-UKT-004",
+      "detail": "events_garhwal: latitude=30.8167240 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-UKT-004",
+      "detail": "events_garhwal: longitude=78.6037914 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-RPR-001",
+      "detail": "events_garhwal: latitude=30.5845118 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "coord_precision",
+      "severity": "INFO",
+      "record": "EVT-RPR-001",
+      "detail": "events_garhwal: longitude=79.1287714 has 7 decimals (OSM node precision; over-precise vs ~10 m source accuracy, not a validation failure)"
+    },
+    {
+      "check": "fk_duplicate_register",
+      "severity": "INFO",
+      "record": "EVT-DD-014",
+      "detail": "duplicate-records.csv id_a=EVT-DD-014 not in events master (historical tombstone if deleted)"
+    },
+    {
+      "check": "source_register",
+      "severity": "INFO",
+      "record": "",
+      "detail": "195 distinct cited URLs; 0 not in phase-2-source-register.csv"
+    },
+    {
+      "check": "projection_overlap",
+      "severity": "INFO",
+      "record": "",
+      "detail": "32 event_ids appear in more than one projection file (allowed where 'unconfirmed' means next date unknown)"
+    }
+  ],
+  "cited_urls": 195,
+  "registered_urls": 214,
+  "unregistered_urls": []
+}

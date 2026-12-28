@@ -1,0 +1,88 @@
+record_id,dataset,location,activity_category,district,decision,slot_rank,reason
+ACT-DD-WATER-002,activities,Nim Beach,white_water_rafting,Dehradun,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-DD-WATER-003,activities,Marine Drive,white_water_rafting,Dehradun,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-DD-LAND-008,activities,Buranskhanda,ziplining,Dehradun,EXCLUDED,0,not selected
+ACT-DD-CAMP-001,activities,Buranskhanda,camping,Dehradun,EXCLUDED,0,not selected
+ACT-DD-CAMP-002,activities,Rishikesh,camping,Dehradun,EXCLUDED,0,not selected
+ACT-DD-SAFARI-002,activities,Mohand,wildlife_safari,Dehradun,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-DD-AIR-001,activities,Maldevta,paragliding,Dehradun,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-DD-AIR-002,activities,Hathipaon,hot_air_balloon,Dehradun,EXCLUDED,0,status PROPOSED; not a current visitor experience
+ACT-DD-AIR-003,activities,Rishikesh,skydiving,Dehradun,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-DD-LAND-013,activities,Dehradun,caving,Dehradun,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-DD-BIKE-002,activities,Mussoorie,mountain_biking,Dehradun,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-HAR-SAFARI-002,activities,Jhilmil,wildlife_safari,Haridwar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-HAR-WATER-001,activities,Haridwar,boating,Haridwar,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-TGH-WATER-004,activities,Koti Colony,boating,Tehri Garhwal,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-TGH-WATER-005,activities,Koti Colony,parasailing,Tehri Garhwal,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-TGH-WATER-006,activities,Koti Colony,water_skiing,Tehri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-TGH-WATER-007,activities,Koti Colony,canoeing,Tehri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-UKT-LAND-001,activities,Uttarkashi,mountaineering,Uttarkashi,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-CHM-LAND-001,activities,Joshimath,mountaineering,Chamoli,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-LAND-004,activities,Pauri,rock_climbing,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-AIR-001,activities,Pauri,paragliding,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-RPR-SNOW-001,activities,Chopta,skiing,Rudraprayag,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-001,activities,Nainital,boating,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-002,activities,Bhimtal,boating,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-003,activities,Sattal,boating,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-007,activities,Bhimtal,kayaking,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-008,activities,Sattal,canoeing,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-009,activities,Nainital,canoeing,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-010,activities,Naukuchiatal,jet_skiing,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-011,activities,Naukuchiatal,angling,Nainital,EXCLUDED,0,not selected
+ACT-NAI-WATER-012,activities,Nainital,water_sports,Nainital,EXCLUDED,0,status PROPOSED; not a current visitor experience
+ACT-NAI-AIR-002,activities,Naukuchiatal,paragliding,Nainital,EXCLUDED,0,not selected
+ACT-NAI-AIR-003,activities,Nainital,hot_air_balloon,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-LAND-004,activities,Nainital,rock_climbing,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-LAND-005,activities,Nainital,rappelling,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-LAND-006,activities,Charkhet,horse_riding,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-LAND-007,activities,Nainital,mountaineering,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-BIKE-001,activities,Bhimtal,cycling,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-CAMP-001,activities,Sattal,camping,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-ALM-AIR-001,activities,Ranikhet,paragliding,Almora,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-ALM-LAND-001,activities,Binsar,nature_walk,Almora,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-ALM-LAND-002,activities,Kasar Devi,nature_walk,Almora,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-ALM-BIKE-001,activities,Almora,mountain_biking,Almora,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-BGS-WATER-001,activities,Bageshwar,angling,Bageshwar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-BGS-LAND-001,activities,Bageshwar,nature_walk,Bageshwar,EXCLUDED,0,not selected
+ACT-BGS-LAND-002,activities,Bageshwar,nature_walk,Bageshwar,EXCLUDED,0,not selected
+ACT-BGS-LAND-005,activities,Bageshwar,mountaineering,Bageshwar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-BGS-CAMP-002,activities,Kausani,camping,Bageshwar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-CPW-WATER-001,activities,Pancheshwar,angling,Champawat,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-CPW-WATER-002,activities,Tanakpur,angling,Champawat,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-CPW-CAMP-001,activities,Champawat,camping,Champawat,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-CPW-LAND-001,activities,Champawat,nature_walk,Champawat,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-CPW-LAND-002,activities,Tanakpur,nature_walk,Champawat,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PID-LAND-002,activities,Munsiyari,nature_walk,Pithoragarh,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PID-LAND-003,activities,Bhubneshwar,caving,Pithoragarh,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-PID-LAND-004,activities,Munsiyari,mountaineering,Pithoragarh,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PID-SNOW-001,activities,Munsiyari,skiing,Pithoragarh,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-USN-WATER-001,activities,Nanakmatta,boating,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-USN-WATER-002,activities,Kashipur,boating,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-USN-WATER-003,activities,Udham Singh Nagar,angling,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-USN-LAND-001,activities,Gularbhoj,nature_walk,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-USN-CAMP-001,activities,Gularbhoj,camping,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-USN-BIKE-001,activities,Rudrapur,cycling,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-WATER-001,activities,Lansdowne,boating,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-LAND-001,activities,Lansdowne,nature_walk,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-LAND-002,activities,Lansdowne,rock_climbing,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-CAMP-001,activities,Lansdowne,camping,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-RPR-WATER-002,activities,Rudraprayag,kayaking,Rudraprayag,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-RPR-CAMP-001,activities,Rudraprayag,camping,Rudraprayag,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-RPR-LAND-003,activities,Rudraprayag,caving,Rudraprayag,EXCLUDED,0,operational status unverified; cannot imply availability
+OP-G-003,operators,,white_water_rafting;rock_climbing;rappelling;boating,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-G-009,operators,,kayaking,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-G-014,operators,,paragliding,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-G-015,operators,,paragliding;skydiving,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-G-016,operators,,camping,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-001,operators,,paragliding;boating;kayaking;cycling,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-002,operators,,paragliding,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-003,operators,,paragliding,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-004,operators,,ziplining;giant_swing;rock_climbing;horse_riding,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-005,operators,,boating;water_sports;kayaking;angling;parasailing,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-006,operators,,paragliding;camping;mountain_biking;rock_climbing;rappelling,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-007,operators,,nature_walk;rock_climbing;rappelling;mountain_biking;camping,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-008,operators,,nature_walk;camping,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-009,operators,,paragliding,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-010,operators,,paragliding;white_water_rafting,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-012,operators,,boating;canoeing,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-013,operators,,white_water_rafting,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap

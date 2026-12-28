@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uttarakhand Atlas — Research Phase 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#E7E9E3; --paper-hi:#F1F3EE; --ink:#17231D; --ink-2:#4A574F; --ink-3:#667268;
+  --rule:#C6CAC1; --rule-hi:#D9DDD4;
+  --serif:'Newsreader',Georgia,serif; --sans:'IBM Plex Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:940px;margin:0 auto;padding:56px 26px 80px}
+.sheet-no{font:500 11px/1 var(--mono);letter-spacing:.1em;color:var(--ink-3);margin-bottom:14px}
+h1{font:500 clamp(34px,6vw,56px)/1.05 var(--serif);letter-spacing:-.02em;margin:0 0 14px}
+.lede{font:italic 400 clamp(17px,2.4vw,21px)/1.5 var(--serif);color:var(--ink-2);margin:0 0 10px;max-width:34ch}
+.meta{font:400 13px/1.5 var(--mono);color:var(--ink-3);margin:0 0 44px}
+h2{font:600 15px/1.2 var(--sans);margin:0 0 14px;padding-bottom:7px;border-bottom:1px solid var(--rule)}
+a.map{
+  display:block;text-decoration:none;color:inherit;background:var(--paper-hi);
+  border:1px solid var(--rule);border-radius:3px;padding:20px 22px;margin-bottom:14px;
+  transition:border-color .15s ease, background .15s ease;
+}
+a.map:hover,a.map:focus-visible{border-color:var(--ink);background:#fff;outline:none}
+a.map:focus-visible{box-shadow:0 0 0 2px var(--ink)}
+a.map h3{font:500 25px/1.15 var(--serif);margin:0 0 6px;letter-spacing:-.01em}
+a.map p{margin:0;color:var(--ink-2);font-size:14.5px;max-width:60ch}
+a.map .go{display:inline-block;margin-top:11px;font:500 13px/1 var(--sans);color:var(--ink)}
+ul.docs{list-style:none;margin:0;padding:0;columns:2;column-gap:34px}
+@media(max-width:640px){ul.docs{columns:1}}
+ul.docs li{break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--rule-hi);font-size:14.5px}
+ul.docs a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+ul.docs a:hover{border-color:var(--ink)}
+ul.docs code{font:12.5px/1 var(--mono);color:var(--ink-3);display:block;margin-top:2px}
+section{margin-top:46px}
+.foot{margin-top:56px;padding-top:18px;border-top:1px solid var(--ink);font-size:13.5px;color:var(--ink-2);max-width:70ch}
+.foot p{margin:0 0 9px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="sheet-no">SHEET UK / RESEARCH DOSSIER</div>
+  <h1>Uttarakhand Atlas</h1>
+  <p class="lede">Outdoor activities, wildlife and events — a verified, source-registered research dataset.</p>
+  <p class="meta">Research only · WGS84 · 13 districts · no website, map interface or directory was built as a deliverable</p>
+
+  <h2>Maps</h2>
+  <a class="map" href="atlas-map.html">
+    <h3>Visual QA map</h3>
+    <p>The full dataset plotted on Uttarakhand's real state outline and district boundaries, with layer toggles, search and a list of every deliberately blank coordinate.</p>
+    <span class="go">Open the QA map &rarr;</span>
+  </a>
+  <a class="map" href="qa-map.html">
+    <h3>Coverage sheet</h3>
+    <p>Where the atlas is located and where it is not. Exact source coordinates shown solid; records with no coordinate drawn at their district point and hatched, so a gap never reads as a place.</p>
+    <span class="go">Open the coverage sheet &rarr;</span>
+  </a>
+
+  <section>
+    <h2>Report and decisions</h2>
+    <ul class="docs">
+      <li><a href="FINAL-REPORT.md">Final report</a><code>section H figures and gaps</code></li>
+      <li><a href="STATE.md">State</a><code>what is done and verified</code></li>
+      <li><a href="QUEUE.md">Queue</a><code>P0 blockers and P2 QA items</code></li>
+      <li><a href="DECISIONS.md">Decisions D1&ndash;D10</a><code>with reasons and rejected alternatives</code></li>
+      <li><a href="BLOCKERS.md">Blockers B1&ndash;B8</a><code>unreachable sources, geometry limits</code></li>
+      <li><a href="SAVEPOINTS.md">Savepoints</a><code>handover state</code></li>
+      <li><a href="research/sources/conflicts.md">Conflicts A1&ndash;A21</a><code>every contradiction found</code></li>
+      <li><a href="research/schema/data-dictionary.md">Data dictionary</a><code>schema and controlled vocabularies</code></li>
+      <li><a href="research/sources/phase-2-source-register.csv">Source register</a><code>214 distinct URLs, tiered</code></li>
+      <li><a href="research/final/FINAL_VERIFICATION_REPORT.md">Verification report</a><code>row-level audit</code></li>
+    </ul>
+  </section>
+
+  <div class="foot">
+    <p>Every count on this site is derived from the dataset at build time, never typed in.</p>
+    <p>Boundary geometry &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ODbL. Basemap on the coverage sheet &copy; Esri, HERE, Garmin, FAO, NOAA, USGS, OpenStreetMap contributors.</p>
+    <p>Records with no coordinate are left blank on purpose. No coordinate was ever invented, interpolated or substituted with a district HQ.</p>
+  </div>
+</div>
+</body>
+</html>

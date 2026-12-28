@@ -1,0 +1,130 @@
+record_id,dataset,claim,missing_evidence,priority,added_date
+ACT-DD-WATER-002,activities,White-water rafting - Brahmapuri stretch (9 km),confidence=LOW,MED,2026-12-28
+ACT-DD-WATER-003,activities,White-water rafting - Marine Drive stretch (24-26 km),confidence=LOW,MED,2026-12-28
+ACT-DD-SAFARI-002,activities,"Jeep safari - Rajaji Tiger Reserve, Chillawali (Mohand) zone",confidence=LOW,MED,2026-12-28
+ACT-DD-AIR-001,activities,Paragliding - Maldevta / Thano foothills claim,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-DD-AIR-002,activities,"Hot air balloon rides - George Everest Estate, Hathipaon",confidence=LOW; source_tier=5 (>=5),MED,2026-12-28
+ACT-DD-AIR-003,activities,"Skydiving (OTA claim, no dropzone)",confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-DD-LAND-013,activities,Caving - Robber's Cave (Guchhupani),confidence=LOW; source_tier=5 (>=5); OPERATIONAL row has no http URL in any evidence field,HIGH,2026-12-28
+ACT-DD-BIKE-001,activities,Road cycling - Dehradun to Mussoorie route,source_tier=5 (>=5); OPERATIONAL row has no http URL in any evidence field,HIGH,2026-12-28
+ACT-DD-BIKE-002,activities,Mountain biking - Camel's Back Road and Landour loop,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-HAR-SAFARI-002,activities,Safari - Rajaji Jhilmil range / Jhilmil Jheel,confidence=LOW,MED,2026-12-28
+ACT-HAR-WATER-001,activities,Boating on the Ganga - Har Ki Pauri,confidence=LOW; source_tier=7 (>=5); OPERATIONAL row has no http URL in any evidence field,HIGH,2026-12-28
+ACT-TGH-WATER-001,activities,Tehri Lake water sports complex,OPERATIONAL row has no http URL in any evidence field,HIGH,2026-12-28
+ACT-TGH-WATER-002,activities,Jet skiing - Tehri Lake,OPERATIONAL row has no http URL in any evidence field,HIGH,2026-12-28
+ACT-TGH-WATER-003,activities,Kayaking - Tehri Lake,source_tier=5 (>=5); OPERATIONAL row has no http URL in any evidence field,HIGH,2026-12-28
+ACT-TGH-WATER-004,activities,Boating - Tehri Lake speed boat and banana rides,confidence=LOW; source_tier=5 (>=5); OPERATIONAL row has no http URL in any evidence field,HIGH,2026-12-28
+ACT-TGH-WATER-005,activities,Parasailing - Tehri Lake,confidence=LOW; source_tier=5 (>=5); OPERATIONAL row has no http URL in any evidence field,HIGH,2026-12-28
+ACT-TGH-WATER-006,activities,Water skiing - Tehri Lake claim,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-TGH-WATER-007,activities,Canoeing - Tehri Lake claim,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-UKT-LAND-001,activities,Mountaineering training and expeditions - NIM Uttarkashi,confidence=LOW; source_tier=5 (>=5); OPERATIONAL row has no http URL in any evidence field,HIGH,2026-12-28
+ACT-UKT-SNOW-001,activities,Skiing - Dayara Bugyal (NIM/IISM winter course),source_tier=5 (>=5),MED,2026-12-28
+ACT-UKT-CAMP-001,activities,Trekking-base camping - Raithal / Barsu (Dayara),source_tier=5 (>=5),HIGH,2026-12-28
+ACT-CHM-SNOW-001,activities,Skiing - Auli (GMVN ski resort),source_tier=5 (>=5),MED,2026-12-28
+ACT-CHM-SNOW-002,activities,Snowboarding - Auli,source_tier=5 (>=5),MED,2026-12-28
+ACT-CHM-LAND-001,activities,Mountaineering and expedition base - Joshimath / Auli,confidence=LOW; source_tier=5 (>=5),MED,2026-12-28
+ACT-PAU-LAND-004,activities,Rock climbing - Pauri district claim,confidence=LOW,MED,2026-12-28
+ACT-PAU-AIR-001,activities,Paragliding / aero sports - Pauri claim,confidence=LOW; source_tier=5 (>=5),MED,2026-12-28
+ACT-RPR-CAMP-002,activities,Trek-base camping - Chopta (Tungnath / Chandrashila),OPERATIONAL row has no http URL in any evidence field,HIGH,2026-12-28
+ACT-RPR-SNOW-001,activities,Skiing / snow play - Chopta claim,confidence=LOW; source_tier=6 (>=5),MED,2026-12-28
+ACT-RPR-LAND-004,activities,Nature walks and birding trails - Chopta meadows,source_tier=5 (>=5); OPERATIONAL row has no http URL in any evidence field,HIGH,2026-12-28
+ACT-NAI-WATER-001,activities,Naini Lake boating,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-NAI-WATER-002,activities,Bhimtal Lake boating,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-NAI-WATER-003,activities,Sattal boating,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-NAI-WATER-007,activities,Bhimtal kayaking,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-NAI-WATER-008,activities,Sattal canoeing,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-NAI-WATER-010,activities,Naukuchiatal jet skiing,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-NAI-WATER-012,activities,Tumaria Dam proposed water sports,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-NAI-LAND-005,activities,Nainital rappelling,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-NAI-LAND-006,activities,Mountain Magic horse riding,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-NAI-BIKE-001,activities,Bhimtal cycling rental,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-NAI-CAMP-001,activities,Sattal camping,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-ALM-AIR-001,activities,Ranikhet paragliding,confidence=LOW; source_tier=5 (>=5),MED,2026-12-28
+ACT-ALM-LAND-001,activities,Binsar Zero Point nature walk,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-ALM-LAND-002,activities,Kasar Devi and Cranks Ridge walk,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-ALM-BIKE-001,activities,Almora mountain biking,confidence=LOW; source_tier=5 (>=5),MED,2026-12-28
+ACT-BGS-WATER-001,activities,Saryu River angling,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-BGS-LAND-005,activities,Panwali Dwar and Maiktoli expedition,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-BGS-CAMP-002,activities,Kausani camping,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-CPW-WATER-001,activities,Pancheshwar mahseer angling,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-CPW-WATER-002,activities,Sharda River angling (Tanakpur),confidence=LOW; source_tier=5 (>=5),MED,2026-12-28
+ACT-CPW-CAMP-001,activities,Abbott Mount and Lohaghat camping,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-CPW-LAND-001,activities,Abbott Mount nature walks,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-CPW-LAND-002,activities,Purnagiri temple trek,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-PID-LAND-002,activities,Khaliya Top trek,confidence=LOW; source_tier=6 (>=5),MED,2026-12-28
+ACT-PID-LAND-003,activities,Patal Bhuvaneshwar caving,confidence=LOW; source_tier=7 (>=5),HIGH,2026-12-28
+ACT-PID-LAND-004,activities,Nanda Devi East and Panchachuli expeditions,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-PID-SNOW-001,activities,Munsiyari skiing,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-USN-WATER-001,activities,Nanak Sagar boating,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-USN-WATER-002,activities,Giri Sarovar boating,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-USN-WATER-003,activities,Kosi and Pilakhar river angling,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-USN-LAND-001,activities,Gularbhoj wetland nature walk,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-USN-CAMP-001,activities,Gularbhoj and Nanak Sagar camping,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-USN-BIKE-001,activities,Terai off-road cycling,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-PAU-WATER-001,activities,Bhulla Tal boating,confidence=LOW; source_tier=5 (>=5),MED,2026-12-28
+ACT-PAU-LAND-001,activities,Lansdowne Tip-n-Top and Tarkeshwar nature walk,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-PAU-LAND-002,activities,Lansdowne rock climbing,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-PAU-CAMP-001,activities,Lansdowne camping,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-RPR-WATER-002,activities,Alaknanda kayaking and cliff jumping,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-RPR-CAMP-001,activities,Gaurikund and Kedarnath camping,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+ACT-RPR-LAND-003,activities,Koteshwar cave temple visit,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+PA-CR-003,wildlife,Sitabani Conservation Reserve,"source_tier=2,5 (>=5)",HIGH,2026-12-28
+PA-ER-001,wildlife,Shivalik Elephant Reserve,source_tier=5 (>=5),HIGH,2026-12-28
+SF-JHILMIL-001,wildlife,Jhilmil Jheel Conservation Reserve - Jhilmil Jheel Safari Zone,confidence=LOW,MED,2026-12-28
+FAC-003,wildlife,Almora Mini Zoo (Almora Zoo; locally also Mrig Vihar / Van Chetna Kendra),confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+FAC-004,wildlife,Ranibagh Rescue Centre,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+FAC-005,wildlife,Chidiyapur (Chiriyapur) Rescue Centre,confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+FAC-009,wildlife,Lachhiwala Nature Park (Butterfly Park and Shivalik Herbal Garden),source_tier=5 (>=5),MED,2026-12-28
+FAC-010,wildlife,"Nature Education Centre, Jolly Grant (State Butterfly Gallery)",confidence=LOW; source_tier=7 (>=5),MED,2026-12-28
+FAC-011,wildlife,Sitabani Eco Tourism Zone (Sitabani buffer safari area),confidence=LOW; source_tier=5 (>=5),MED,2026-12-28
+FAC-012,wildlife,Corbett Falls Ecopark,confidence=LOW; source_tier=6 (>=5),MED,2026-12-28
+EVT-DD-004,events,Ganga Aarti (Maha Ganga Aarti) at Triveni Ghat Rishikesh,confidence=LOW,MED,2026-12-28
+EVT-HAR-002,events,Ganga Aarti at Har Ki Pauri Haridwar,confidence=LOW,MED,2026-12-28
+EVT-CHM-004,events,Ramman festival Saloor-Dungra,confidence=LOW,MED,2026-12-28
+EVT-TGH-004,events,Chamba fair Tehri Garhwal,confidence=LOW,MED,2026-12-28
+EVT-DD-009,events,Dehradun International Film Festival,confidence=LOW,MED,2026-12-28
+EVT-DD-010,events,Doon Book Festival,confidence=LOW,MED,2026-12-28
+EVT-DD-011,events,SARAS Food Festival Dehradun,confidence=LOW,MED,2026-12-28
+EVT-DD-012,events,Himalayan Adventure Challenge Rishikesh,confidence=LOW,MED,2026-12-28
+EVT-DD-013,events,Ganga Sustainability Run Rishikesh,confidence=LOW,MED,2026-12-28
+EVT-DD-015,events,Dehradun Half Marathon,confidence=LOW,MED,2026-12-28
+EVT-DD-016,events,Uttarakhand Tribal Festival and Craft Mela Dehradun,confidence=LOW,MED,2026-12-28
+EVT-DD-017,events,Landour Literature and Arts Festival Mussoorie,confidence=LOW,MED,2026-12-28
+EVT-DD-018,events,Dehradun Literature Festival,confidence=LOW,MED,2026-12-28
+EVT-DD-019,events,Uttarakhand Government Yoga Festival (state phase Rishikesh),confidence=LOW,MED,2026-12-28
+EVT-DD-020,events,Parmarth Niketan New Year Spiritual Retreat,confidence=LOW,MED,2026-12-28
+EVT-HAR-004,events,Ganga Dussehra Haridwar and Rishikesh,confidence=LOW,MED,2026-12-28
+EVT-TGH-001,events,Himalayan O2 Tehri Lake Festival,confidence=LOW,MED,2026-12-28
+EVT-TGH-002,events,Tehri Aero Festival,confidence=LOW,MED,2026-12-28
+EVT-UKT-001,events,Dayara Winter Carnival Uttarkashi,confidence=LOW,MED,2026-12-28
+EVT-UKT-002,events,Niti Valley Ultra Extreme Run,confidence=LOW,MED,2026-12-28
+EVT-UKT-003,events,Himalayan Endurance Ultra Run (HEUR),confidence=LOW,MED,2026-12-28
+EVT-UKT-004,events,Anduri Utsav Raithal Butter Festival,confidence=LOW,MED,2026-12-28
+EVT-RPR-001,events,Kedarnath Rath Yatra (Panchmukhi Doli Yatra),confidence=LOW,MED,2026-12-28
+EVT-PAU-004,events,Ganga Salil (fair),confidence=LOW,MED,2026-12-28
+EVT-PAU-005,events,Martola (fair),confidence=LOW,MED,2026-12-28
+EVT-PAU-006,events,Shrungi (fair),confidence=LOW,MED,2026-12-28
+EVT-PAU-007,events,Kotdwar Kotdwal mela,confidence=LOW,MED,2026-12-28
+EVT-NAI-007,events,Nainital Literature Festival,confidence=LOW,MED,2026-12-28
+EVT-NAI-008,events,Harela Mela Bhimtal,confidence=LOW,MED,2026-12-28
+EVT-NAI-009,events,Uttaraini Mela Chitrashila (Ranibag),confidence=LOW,MED,2026-12-28
+EVT-NAI-010,events,Ultimate Uttarakhand MTB Challenge (5th edition),confidence=LOW,MED,2026-12-28
+EVT-NAI-011,events,Himalayan Echoes (Nainital),confidence=LOW,MED,2026-12-28
+EVT-ALM-005,events,Kasar Devi Mela,confidence=LOW,MED,2026-12-28
+EVT-ALM-006,events,Gananath Mela,confidence=LOW,MED,2026-12-28
+EVT-ALM-009,events,Somnath Mela Masi,confidence=LOW,MED,2026-12-28
+EVT-ALM-010,events,Doonagiri Mela,confidence=LOW,MED,2026-12-28
+EVT-BGS-003,events,ATOAI Annual Convention Kausani,confidence=LOW,MED,2026-12-28
+EVT-BGS-004,events,Kausani Janmashtami Mela,confidence=LOW,MED,2026-12-28
+EVT-PID-002,events,Mosta Devata Temple Mela,confidence=LOW,MED,2026-12-28
+EVT-CPW-001,events,Devidhura Bagwal Mela,confidence=LOW,MED,2026-12-28
+EVT-CPW-002,events,Purnagiri Mela Tanakpur,confidence=LOW,MED,2026-12-28
+EVT-USN-002,events,Rudrapur Ramleela and Dussehra Mela,confidence=LOW,MED,2026-12-28
+EVT-USN-003,events,Atariya Temple Navratri Mela,confidence=LOW,MED,2026-12-28
+EVT-USN-005,events,Pantnagar Kisan Mela (GBPUAT),confidence=LOW,MED,2026-12-28
+EVT-CHM-002,events,Nanda Devi Badi Jat 2026 (Kurud committee),confidence=LOW,MED,2026-12-28
+EVT-NAI-012,events,Sadhar Mela,confidence=LOW,MED,2026-12-28
+EVT-ALM-011,events,Kumaon Mahotsav Almora,confidence=LOW,MED,2026-12-28
+EVT-ALM-012,events,Ran Almora,confidence=LOW,MED,2026-12-28
+EVT-ALM-013,events,Koshi Devi Mela,confidence=LOW,MED,2026-12-28
+EVT-USN-004,events,Chaiti Mela Kashipur,confidence=LOW,MED,2026-12-28

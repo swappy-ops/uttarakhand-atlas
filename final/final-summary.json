@@ -1,0 +1,72 @@
+{
+  "generated": "2026-12-28T16:51:14",
+  "repository_root": "C:\\kumaon",
+  "records": {
+    "activities": 133,
+    "operators": 29,
+    "protected_areas": 21,
+    "facilities": 12,
+    "safari_zones": 21,
+    "events": 86,
+    "sources": 214,
+    "total_verified_rows": 273
+  },
+  "geometry": {
+    "with_coords": {
+      "activities": [
+        111,
+        133
+      ],
+      "protected_areas": [
+        19,
+        21
+      ],
+      "facilities": [
+        6,
+        12
+      ],
+      "events": [
+        51,
+        86
+      ]
+    },
+    "total_with_coords": 187,
+    "total_records": 252,
+    "blank": 65,
+    "original_missing_worklist": 65,
+    "geometry_provenance_log": false
+  },
+  "duplicates": {
+    "register_rows": 17,
+    "candidates_examined": 42,
+    "near_misses_rejected": 27,
+    "logged_new_qa2": 1,
+    "re_keys": 14,
+    "merges": 1,
+    "cross_layer": 2
+  },
+  "curation": {
+    "activities_selected": 63,
+    "activities_excluded": 70,
+    "operators_selected": 12,
+    "operators_excluded": 17
+  },
+  "verification_status": {
+    "VERIFIED": 52,
+    "SEASONAL": 58,
+    "DISCOVERED_UNVERIFIED": 102,
+    "PROPOSED": 2,
+    "OFFICIAL_LISTING": 18,
+    "INDEPENDENTLY_CORROBORATED": 6,
+    "UNRESOLVED": 34,
+    "ANNOUNCED": 1
+  },
+  "districts": 13,
+  "integrity": {
+    "errors": 0,
+    "warnings": 0,
+    "info": 295
+  },
+  "missing_evidence_rows": 129,
+  "snapshot": "C:\\kumaon_snapshots\\pre-final-20261228-161322"
+}

@@ -1,0 +1,18 @@
+id_a,id_b,dataset,similarity_basis,action,resolved_date
+EVT-CHM-001,EVT-CHM-003,events,cross-region id allocation collision: Gauchar Mela (garhwal) vs Nanda Devi Raj Jat (kumaon) both held EVT-CHM-001,re-keyed garhwal row to EVT-CHM-003,2026-12-28
+EVT-CHM-002,EVT-CHM-004,events,cross-region id allocation collision: Ramman (garhwal) vs Nanda Devi Badi Jat (kumaon) both held EVT-CHM-002,re-keyed garhwal row to EVT-CHM-004,2026-12-28
+EVT-DD-014,EVT-NAI-010,events,"same event recorded by both regional passes: Ultimate Uttarakhand MTB Challenge, state-wide stage race",merged into EVT-NAI-010; EVT-DD-014 deleted from unconfirmed-garhwal.csv; survivor carries both regions' evidence,2026-12-28
+PA-NP-001,PA-NP-003,wildlife,cross-region id allocation collision: Corbett NP (terai) vs Nanda Devi NP (highlands) both held PA-NP-001,re-keyed highlands row to PA-NP-003; terai kept IDs because safari-zones-terai.csv has 21 rows referencing them,2026-12-28
+PA-NP-002,PA-NP-004,wildlife,collision: Rajaji NP (terai) vs Valley of Flowers NP (highlands),re-keyed highlands row to PA-NP-004,2026-12-28
+PA-WLS-001,PA-WLS-003,wildlife,collision: Sonanadi WLS (terai) vs Govind Pashu Vihar WLS (highlands),re-keyed highlands row to PA-WLS-003,2026-12-28
+PA-WLS-002,PA-WLS-004,wildlife,collision: Nandhaur WLS (terai) vs Kedarnath WLS (highlands),re-keyed highlands row to PA-WLS-004,2026-12-28
+PA-CR-001,PA-CR-004,wildlife,collision: Asan CR (terai) vs Nainadevi Bird CR (highlands),re-keyed highlands row to PA-CR-004,2026-12-28
+ACT-PAU-CAMP-001,ACT-PAU-CAMP-002,activities,cross-region id allocation collision: two agents both numbered Pauri/Rudraprayag from 001,re-keyed garhwal row to ACT-PAU-CAMP-002,2026-12-28
+ACT-PAU-LAND-001,ACT-PAU-LAND-003,activities,cross-region id allocation collision: two agents both numbered Pauri/Rudraprayag from 001,re-keyed garhwal row to ACT-PAU-LAND-003,2026-12-28
+ACT-PAU-LAND-002,ACT-PAU-LAND-004,activities,cross-region id allocation collision: two agents both numbered Pauri/Rudraprayag from 001,re-keyed garhwal row to ACT-PAU-LAND-004,2026-12-28
+ACT-PAU-WATER-001,ACT-PAU-WATER-002,activities,cross-region id allocation collision: two agents both numbered Pauri/Rudraprayag from 001,re-keyed garhwal row to ACT-PAU-WATER-002,2026-12-28
+ACT-RPR-CAMP-001,ACT-RPR-CAMP-002,activities,cross-region id allocation collision: two agents both numbered Pauri/Rudraprayag from 001,re-keyed garhwal row to ACT-RPR-CAMP-002,2026-12-28
+ACT-RPR-LAND-001,ACT-RPR-LAND-004,activities,cross-region id allocation collision: two agents both numbered Pauri/Rudraprayag from 001,re-keyed garhwal row to ACT-RPR-LAND-004,2026-12-28
+ACT-RPR-WATER-001,ACT-RPR-WATER-003,activities,cross-region id allocation collision: two agents both numbered Pauri/Rudraprayag from 001,re-keyed garhwal row to ACT-RPR-WATER-003,2026-12-28
+FAC-011,PA-CR-003,wildlife,same physical place recorded on two layers: Sitabani Eco Tourism Zone (facility) and Sitabani Conservation Reserve (protected area),"kept on both layers pending render decision; eco-tourism zone is the visitor facility, CR is the legal designation",2026-12-28
+FAC-011,SF-SITABANI-001,wildlife,"same physical place on two wildlife layers: facility record FAC-011 'Sitabani Eco Tourism Zone' and safari-zone record SF-SITABANI-001 'Sitabani Eco-tourism Zone' (zone of PA-CR-003) are one entity; normalised name containment 1.0","kept on two layers pending render decision; complements the existing FAC-011/PA-CR-003 entry - the safari layer also carries the Sitabani zone; ACT-NAI-SAFARI-006 activity row is structural (one row per safari zone) and not logged",2026-12-28

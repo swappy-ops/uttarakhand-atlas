@@ -1,0 +1,14 @@
+district,activities,activities_operational,activity_categories,curated_activities,operators_implied,protected_areas,facilities,safari_zones_mentioned,events,events_upcoming,records_with_coords,coords_total,records_with_cited_source,verified_or_official,discovered_unverified,unresolved,confidence_high,confidence_medium,confidence_low
+Dehradun,26,17,18,15,12,4,3,0,20,3,37,53,45,20,11,10,3,29,21
+Haridwar,3,1,2,1,2,3,1,0,4,1,7,11,8,2,5,1,2,4,5
+Tehri Garhwal,9,6,9,5,4,0,0,0,4,0,12,13,5,3,5,2,0,6,7
+Uttarkashi,5,3,5,4,2,3,0,0,5,0,10,13,10,4,2,4,0,8,5
+Chamoli,4,0,4,3,1,4,0,0,4,0,10,12,9,2,1,1,0,9,3
+Pauri Garhwal,12,5,8,6,0,4,0,0,4,0,15,20,19,6,9,1,4,9,7
+Rudraprayag,10,5,8,6,3,1,0,0,1,0,11,12,8,5,5,1,0,7,5
+Nainital,33,18,18,16,6,5,7,0,12,3,42,57,57,24,23,4,3,34,20
+Almora,4,0,3,0,1,1,1,0,13,0,13,19,19,1,5,4,2,5,12
+Pithoragarh,7,4,6,3,3,2,0,0,5,0,11,14,14,4,4,2,0,9,5
+Bageshwar,9,6,7,4,1,1,0,0,4,0,14,14,14,6,3,1,1,8,5
+Champawat,5,0,3,0,0,1,0,0,2,0,6,8,8,0,6,0,1,0,7
+Udham Singh Nagar,6,0,5,0,0,1,0,0,5,0,9,12,12,0,8,0,1,1,10

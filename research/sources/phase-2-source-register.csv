@@ -1,0 +1,215 @@
+record_id,dataset,claim,supporting_source_url,publisher,source_tier,accessed,claims_supported
+SRC-001,activities,website cited on row ACT-UKT-CAMP-001 (Trekking-base camping - Raithal / Barsu (Dayara)),http://www.visituttrakhand.com/skiing.php,www.visituttrakhand.com,5,2026-12-28,1
+SRC-002,activities,website cited on operator OP-G-008 (Camp Ganga Vatika),https://campgangavatika.com/kayaking-in-rishikesh.php,campgangavatika.com,,2026-12-28,1
+SRC-003,activities,website cited on row ACT-NAI-SAFARI-006 (Corbett Sitabani buffer eco-tourism safari),https://corbettparkindia.com/activities/jeep-safari,corbettparkindia.com,4,2026-12-28,1
+SRC-004,activities,website cited on row ACT-BGS-LAND-001 (Pindari Glacier trek) (+6 other record(s) in this dataset),https://danuadventure.in/destinations/bageshwar,danuadventure.in,4,2026-12-28,7
+SRC-005,activities,website cited on row ACT-USN-WATER-002 (Giri Sarovar boating),https://devbhumiuttarakhand.com/udham-singh-nagar.html,devbhumiuttarakhand.com,7,2026-12-28,1
+SRC-006,activities,website cited on row ACT-NAI-WATER-003 (Sattal boating) (+2 other record(s) in this dataset),https://devbhumiuttarakhand.com/water-sports-in-uttarakhand.html,devbhumiuttarakhand.com,7,2026-12-28,3
+SRC-007,activities,website cited on operator OP-003 (Eagle Eye Adventure (eagleeyeadventure.com)),https://eagleeyeadventure.com,eagleeyeadventure.com,,2026-12-28,1
+SRC-008,activities,website cited on row ACT-ALM-LAND-002 (Kasar Devi and Cranks Ridge walk),https://experiencemyindia.com/destinations/almora-tour-guide,experiencemyindia.com,7,2026-12-28,1
+SRC-009,activities,website cited on row ACT-BGS-WATER-001 (Saryu River angling),https://fisheries.uk.gov.in/about-department/introduction,fisheries.uk.gov.in,7,2026-12-28,1
+SRC-010,activities,website cited on operator OP-G-011 (Ganga Valley Adventure (Rishikesh adventure park)),https://gangavalleyadventurerishikesh.com/itinerary/adventure-park-activities-rishikesh,gangavalleyadventurerishikesh.com,,2026-12-28,1
+SRC-011,activities,website cited on row ACT-PAU-LAND-002 (Lansdowne rock climbing),https://hikerwolf.com/your-complete-guide-to-lansdowne-the-british-touch-in-garhwal,hikerwolf.com,7,2026-12-28,1
+SRC-012,activities,website cited on row ACT-PAU-AIR-001 (Paragliding / aero sports - Pauri claim),https://himalayanwalker.com/trip/paragliding-in-pauri-garhwal-uttarakhand,himalayanwalker.com,5,2026-12-28,1
+SRC-013,activities,website cited on row ACT-NAI-WATER-002 (Bhimtal Lake boating) (+2 other record(s) in this dataset),https://homeyhuts.com/article/travel-blog/Top-Adventure-Activities-You-Must-Do-in-Bhimtal-and-Naukuchiatal,homeyhuts.com,7,2026-12-28,3
+SRC-014,activities,website cited on row ACT-NAI-WATER-009 (Naini Lake canoeing and kayaking) (+4 other record(s) in this dataset),https://nainital.nic.in/adventures,nainital.nic.in,1,2026-12-28,5
+SRC-015,activities,website cited on operator OP-002 (Nainital Paragliding (nainitalparagliding.in)),https://nainitalparagliding.in,nainitalparagliding.in,,2026-12-28,1
+SRC-016,activities,"website cited on row ACT-PAU-BIKE-001 (Cycling trails - Khirsu, Adwani, Ghurdauri) (+3 other record(s) in this dataset)",https://pauri.nic.in/adventures,pauri.nic.in,1,2026-12-28,4
+SRC-017,activities,website cited on row ACT-PID-LAND-001 (Milam Glacier trek),https://pithoragarh.nic.in/hi/tourist-place/%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A5%80,pithoragarh.nic.in,1,2026-12-28,1
+SRC-018,activities,website cited on row ACT-DD-CAMP-002 (Riverside beach camping - Rishikesh),https://rishikeshcamp.in,rishikeshcamp.in,4,2026-12-28,1
+SRC-019,activities,website cited on row ACT-PID-LAND-004 (Nanda Devi East and Panchachuli expeditions),https://rishikeshdaytour.com/blog/munsiyari-pithoragarh-uttarakhand,rishikeshdaytour.com,7,2026-12-28,1
+SRC-020,activities,website cited on operator OP-G-002 (Rishikesh Rush),https://rishikeshrush.com,rishikeshrush.com,,2026-12-28,1
+SRC-021,activities,website cited on row ACT-DD-WATER-001 (White-water rafting - Shivpuri to Rishikesh (16 km)),https://rishikeshrush.com/,rishikeshrush.com,4,2026-12-28,1
+SRC-022,activities,website cited on row ACT-NAI-AIR-002 (Naukuchiatal paragliding) (+1 other record(s) in this dataset),https://skybirdadventures.com,skybirdadventures.com,4,2026-12-28,2
+SRC-023,activities,website cited on row ACT-NAI-WATER-004 (Naukuchiatal boating) (+5 other record(s) in this dataset),https://tourventureindia.com/uttarakhand/water-activities-naukuchiatal,tourventureindia.com,4,2026-12-28,6
+SRC-024,activities,website cited on row ACT-BGS-CAMP-002 (Kausani camping),https://travelsetu.com/guide/bageshwar-tourism/things-to-do-bageshwar,travelsetu.com,7,2026-12-28,1
+SRC-025,activities,website cited on row ACT-CPW-CAMP-001 (Abbott Mount and Lohaghat camping),https://travelsetu.com/guide/champawat-tourism/things-to-do-in-champawat,travelsetu.com,7,2026-12-28,1
+SRC-026,activities,website cited on row ACT-RPR-WATER-002 (Alaknanda kayaking and cliff jumping) (+2 other record(s) in this dataset),https://traveltriangle.com/blog/things-to-do-in-rudraprayag,traveltriangle.com,7,2026-12-28,3
+SRC-027,activities,website cited on row ACT-ALM-LAND-001 (Binsar Zero Point nature walk),https://traveltriangle.com/uttarakhand-tourism/almora/things-to-do/zero-point-trek,traveltriangle.com,7,2026-12-28,1
+SRC-028,activities,website cited on row ACT-NAI-WATER-001 (Naini Lake boating),https://traveltriangle.com/uttarakhand-tourism/nainital/things-to-do/boating/entry-fees,traveltriangle.com,7,2026-12-28,1
+SRC-029,activities,website cited on row ACT-RPR-LAND-002 (Gaurikund-Kedarnath trek),https://www.badrikedar.org/tourism/kedarnath-trek-guide-gaurikund-to-kedarnath,www.badrikedar.org,4,2026-12-28,1
+SRC-030,activities,website cited on row ACT-PID-LAND-003 (Patal Bhuvaneshwar caving),https://www.chardhamtour.in/tourism/patal-bhuvaneshwar,www.chardhamtour.in,7,2026-12-28,1
+SRC-031,activities,website cited on row ACT-NAI-SAFARI-001 (Corbett Dhela zone jeep safari) (+3 other record(s) in this dataset),https://www.corbettnationalpark.in/jeep-safari-corbett.htm,www.corbettnationalpark.in,4,2026-12-28,4
+SRC-032,activities,website cited on row ACT-NAI-SAFARI-002 (Corbett Jhirna zone jeep safari) (+3 other record(s) in this dataset),https://www.corbettnationalpark.in/safari-zones-in-corbett.htm,www.corbettnationalpark.in,4,2026-12-28,4
+SRC-033,activities,website cited on row ACT-DD-AIR-001 (Paragliding - Maldevta / Thano foothills claim) (+1 other record(s) in this dataset),https://www.dreamadventures.in/post/paragliding-in-dehradun-maldevta,www.dreamadventures.in,7,2026-12-28,2
+SRC-034,activities,website cited on row ACT-ALM-AIR-001 (Ranikhet paragliding) (+1 other record(s) in this dataset),https://www.euttaranchal.com/hotels/paragliding-adventure-camp-ranikhet.php,www.euttaranchal.com,5,2026-12-28,2
+SRC-035,activities,website cited on row ACT-PAU-CAMP-001 (Lansdowne camping),https://www.euttaranchal.com/packages/lower-garhwal-hill-stations-tour-package-198,www.euttaranchal.com,7,2026-12-28,1
+SRC-036,activities,website cited on row ACT-PAU-WATER-001 (Bhulla Tal boating) (+1 other record(s) in this dataset),https://www.euttaranchal.com/tourism/things-to-do-in-lansdowne.php,www.euttaranchal.com,5;7,2026-12-28,2
+SRC-037,activities,website cited on row ACT-TGH-AIR-001 (Paragliding - Tehri Lake),https://www.facebook.com/dmtehri053/,www.facebook.com,4,2026-12-28,1
+SRC-038,activities,website cited on row ACT-CPW-WATER-001 (Pancheshwar mahseer angling),https://www.ghumegauttarakhand.com/pancheshwar,www.ghumegauttarakhand.com,7,2026-12-28,1
+SRC-039,activities,website cited on row ACT-BGS-LAND-005 (Panwali Dwar and Maiktoli expedition),https://www.gloriousuttarakhand.com/bageshwar,www.gloriousuttarakhand.com,7,2026-12-28,1
+SRC-040,activities,website cited on row ACT-USN-WATER-003 (Kosi and Pilakhar river angling) (+3 other record(s) in this dataset),https://www.gloriousuttarakhand.com/udham-singh-nagar,www.gloriousuttarakhand.com,7,2026-12-28,4
+SRC-041,activities,"website cited on row ACT-UKT-WATER-001 (White-water rafting - Harsil, Bhagirathi) (+1 other record(s) in this dataset)",https://www.greatadventure.in/rafting,www.greatadventure.in,4,2026-12-28,2
+SRC-042,activities,website cited on row ACT-DD-LAND-006 (Rope course - Hikers Adventure Park) (+2 other record(s) in this dataset),https://www.hikersadventurepark.com,www.hikersadventurepark.com,4,2026-12-28,3
+SRC-043,activities,website cited on row ACT-CPW-WATER-002 (Sharda River angling (Tanakpur)),https://www.india.com/travel/articles/uttarakhand-allows-fishing-angling-again-all-you-need-to-know-about-norms-and-restrictions-4223409,www.india.com,5,2026-12-28,1
+SRC-044,activities,website cited on row ACT-ALM-BIKE-001 (Almora mountain biking),https://www.indianholiday.com/uttarakhand/tourist-attraction/adventure-sports,www.indianholiday.com,5,2026-12-28,1
+SRC-045,activities,website cited on row ACT-NAI-LAND-001 (Mountain Magic zipline) (+4 other record(s) in this dataset),https://www.instagram.com/mountainmagic_/,www.instagram.com,4;7,2026-12-28,5
+SRC-046,activities,website cited on row ACT-NAI-SAFARI-007 (Corbett Phato eco-tourism zone safari),https://www.jimcorbetttravelguide.com/fato-tourism-zone,www.jimcorbetttravelguide.com,4,2026-12-28,1
+SRC-047,activities,website cited on operator OP-G-001 (Jumpin Adventures Pvt Ltd (Jumpin Heights)),https://www.jumpinheights.com,www.jumpinheights.com,,2026-12-28,1
+SRC-048,activities,website cited on row ACT-DD-LAND-003 (Flying Fox (zip-line ride) - Mohan Chatti),https://www.jumpinheights.com/flying-fox-rishikesh/,www.jumpinheights.com,4,2026-12-28,1
+SRC-049,activities,website cited on row ACT-DD-LAND-002 (Giant Swing (Valley Rope Jump) - Mohan Chatti),https://www.jumpinheights.com/giant-swing-rishikesh-height-speed-safety-explained,www.jumpinheights.com,4,2026-12-28,1
+SRC-050,activities,website cited on row ACT-DD-LAND-001 (Bungee Jumping - Mohan Chatti Jump Zone),https://www.jumpinheights.com/rishikesh/,www.jumpinheights.com,4,2026-12-28,1
+SRC-051,activities,"website cited on row ACT-DD-AIR-003 (Skydiving (OTA claim, no dropzone))",https://www.makemytrip.com/activities/skydiving-in-rishikesh-india.html,www.makemytrip.com,7,2026-12-28,1
+SRC-052,activities,website cited on row ACT-PID-LAND-002 (Khaliya Top trek) (+1 other record(s) in this dataset),https://www.munsiyaritreksandtours.com,www.munsiyaritreksandtours.com,6,2026-12-28,2
+SRC-053,activities,website cited on row ACT-DD-LAND-009 (Rope course / Sky Walk - Mussoorie Adventure Park) (+5 other record(s) in this dataset),https://www.mussoorieadventurepark.com,www.mussoorieadventurepark.com,4,2026-12-28,6
+SRC-054,activities,website cited on operator OP-G-003 (River Rafting Rishikesh (riverraftingrishikesh.com)),https://www.riverraftingrishikesh.com/,www.riverraftingrishikesh.com,,2026-12-28,1
+SRC-055,activities,website cited on row ACT-DD-LAND-004 (Rock climbing - Shivalik cliff sites near Rishikesh),https://www.riverraftingrishikesh.com/rock-climbing-rappelling-in-rishikesh.html,www.riverraftingrishikesh.com,4,2026-12-28,1
+SRC-056,activities,website cited on row ACT-DD-LAND-005 (Rappelling - Shivalik cliffs and Neer Garh),https://www.riverraftingrishikesh.in/rappelling-and-rock-climbing-in-rishikesh/,www.riverraftingrishikesh.in,4,2026-12-28,1
+SRC-057,activities,website cited on operator OP-G-009 (Sea Hawk Adventures),https://www.seahawkadventures.com,www.seahawkadventures.com,,2026-12-28,1
+SRC-058,activities,website cited on row ACT-RPR-LAND-001 (Gaurikund-Kedarnath pony and palki ride) (+1 other record(s) in this dataset),https://www.shivgangatravels.com/kedarnath-pony-palki-kandi-rates,www.shivgangatravels.com,4,2026-12-28,2
+SRC-059,activities,website cited on row ACT-NAI-WATER-010 (Naukuchiatal jet skiing),https://www.snazzytrips.in/locations/naukuchiatal-tour-packages,www.snazzytrips.in,7,2026-12-28,1
+SRC-060,activities,website cited on operator OP-G-007 (Team 4 Adventure),https://www.team4adventure.com,www.team4adventure.com,,2026-12-28,1
+SRC-061,activities,website cited on row ACT-DD-WATER-004 (Kayaking courses and trips on the Ganga),https://www.team4adventure.com/kayaking-course-basic,www.team4adventure.com,4,2026-12-28,1
+SRC-062,activities,website cited on row ACT-NAI-WATER-012 (Tumaria Dam proposed water sports),https://www.thekoru.in/tumaria-dam-udham-singh-nagar-new-adventure-tourism-hub-guide,www.thekoru.in,7,2026-12-28,1
+SRC-063,activities,website cited on row ACT-DD-LAND-008 (Zipline / Sky Ride - Mussoorie Adventure Park),https://www.therealadventure.in/mussoorieAdventrurePark.html,www.therealadventure.in,4,2026-12-28,1
+SRC-064,activities,website cited on row ACT-NAI-LAND-005 (Nainital rappelling),https://www.thrillophilia.com/cities/nainital/tags/adventure,www.thrillophilia.com,7,2026-12-28,1
+SRC-065,activities,website cited on row ACT-PID-WATER-001 (Jauljibi white-water rafting) (+1 other record(s) in this dataset),https://www.travel-uttarakhand.com/paragliding-pithoragarh,www.travel-uttarakhand.com,4,2026-12-28,2
+SRC-066,activities,website cited on row ACT-PID-AIR-001 (Pithoragarh paragliding) (+1 other record(s) in this dataset),https://www.travelagain.in/paragliding-in-pithoragarh.htm,www.travelagain.in,4,2026-12-28,2
+SRC-067,activities,website cited on row ACT-CPW-LAND-002 (Purnagiri temple trek) (+1 other record(s) in this dataset),https://www.traviya.com/trip/places-to-visit-in-udham-singh-nagar-india,www.traviya.com,7,2026-12-28,2
+SRC-068,activities,website cited on row ACT-CPW-LAND-001 (Abbott Mount nature walks),https://www.tripnight.com/uttarakhand-tourism/lite/abbott-mount,www.tripnight.com,7,2026-12-28,1
+SRC-069,activities,website cited on row ACT-RPR-WATER-001 (Alaknanda white-water rafting to Rudraprayag) (+1 other record(s) in this dataset),https://www.uktourntravel.com/holiday-packages/alaknanda-rafting.htm,www.uktourntravel.com,4,2026-12-28,2
+SRC-070,activities,website cited on row ACT-CHM-LAND-001 (Mountaineering and expedition base - Joshimath / Auli),https://www.visitchamoli.com,www.visitchamoli.com,5,2026-12-28,1
+SRC-071,activities,website cited on row ACT-PID-SNOW-001 (Munsiyari skiing),https://www.wayntra.com/adventure-activity/skiing/skiing-in-munsiyari,www.wayntra.com,7,2026-12-28,1
+SRC-072,events,cited evidence for event Jageshwar Maha Shivratri Mela (EVT-ALM-003),https://adikailash.io/temples/jageshwar,adikailash.io,,2026-12-28,1
+SRC-073,events,official source for event Nanda Devi Mela Almora (EVT-ALM-001) (+3 other record(s) in this dataset),https://almora.nic.in/fairs-festivals,almora.nic.in,,2026-12-28,4
+SRC-074,events,cited evidence for event Doonagiri Mela (EVT-ALM-010),https://almoraonline.com/almora-festivals,almoraonline.com,,2026-12-28,1
+SRC-075,events,official source for event Uttarayani Mela Bageshwar (EVT-BGS-001),https://bageshwar.nic.in/culture-heritage,bageshwar.nic.in,,2026-12-28,1
+SRC-076,events,cited evidence for event Mosta Devata Temple Mela (EVT-PID-002),https://citypithoragarh.com,citypithoragarh.com,,2026-12-28,1
+SRC-077,events,organiser/source cited in recurring projection for Vaikunth Chaturdashi Mela Srinagar (EVT-PAU-003),https://deepscienceresearch.com/dsr/catalog/download/648/2852/5198,deepscienceresearch.com,,2026-12-28,1
+SRC-078,events,cited evidence for event Atariya Temple Navratri Mela (EVT-USN-003),https://devbhutiuttarakhand.com/udham-singh-nagar.html,devbhutiuttarakhand.com,,2026-12-28,1
+SRC-079,events,cited evidence for event Nainital Winter Carnival (EVT-NAI-001),https://doonpaparazzi.com/,doonpaparazzi.com,,2026-12-28,1
+SRC-080,events,cited evidence for event Kasar Devi Mela (EVT-ALM-005),https://ejaa.in/blogs/news/uttarakhand-winter-festivals-dates-traditions-jewellery,ejaa.in,,2026-12-28,1
+SRC-081,events,cited evidence for event Kautik International Student Film Festival (EVT-NAI-006),https://en.wikipedia.org/wiki/Kautik_International_Student_Film_Festival,en.wikipedia.org,,2026-12-28,1
+SRC-082,events,cited evidence for event Nanda Devi Raj Jat Yatra (full 12-year cycle from Nauti) (EVT-CHM-001),https://exploringwings.in/how-to-be-a-part-of-nanda-devi-raj-jaat-yatra,exploringwings.in,,2026-12-28,1
+SRC-083,events,official source for event Kautik International Student Film Festival (EVT-NAI-006),https://filmfreeway.com/KautikInternationalFilmFestival,filmfreeway.com,,2026-12-28,1
+SRC-084,events,cited evidence for event Hilljatra (EVT-PID-001) (+1 other record(s) in this dataset),https://fullstopindia.com/festivals-of-uttarakhand,fullstopindia.com,,2026-12-28,2
+SRC-085,events,organiser/source cited in recurring projection for Bissu Mela Jaunsar-Bawar (EVT-DD-021),https://garhwalpost.in/bissu-mela-jaunsari-tribes-unique-cultural-celebration,garhwalpost.in,,2026-12-28,1
+SRC-086,events,organiser/source cited in recurring projection for Mussoorie Winterline Carnival (EVT-DD-006),https://garhwalpost.in/mussoorie-to-host-winterline-carnival-from-24-dec,garhwalpost.in,,2026-12-28,1
+SRC-087,events,organiser/source cited in recurring projection for Gauchar Mela (EVT-CHM-003),https://ghughuti.org/uttarakhand-culture/uttarakhand-cultural-festivals/,ghughuti.org,,2026-12-28,1
+SRC-088,events,official source for event Vasantotsav annual flower show Dehradun (EVT-DD-008),https://governoruk.gov.in/02-02-2026-vasantotsav-to-be-organised-at-lok-bhavan-dehradun-from-27-february-to-01-march,governoruk.gov.in,,2026-12-28,1
+SRC-089,events,organiser/source cited in recurring projection for Jhanda Mela Dehradun (EVT-DD-007),https://haridwar.nic.in,haridwar.nic.in,,2026-12-28,1
+SRC-090,events,official source for event Kanwar Yatra (Kanwar Mela) Haridwar (EVT-HAR-003),https://haridwar.nic.in/festival/kanwar-yatra/,haridwar.nic.in,,2026-12-28,1
+SRC-091,events,official source for event Haridwar Ardh Kumbh Mela 2027 (EVT-HAR-001),https://haridwarkumbh.uk.gov.in,haridwarkumbh.uk.gov.in,,2026-12-28,1
+SRC-092,events,cited evidence for event Uttarayani Mela Bageshwar (EVT-BGS-001),https://hindi.news18.com/news/uttarakhand/bageshwar-uttarayani-mela-2026-grand-inauguration-colorful-jhanki-cultural-programs-kumaon-tradition-local18-10061550.html,hindi.news18.com,,2026-12-28,1
+SRC-093,events,cited evidence for event Nanda Devi Badi Jat 2026 (Kurud committee) (EVT-CHM-002),https://hotelsinhaldwani.com/news-events/nanda-devi-raj-jat-yatra,hotelsinhaldwani.com,,2026-12-28,1
+SRC-094,events,stale or unconfirmed URL/claim for Uttarayani Mela Bageshwar (EVT-BGS-001),https://hotelsinhaldwani.com/news-events/uttarayani-mela-bageshwar-2027,hotelsinhaldwani.com,,2026-12-28,1
+SRC-095,events,organiser/source cited in recurring projection for Jhanda Mela Dehradun (EVT-DD-007),https://indiago.app/en/festivals/jhanda-ji-mela,indiago.app,,2026-12-28,1
+SRC-096,events,official source for event Ganga Aarti at Parmarth Niketan Swargashram Rishikesh (EVT-DD-005),https://internationalyogafestival.org/,internationalyogafestival.org,,2026-12-28,1
+SRC-097,events,official source for event International Yoga Festival 2027 (EVT-DD-001),https://internationalyogafestival.org/event/international-yoga-festival-2027,internationalyogafestival.org,,2026-12-28,1
+SRC-098,events,registration URL for event International Yoga Festival 2027 (EVT-DD-001),https://internationalyogafestival.org/register/,internationalyogafestival.org,,2026-12-28,1
+SRC-099,events,official source for event Nanda Devi Mela Nainital (Nanda Devi Mahotsav) (EVT-NAI-002) (+3 other record(s) in this dataset),https://kumaon.gov.in/nanda-devi-fair,kumaon.gov.in,,2026-12-28,4
+SRC-100,events,cited evidence for event Somnath Mela Masi (EVT-ALM-009),https://lakshminarayanlenasia.com/articles/Uttaranchal.pdf,lakshminarayanlenasia.com,,2026-12-28,1
+SRC-101,events,cited evidence for event Nanda Devi Raj Jat Yatra (full 12-year cycle from Nauti) (EVT-CHM-001),https://neuzwala.com/controversy-over-nanda-devi-rajjat-yatra-dates-administration-in-confusion-know-the-full-story,neuzwala.com,,2026-12-28,1
+SRC-102,events,cited evidence for event Nainital Winter Carnival (EVT-NAI-001),https://newstrack.com/uttar-pradesh/nainital-winter-carnival-2026-december-27-to-29-655673,newstrack.com,,2026-12-28,1
+SRC-103,events,cited evidence for event Udhamsingh Nagar Carnival Saras Aajivika Mela (EVT-USN-001),https://newstrack.com/uttarakhand/udhamsingh-nagar-saras-mela-2026-dhami-development-projects-578319,newstrack.com,,2026-12-28,1
+SRC-104,events,organiser/source cited in recurring projection for Kanwar Yatra (Kanwar Mela) Haridwar (EVT-HAR-003),https://panchangbodh.com/kanwar-yatra,panchangbodh.com,,2026-12-28,1
+SRC-105,events,official source for event Gindi Mela (EVT-PAU-001) (+2 other record(s) in this dataset),https://pauri.nic.in/fairs-festivals,pauri.nic.in,,2026-12-28,3
+SRC-106,events,official source for event Doon Book Festival (EVT-DD-010),https://pib.gov.in/PressReleasePage.aspx?PRID=2248518,pib.gov.in,,2026-12-28,1
+SRC-107,events,official source for event Nanda Devi Mela Johar Valley (Munsiyari-Milam-Martoli) (EVT-PID-005) (+1 other record(s) in this dataset),https://pithoragarh.nic.in/courts,pithoragarh.nic.in,,2026-12-28,2
+SRC-108,events,organiser/source cited in recurring projection for Ganga Aarti (Maha Ganga Aarti) at Triveni Ghat Rishikesh (EVT-DD-004),https://planyourpackage.com/blogs/triveni-ghat-rishikesh-2026-complete-guide,planyourpackage.com,,2026-12-28,1
+SRC-109,events,organiser/source cited in recurring projection for Kanwar Yatra (Kanwar Mela) Haridwar (EVT-HAR-003),https://prokerala.com/festivals/kanwar-yatra.html,prokerala.com,,2026-12-28,1
+SRC-110,events,organiser/source cited in recurring projection for Ramman festival Saloor-Dungra (EVT-CHM-004),https://raimatiuttarakhand.com/festivals-of-uttarakhand,raimatiuttarakhand.com,,2026-12-28,1
+SRC-111,events,cited evidence for event Purnagiri Mela Tanakpur (EVT-CPW-002),https://rankersdomain.com?p=2333,rankersdomain.com?p=2333,,2026-12-28,1
+SRC-112,events,organiser/source cited in recurring projection for Chamba fair Tehri Garhwal (EVT-TGH-004),https://scroll.in/article/806718/in-the-hills-of-uttarakhand-a-mela-this-week-celebrates-a-military-hero-india-has-forgotten,scroll.in,,2026-12-28,1
+SRC-113,events,cited evidence for event Devidhura Bagwal Mela (EVT-CPW-001),https://thenortherngazette.com/index.php/2026/08/28/devidhura-bagwal-concludes-in-eight-minutes-as-thousands-witness-traditional-fruit-pelting-ritual,thenortherngazette.com,,2026-12-28,1
+SRC-114,events,cited evidence for event Himalayan Echoes (Nainital) (EVT-NAI-011),https://timesofindia.indiatimes.com/city/dehradun/himalayan-echoes-festival-opens-in-nainital-with-focus-on-mountain-ecology/articleshow/135372745.cms,timesofindia.indiatimes.com,,2026-12-28,1
+SRC-115,events,organiser/source cited in recurring projection for Ganga Aarti at Har Ki Pauri Haridwar (EVT-HAR-002),https://traveltriangle.com/uttarakhand-tourism/haridwar/things-to-do/ganga-aarti/timings,traveltriangle.com,,2026-12-28,1
+SRC-116,events,stale or unconfirmed URL/claim for Ultimate Uttarakhand MTB Challenge (EVT-NAI-010),https://tripmyindia.in/uttarachhand-tourism-calendar,tripmyindia.in,,2026-12-28,1
+SRC-117,events,cited evidence for event Ultimate Uttarakhand MTB Challenge (5th edition) (EVT-NAI-010) (+2 other record(s) in this dataset),https://tripmyindia.in/uttarakhand-tourism-calendar,tripmyindia.in,,2026-12-28,3
+SRC-118,events,organiser/source cited in recurring projection for Magh Mela Uttarkashi (EVT-UKT-005),https://triuttarakhand.in/tri-turismo/fairs-and-festivals,triuttarakhand.in,,2026-12-28,1
+SRC-119,events,cited evidence for event Nanda Devi Mela Johar Valley (Munsiyari-Milam-Martoli) (EVT-PID-005),https://www.aipanhouse.com/festivals/nanda-devi-mela,www.aipanhouse.com,,2026-12-28,1
+SRC-120,events,official source for event Almora Literature Festival (EVT-ALM-007),https://www.almoraliteraturefestival.org,www.almoraliteraturefestival.org,,2026-12-28,1
+SRC-121,events,cited evidence for event Uttarayani Mela Bageshwar (EVT-BGS-001),https://www.amarujala.com/uttarakhand/bageshwar/a-seven-day-fair-in-the-town-of-bageshwar-a-legacy-of-centuries-2026-01-13,www.amarujala.com,,2026-12-28,1
+SRC-122,events,cited evidence for event Devidhura Bagwal Mela (EVT-CPW-001),https://www.bhaskar.com/local/uttarakhand/champawat/news/devidhura-bagwal-mela-2026-champawat-maa-varahi-dham-pushkar-singh-dhami-138864204.html,www.bhaskar.com,,2026-12-28,1
+SRC-123,events,cited evidence for event Nanda Devi Mela Nainital (Nanda Devi Mahotsav) (EVT-NAI-002),https://www.bhaskar.com/local/uttarakhand/nainital/news/nainital-nanda-devi-mela-preparations-meeting-lalit-mohan-ryal-138509599.html,www.bhaskar.com,,2026-12-28,1
+SRC-124,events,cited evidence for event Chaiti Mela Kashipur (EVT-USN-004),https://www.bhaskar.com/local/uttarakhand/udham-singh-nagar-rudrapur/news/chaiti-mela-maa-bal-sundari-kashipur-137530314.html,www.bhaskar.com,,2026-12-28,1
+SRC-125,events,cited evidence for event Pantnagar Kisan Mela (GBPUAT) (EVT-USN-005),https://www.bhaskar.com/local/uttarakhand/udham-singh-nagar-rudrapur/news/pantnagar-kisan-mela-inauguration-governor-gurmeet-singh-agriculture-fair-139178141.html,www.bhaskar.com,,2026-12-28,1
+SRC-126,events,cited evidence for event Rudrapur Ramleela and Dussehra Mela (EVT-USN-002),https://www.bhaskar.com/local/uttarakhand/udham-singh-nagar-rudrapur/news/rudrapur-ramleela-dussehra-mela-preparations-mayor-vikas-sharma-139029017.html,www.bhaskar.com,,2026-12-28,1
+SRC-127,events,cited evidence for event Purnagiri Mela Tanakpur (EVT-CPW-002),https://www.bhaskar.com/local/uttarakhand/udham-singh-nagar-rudrapur/news/uttar-pradesh-pilgrims-reach-purnagiri-mela-khatima-yatra-137392216.html,www.bhaskar.com,,2026-12-28,1
+SRC-128,events,cited evidence for event Nanda Devi Raj Jat Yatra (full 12-year cycle from Nauti) (EVT-CHM-001) (+2 other record(s) in this dataset),https://www.chardhamtour.in/blog/festivals-of-uttarakhand,www.chardhamtour.in,,2026-12-28,3
+SRC-129,events,cited evidence for event Harela Mela Bhimtal (EVT-NAI-008) (+1 other record(s) in this dataset),https://www.citybit.in/india/uttarakhand/nainital-uttarakhand-history-culture-and-attractions-of-nainital,www.citybit.in,,2026-12-28,2
+SRC-130,events,cited evidence for event Hilljatra (EVT-PID-001),https://www.dionfest.com/hilljatra-festival-pithoragarh,www.dionfest.com,,2026-12-28,1
+SRC-131,events,cited evidence for event Nainital Literature Festival (EVT-NAI-007),https://www.etvbharat.com/hi/state/many-people-from-the-literary-and-film-world-will-participate-in-the-literature-festival-in-nainital-uttarakhand-news-uts26031000534,www.etvbharat.com,,2026-12-28,1
+SRC-132,events,organiser/source cited in recurring projection for Gauchar Mela (EVT-CHM-003),https://www.euttaranchal.com/culture/fairs-and-festivals-of-uttarakhand.php,www.euttaranchal.com,,2026-12-28,1
+SRC-133,events,cited evidence for event Syalde Bikhauti Mela (EVT-ALM-004),https://www.euttaranchal.com/tourism/ranikhet-excursions.php,www.euttaranchal.com,,2026-12-28,1
+SRC-134,events,cited evidence for event Syalde Bikhauti Mela (EVT-ALM-004),https://www.exploreshareinspire.com/2026/04/syalde-bikhoti-mela-rituals-history.html,www.exploreshareinspire.com,,2026-12-28,1
+SRC-135,events,official source for event 6th Sarmang Dehradun Marathon (EVT-DD-003),https://www.facebook.com/sarmangDehradunMarathon,www.facebook.com,,2026-12-28,1
+SRC-136,events,cited evidence for event Nanda Devi Badi Jat 2026 (Kurud committee) (EVT-CHM-002),https://www.freepressjournal.in/lifestyle/what-is-nanda-devi-raj-jat-uttarakhands-iconic-pilgrimage-to-commence-in-september-2026-know-about-the-himalayan-mahakumbh,www.freepressjournal.in,,2026-12-28,1
+SRC-137,events,cited evidence for event Kasar Devi Mela (EVT-ALM-005) (+1 other record(s) in this dataset),https://www.indiatravelogue.com/dest/up/up7.html,www.indiatravelogue.com,,2026-12-28,2
+SRC-138,events,registration URL for event Nainital Ultra Winter Edition 2027 (EVT-NAI-005),https://www.instagram.com/ultrawarriorindia/,www.instagram.com,,2026-12-28,1
+SRC-139,events,official source for event 14th National Canoe Slalom Championship (EVT-DD-002),https://www.instagram.com/uttarakhand_tourismofficial/,www.instagram.com,,2026-12-28,1
+SRC-140,events,cited evidence for event Kausani Janmashtami Mela (EVT-BGS-004),https://www.jagran.com/uttarakhand/nainital-shri-krishna-janmashtami-janmashtami-fair-begins-in-kausani-bageshwar-22989488.html,www.jagran.com,,2026-12-28,1
+SRC-141,events,official source for event Nainital Monsoon Mountain Marathon (NM3) (EVT-NAI-003) (+1 other record(s) in this dataset),https://www.run2live.in/events,www.run2live.in,,2026-12-28,2
+SRC-142,events,organiser/source cited in recurring projection for Bissu Mela Jaunsar-Bawar (EVT-DD-021),https://www.youtube.com/watch?v=82bO3wCK3TY,www.youtube.com,,2026-12-28,1
+SRC-143,events,organiser/source cited in recurring projection for Maund Mela Aglar valley (EVT-TGH-003),https://www.youtube.com/watch?v=j0UPcW0PLMM,www.youtube.com,,2026-12-28,1
+SRC-144,wildlife,evidence URL for zoos-and-facilities FAC-002,http://www.nainitalzoo.org.in/,www.nainitalzoo.org.in,3,2026-12-28,1
+SRC-145,wildlife,evidence URL for protected-areas PA-CR-003,http://www.pawalgarh.org/docs/Uttarakhand-Spring-Bird-Festival-Bulletin-no-1-Aug-2014.pdf,www.pawalgarh.org,"2,5",2026-12-28,1
+SRC-146,wildlife,official website for protected area Corbett National Park (PA-NP-001) (+9 other record(s) in this dataset),https://corbettgov.org/,corbettgov.org,"1,2",2026-12-28,10
+SRC-147,wildlife,website cited on row FAC-008 (Corbett Butterfly Park (Kyari)),https://corbettgov.org/butterfly.html,corbettgov.org,2,2026-12-28,1
+SRC-148,wildlife,evidence URL for protected-areas PA-NP-001,https://corbettgov.org/faq.html,corbettgov.org,"1,2",2026-12-28,1
+SRC-149,wildlife,evidence URL for zoos-and-facilities FAC-007 (+2 other record(s) in this dataset),https://corbettgov.org/index.html,corbettgov.org,2;5,2026-12-28,3
+SRC-150,wildlife,website cited on row FAC-007 (Corbett Interpretation Centre),https://corbettgov.org/interpretation.html,corbettgov.org,2,2026-12-28,1
+SRC-151,wildlife,evidence URL for protected-areas PA-NP-001 (+4 other record(s) in this dataset),https://corbettgov.org/junglesafari.html,corbettgov.org,"1,2",2026-12-28,5
+SRC-152,wildlife,evidence URL for protected-areas PA-NP-001 (+11 other record(s) in this dataset),https://corbettgov.org/pricing.html,corbettgov.org,"1,2",2026-12-28,12
+SRC-153,wildlife,website cited on row FAC-006 (Dhela Rescue and Rehabilitation Centre (Corbett Tiger Reserve)),https://corbettgov.org/rescue.html,corbettgov.org,2,2026-12-28,1
+SRC-154,wildlife,official website for protected area Sonanadi Wildlife Sanctuary (PA-WLS-001) (+1 other record(s) in this dataset),https://corbettgov.org/sonanadi.html,corbettgov.org,"1,2",2026-12-28,2
+SRC-155,wildlife,official website for protected area Corbett National Park (PA-NP-001) (+1 other record(s) in this dataset),https://corbettonline.uk.gov.in/,corbettonline.uk.gov.in,"1,2",2026-12-28,2
+SRC-156,wildlife,evidence URL for zoos-and-facilities FAC-001,https://cza.nic.in/uploads/documents/reports/english/AR_dehradunzoo_2425.pdf,cza.nic.in,1,2026-12-28,1
+SRC-157,wildlife,evidence URL for zoos-and-facilities FAC-001,https://dehradunzoo.com/deer-park,dehradunzoo.com,1,2026-12-28,1
+SRC-158,wildlife,evidence URL for zoos-and-facilities FAC-002,https://en.wikipedia.org/wiki/G._B._Pant_High_Altitude_Zoo,en.wikipedia.org,3,2026-12-28,1
+SRC-159,wildlife,evidence URL for protected-areas PA-CR-004,https://en.wikipedia.org/wiki/Naina_Devi_Himalayan_Bird_Conservation_Reserve,en.wikipedia.org,1,2026-12-28,1
+SRC-160,wildlife,evidence URL for protected-areas PA-NP-003,https://en.wikipedia.org/wiki/Nanda_devi_national_park,en.wikipedia.org,1,2026-12-28,1
+SRC-161,wildlife,evidence URL for protected-areas PA-NP-001 (+19 other record(s) in this dataset),https://forest.uk.gov.in/wildlife-management,forest.uk.gov.in,"1,2;2;1;2,5",2026-12-28,20
+SRC-162,wildlife,evidence URL for protected-areas PA-NP-004,https://informatics.nic.in/news/1542,informatics.nic.in,1,2026-12-28,1
+SRC-163,wildlife,evidence URL for protected-areas PA-CR-002,https://jhilmil.in/about,jhilmil.in,"1,2",2026-12-28,1
+SRC-164,wildlife,evidence URL for safari-zones SF-JHILMIL-001,https://junglesafaribharat.com/uttarakhand/jhilmil-jheel-reserve.php,junglesafaribharat.com,,2026-12-28,1
+SRC-165,wildlife,evidence URL for protected-areas PA-ER-001,https://mapsforupsc.com/elephant-reserves-in-india,mapsforupsc.com,5,2026-12-28,1
+SRC-166,wildlife,official website for protected area Nandhaur Wildlife Sanctuary (PA-WLS-002),https://nandhaurwildlife.uk.gov.in,nandhaurwildlife.uk.gov.in,"1,2",2026-12-28,1
+SRC-167,wildlife,evidence URL for protected-areas PA-WLS-002 (+1 other record(s) in this dataset),https://nandhaurwildlife.uk.gov.in/,nandhaurwildlife.uk.gov.in,"1,2",2026-12-28,2
+SRC-168,wildlife,evidence URL for protected-areas PA-WLS-002 (+3 other record(s) in this dataset),https://nandhaurwildlife.uk.gov.in/news-media,nandhaurwildlife.uk.gov.in,"1,2",2026-12-28,4
+SRC-169,wildlife,evidence URL for protected-areas PA-WLS-002,https://nandhaurwildlife.uk.gov.in/pdfs/guidelines_to_be_followed_by_tourists.pdf,nandhaurwildlife.uk.gov.in,"1,2",2026-12-28,1
+SRC-170,wildlife,evidence URL for protected-areas PA-WLS-002,https://nandhaurwildlife.uk.gov.in/publications/1,nandhaurwildlife.uk.gov.in,"1,2",2026-12-28,1
+SRC-171,wildlife,official website for protected area Nanda Devi National Park (PA-NP-003) (+2 other record(s) in this dataset),https://ndnp.in,ndnp.in,1,2026-12-28,3
+SRC-172,wildlife,evidence URL for zoos-and-facilities FAC-001,https://nndehradun.uk.gov.in/places-centres/malsi-deer-park/,nndehradun.uk.gov.in,1,2026-12-28,1
+SRC-173,wildlife,evidence URL for protected-areas PA-NP-001 (+3 other record(s) in this dataset),https://ntca.gov.in/assets/uploads/briefnote/corbett.pdf,ntca.gov.in,"1,2;2",2026-12-28,4
+SRC-174,wildlife,evidence URL for safari-zones SF-JHILMIL-001,https://rajajinationalparkofficial.com/jhilmil-jheel.php,rajajinationalparkofficial.com,,2026-12-28,1
+SRC-175,wildlife,official website for protected area Rajaji National Park (PA-NP-002) (+2 other record(s) in this dataset),https://rajajitigerreserve.uk.gov.in/,rajajitigerreserve.uk.gov.in,"1,2;2",2026-12-28,3
+SRC-176,wildlife,evidence URL for protected-areas PA-NP-002,https://rajajitigerreserve.uk.gov.in/About.aspx,rajajitigerreserve.uk.gov.in,"1,2",2026-12-28,1
+SRC-177,wildlife,evidence URL for protected-areas PA-NP-002 (+7 other record(s) in this dataset),https://rajajitigerreserve.uk.gov.in/jungle-safari-booking.aspx,rajajitigerreserve.uk.gov.in,"1,2;2",2026-12-28,8
+SRC-178,wildlife,evidence URL for protected-areas PA-CR-002,https://rhinoresourcecenter.com/wp-content/uploads/2024/06/1717339756.pdf,rhinoresourcecenter.com,"1,2",2026-12-28,1
+SRC-179,wildlife,evidence URL for protected-areas PA-CR-001,https://rsis.ramsar.org/RISapp/files/31435783/documents/IN2437_lit200601.pdf,rsis.ramsar.org,1,2026-12-28,1
+SRC-180,wildlife,evidence URL for protected-areas PA-CR-001,https://rsis.ramsar.org/RISapp/files/RISrep/IN2437RIS_2010_en.pdf,rsis.ramsar.org,1,2026-12-28,1
+SRC-181,wildlife,official website for protected area Asan Conservation Reserve (PA-CR-001),https://rsis.ramsar.org/ris/2437,rsis.ramsar.org,1,2026-12-28,1
+SRC-182,wildlife,evidence URL for safari-zones SF-NANDHAUR-002,https://site.outlookindia.com/traveller/ot-getaway-guides/uttarakhand-nandhaur-wildlife-sanctuary,site.outlookindia.com,,2026-12-28,1
+SRC-183,wildlife,evidence URL for zoos-and-facilities FAC-009,https://timesofindia.indiatimes.com/city/dehradun/dehradun-to-get-first-butterfly-park-in-uttarakhand/articleshow/52691924.cms,timesofindia.indiatimes.com,5,2026-12-28,1
+SRC-184,wildlife,evidence URL for zoos-and-facilities FAC-004 (+2 other record(s) in this dataset),https://timesofindia.indiatimes.com/city/dehradun/uttarakhands-wildlife-rescue-centres-strained-beyond-capacity/articleshow/127723850.cms,timesofindia.indiatimes.com,7;2,2026-12-28,3
+SRC-185,wildlife,evidence URL for zoos-and-facilities FAC-003,https://uk.trip.com/travel-guide/attraction/almora/almora-zoo-141258365,uk.trip.com,7,2026-12-28,1
+SRC-186,wildlife,official website for protected area Binsar Wildlife Sanctuary (PA-WLS-005),https://uttarakhandtourism.gov.in/destination/binsar,uttarakhandtourism.gov.in,1,2026-12-28,1
+SRC-187,wildlife,official website for protected area Gangotri National Park (PA-NP-005),https://uttarakhandtourism.gov.in/destination/gangotri-national-park,uttarakhandtourism.gov.in,1,2026-12-28,1
+SRC-188,wildlife,official website for protected area Govind Pashu Vihar National Park (PA-NP-006) (+1 other record(s) in this dataset),https://uttarakhandtourism.gov.in/destination/govind-national-park,uttarakhandtourism.gov.in,1,2026-12-28,2
+SRC-189,wildlife,official website for protected area Kedarnath Wildlife Sanctuary (PA-WLS-004),https://uttarakhandtourism.gov.in/destination/kedarnath-wildlife-sanctuary,uttarakhandtourism.gov.in,1,2026-12-28,1
+SRC-190,wildlife,official website for protected area Valley of Flowers National Park (PA-NP-004),https://uttarakhandtourism.gov.in/destination/valley-of-flowers,uttarakhandtourism.gov.in,1,2026-12-28,1
+SRC-191,wildlife,evidence URL for protected-areas PA-CR-002,https://v1.wii.gov.in/nmcg/protected-areas-along-ganga/jhilmil-jhil-conservation-reserve,v1.wii.gov.in,"1,2",2026-12-28,1
+SRC-192,wildlife,evidence URL for protected-areas PA-BR-001,https://v1.wii.gov.in/nmcg/protected-areas-along-ganga/nandadevi-biosphere-reserve,v1.wii.gov.in,1,2026-12-28,1
+SRC-193,wildlife,evidence URL for protected-areas PA-ER-001,https://vajiramandravi.com/current-affairs/elephant-reserves-in-india,vajiramandravi.com,5,2026-12-28,1
+SRC-194,wildlife,evidence URL for protected-areas PA-NP-003 (+2 other record(s) in this dataset),https://whc.unesco.org/en/list/335,whc.unesco.org,1,2026-12-28,3
+SRC-195,wildlife,evidence URL for zoos-and-facilities FAC-010,https://www.aninews.in/news/national/general-news/uttarakhand-opens-its-first-butterfly-gallery-in-dehradun-over-100-species-displayed20250409090306,www.aninews.in,7,2026-12-28,1
+SRC-196,wildlife,evidence URL for protected-areas PA-ER-001,https://www.bookofexams.in/notes/elephant-reserves-in-india-2026,www.bookofexams.in,5,2026-12-28,1
+SRC-197,wildlife,evidence URL for zoos-and-facilities FAC-011,https://www.corbetttourism.com/sitabani-jeep-safari-zone.html,www.corbetttourism.com,5,2026-12-28,1
+SRC-198,wildlife,evidence URL for zoos-and-facilities FAC-009,https://www.dooncircle.com/butterfly-park-lachhiwala,www.dooncircle.com,5,2026-12-28,1
+SRC-199,wildlife,evidence URL for protected-areas PA-CR-003,https://www.drishtiias.com/state-pcs-current-affairs/uttarakhand-renames-pawalgarh-conservation-reserve,www.drishtiias.com,"2,5",2026-12-28,1
+SRC-200,wildlife,evidence URL for zoos-and-facilities FAC-003 (+2 other record(s) in this dataset),https://www.etvbharat.com/en/offbeat/hosting-big-cats-at-rescue-centres-in-uttarakhand-is-no-easy-task-but-a-drain-on-coffers-enn26050502423,www.etvbharat.com,7,2026-12-28,3
+SRC-201,wildlife,evidence URL for protected-areas PA-ER-001,https://www.gktoday.in/major-elephant-landscapes-of-india,www.gktoday.in,5,2026-12-28,1
+SRC-202,wildlife,evidence URL for zoos-and-facilities FAC-003,https://www.hireacamp.com/places/almora-zoo,www.hireacamp.com,7,2026-12-28,1
+SRC-203,wildlife,official website for protected area Gangotri National Park (PA-NP-005),https://www.incredibleindia.gov.in/en/uttarkashi/gangotri-national-park,www.incredibleindia.gov.in,1,2026-12-28,1
+SRC-204,wildlife,evidence URL for zoos-and-facilities FAC-010,https://www.mid-day.com/lifestyle/nature-and-wildlife/article/uttarakhand-first-butterfly-gallery-opens-in-dehradun-with-over-100-species-displayed-23516021,www.mid-day.com,7,2026-12-28,1
+SRC-205,wildlife,evidence URL for zoos-and-facilities FAC-002,https://www.nainital.info/attractions/nainital-zoo,www.nainital.info,3,2026-12-28,1
+SRC-206,wildlife,evidence URL for zoos-and-facilities FAC-002,https://www.nainitaltourism.org.in/nainital-zoo,www.nainitaltourism.org.in,3,2026-12-28,1
+SRC-207,wildlife,evidence URL for zoos-and-facilities FAC-010,https://www.ndtv.com/india-news/uttarakhand-opens-first-ever-butterfly-gallery-in-dehradun-8106590,www.ndtv.com,7,2026-12-28,1
+SRC-208,wildlife,evidence URL for zoos-and-facilities FAC-003 (+3 other record(s) in this dataset),https://www.newindianexpress.com/india/2026/Aug/07/uttarakhand-rescue-centres-overflow-as-human-wildlife-conflict-intensifies,www.newindianexpress.com,7;2,2026-12-28,4
+SRC-209,wildlife,evidence URL for zoos-and-facilities FAC-012,https://www.openstreetmap.org/node/10940047838,www.openstreetmap.org,6,2026-12-28,1
+SRC-210,wildlife,evidence URL for safari-zones SF-JHILMIL-001,https://www.rajaji-nationalpark.co.in/jhilmil-jheel-conservation-reserve.html,www.rajaji-nationalpark.co.in,,2026-12-28,1
+SRC-211,wildlife,official website for protected area Sitabani Conservation Reserve (PA-CR-003) (+1 other record(s) in this dataset),https://www.sitabanigov.org/,www.sitabanigov.org,"2,5",2026-12-28,2
+SRC-212,wildlife,evidence URL for protected-areas PA-CR-003 (+1 other record(s) in this dataset),https://www.sitabanigov.org/inner.php?id=NA%3D%3D,www.sitabanigov.org,"2,5",2026-12-28,2
+SRC-213,wildlife,evidence URL for zoos-and-facilities FAC-009,https://www.uttarakhandheaven.in/2023/01/lachhiwala-nature-park-doiwala-dehradun.html,www.uttarakhandheaven.in,5,2026-12-28,1
+SRC-214,wildlife,evidence URL for protected-areas PA-WLS-002,https://www.wikidata.org/wiki/Q6963221,www.wikidata.org,"1,2",2026-12-28,1

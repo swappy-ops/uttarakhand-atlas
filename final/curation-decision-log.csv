@@ -1,0 +1,163 @@
+record_id,dataset,location,activity_category,district,decision,slot_rank,reason
+ACT-DD-LAND-001,activities,Mohanchatti,bungee_jumping,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated; no sponsorship or payment consideration"
+ACT-DD-LAND-002,activities,Mohanchatti,giant_swing,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated; no sponsorship or payment consideration"
+ACT-DD-LAND-003,activities,Mohanchatti,flying_fox,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated; no sponsorship or payment consideration"
+ACT-DD-WATER-001,activities,Shivpuri,white_water_rafting,Dehradun,SELECTED,1,"selected on slot 1, seasonal, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-WATER-002,activities,Nim Beach,white_water_rafting,Dehradun,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-DD-WATER-003,activities,Marine Drive,white_water_rafting,Dehradun,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-DD-WATER-004,activities,Tapovan,kayaking,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-LAND-004,activities,Rishikesh,rock_climbing,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-LAND-005,activities,Rishikesh,rappelling,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-LAND-006,activities,Rishikesh,rope_course,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-LAND-007,activities,Rishikesh,ziplining,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-LAND-008,activities,Buranskhanda,ziplining,Dehradun,EXCLUDED,0,not selected
+ACT-DD-LAND-009,activities,Buranskhanda,rope_course,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-LAND-010,activities,Buranskhanda,rock_climbing,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-LAND-011,activities,Buranskhanda,rappelling,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-LAND-012,activities,Buranskhanda,horse_riding,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-CAMP-001,activities,Buranskhanda,camping,Dehradun,EXCLUDED,0,not selected
+ACT-DD-CAMP-002,activities,Rishikesh,camping,Dehradun,EXCLUDED,0,not selected
+ACT-DD-SAFARI-001,activities,Motichur,wildlife_safari,Dehradun,SELECTED,1,"selected on slot 1, seasonal, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-SAFARI-002,activities,Mohand,wildlife_safari,Dehradun,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-DD-AIR-001,activities,Maldevta,paragliding,Dehradun,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-DD-AIR-002,activities,Hathipaon,hot_air_balloon,Dehradun,EXCLUDED,0,status PROPOSED; not a current visitor experience
+ACT-DD-AIR-003,activities,Rishikesh,skydiving,Dehradun,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-DD-LAND-013,activities,Dehradun,caving,Dehradun,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-DD-BIKE-001,activities,Dehradun,road_cycling,Dehradun,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 5, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-DD-BIKE-002,activities,Mussoorie,mountain_biking,Dehradun,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-HAR-SAFARI-001,activities,Chilla,wildlife_safari,Haridwar,SELECTED,1,"selected on slot 1, seasonal, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-HAR-SAFARI-002,activities,Jhilmil,wildlife_safari,Haridwar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-HAR-WATER-001,activities,Haridwar,boating,Haridwar,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-TGH-WATER-001,activities,Koti Colony,water_sports,Tehri Garhwal,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-TGH-WATER-002,activities,Koti Colony,jet_skiing,Tehri Garhwal,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-TGH-WATER-003,activities,Koti Colony,kayaking,Tehri Garhwal,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 5, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-TGH-WATER-004,activities,Koti Colony,boating,Tehri Garhwal,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-TGH-WATER-005,activities,Koti Colony,parasailing,Tehri Garhwal,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-TGH-WATER-006,activities,Koti Colony,water_skiing,Tehri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-TGH-WATER-007,activities,Koti Colony,canoeing,Tehri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-TGH-WATER-008,activities,Kaudiyala,white_water_rafting,Tehri Garhwal,SELECTED,1,"selected on slot 1, seasonal, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-TGH-AIR-001,activities,New Tehri,paragliding,Tehri Garhwal,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-UKT-LAND-001,activities,Uttarkashi,mountaineering,Uttarkashi,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-UKT-SNOW-001,activities,Dayara Bugyal,skiing,Uttarkashi,SELECTED,1,"selected on slot 1, seasonal, medium confidence, source tier 5, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-UKT-WATER-001,activities,Harsil,white_water_rafting,Uttarkashi,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-UKT-WATER-002,activities,Uttarkashi,angling,Uttarkashi,SELECTED,1,"selected on slot 1, seasonal, medium confidence, source tier 1, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-UKT-CAMP-001,activities,Raithal,camping,Uttarkashi,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 5, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-CHM-SNOW-001,activities,Auli,skiing,Chamoli,SELECTED,1,"selected on slot 1, seasonal, medium confidence, source tier 5, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-CHM-SNOW-002,activities,Auli,snowboarding,Chamoli,SELECTED,1,"selected on slot 1, seasonal, medium confidence, source tier 5, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-CHM-WATER-001,activities,Gopeshwar,angling,Chamoli,SELECTED,1,"selected on slot 1, seasonal, medium confidence, source tier 1, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-CHM-LAND-001,activities,Joshimath,mountaineering,Chamoli,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-BIKE-001,activities,Khirsu,cycling,Pauri Garhwal,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 1, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-PAU-LAND-003,activities,Khirsu,nature_walk,Pauri Garhwal,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 1, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-PAU-CAMP-002,activities,Khirsu,camping,Pauri Garhwal,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 1, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-PAU-WATER-002,activities,Pauri,angling,Pauri Garhwal,SELECTED,1,"selected on slot 1, seasonal, medium confidence, source tier 1, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-PAU-LAND-004,activities,Pauri,rock_climbing,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-AIR-001,activities,Pauri,paragliding,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-RPR-CAMP-002,activities,Chopta,camping,Rudraprayag,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-RPR-SNOW-001,activities,Chopta,skiing,Rudraprayag,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-RPR-LAND-004,activities,Chopta,nature_walk,Rudraprayag,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 5, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-RPR-WATER-003,activities,Rudraprayag,angling,Rudraprayag,SELECTED,1,"selected on slot 1, seasonal, medium confidence, source tier 1, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-NAI-WATER-001,activities,Nainital,boating,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-002,activities,Bhimtal,boating,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-003,activities,Sattal,boating,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-004,activities,Naukuchiatal,boating,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, mapped position; no sponsorship or payment consideration"
+ACT-NAI-WATER-005,activities,Naukuchiatal,water_sports,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, mapped position; no sponsorship or payment consideration"
+ACT-NAI-WATER-006,activities,Naukuchiatal,kayaking,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, mapped position; no sponsorship or payment consideration"
+ACT-NAI-WATER-007,activities,Bhimtal,kayaking,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-008,activities,Sattal,canoeing,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-009,activities,Nainital,canoeing,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-010,activities,Naukuchiatal,jet_skiing,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-WATER-011,activities,Naukuchiatal,angling,Nainital,EXCLUDED,0,not selected
+ACT-NAI-WATER-012,activities,Nainital,water_sports,Nainital,EXCLUDED,0,status PROPOSED; not a current visitor experience
+ACT-NAI-AIR-001,activities,Pandeygoan,paragliding,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 1, published safety rules; no sponsorship or payment consideration"
+ACT-NAI-AIR-002,activities,Naukuchiatal,paragliding,Nainital,EXCLUDED,0,not selected
+ACT-NAI-AIR-003,activities,Nainital,hot_air_balloon,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-AIR-004,activities,Naukuchiatal,parasailing,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, mapped position; no sponsorship or payment consideration"
+ACT-NAI-LAND-001,activities,Charkhet,ziplining,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules; no sponsorship or payment consideration"
+ACT-NAI-LAND-002,activities,Charkhet,giant_swing,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules; no sponsorship or payment consideration"
+ACT-NAI-LAND-003,activities,Charkhet,rock_climbing,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules; no sponsorship or payment consideration"
+ACT-NAI-LAND-004,activities,Nainital,rock_climbing,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-LAND-005,activities,Nainital,rappelling,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-LAND-006,activities,Charkhet,horse_riding,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-LAND-007,activities,Nainital,mountaineering,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-BIKE-001,activities,Bhimtal,cycling,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-CAMP-001,activities,Sattal,camping,Nainital,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-NAI-SAFARI-001,activities,Dhela,wildlife_safari,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-NAI-SAFARI-002,activities,Dhela,wildlife_safari,Nainital,SELECTED,2,"selected on slot 2, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-NAI-SAFARI-003,activities,Amdanda,wildlife_safari,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-NAI-SAFARI-004,activities,Dhangarhi gate,wildlife_safari,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-NAI-SAFARI-005,activities,Durgadevi gate,wildlife_safari,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated; no sponsorship or payment consideration"
+ACT-NAI-SAFARI-006,activities,Sitabani,wildlife_safari,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-NAI-SAFARI-007,activities,Mohan Nagar (Maldhan),wildlife_safari,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-NAI-SAFARI-008,activities,Garjiya,wildlife_safari,Nainital,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-ALM-AIR-001,activities,Ranikhet,paragliding,Almora,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-ALM-LAND-001,activities,Binsar,nature_walk,Almora,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-ALM-LAND-002,activities,Kasar Devi,nature_walk,Almora,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-ALM-BIKE-001,activities,Almora,mountain_biking,Almora,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-BGS-WATER-001,activities,Bageshwar,angling,Bageshwar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-BGS-LAND-001,activities,Bageshwar,nature_walk,Bageshwar,EXCLUDED,0,not selected
+ACT-BGS-LAND-002,activities,Bageshwar,nature_walk,Bageshwar,EXCLUDED,0,not selected
+ACT-BGS-LAND-003,activities,Bageshwar,rock_climbing,Bageshwar,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, mapped position; no sponsorship or payment consideration"
+ACT-BGS-LAND-004,activities,Bageshwar,rappelling,Bageshwar,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, mapped position; no sponsorship or payment consideration"
+ACT-BGS-LAND-005,activities,Bageshwar,mountaineering,Bageshwar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-BGS-BIKE-001,activities,Bageshwar,mountain_biking,Bageshwar,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, mapped position; no sponsorship or payment consideration"
+ACT-BGS-CAMP-001,activities,Bageshwar,camping,Bageshwar,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, mapped position; no sponsorship or payment consideration"
+ACT-BGS-CAMP-002,activities,Kausani,camping,Bageshwar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-CPW-WATER-001,activities,Pancheshwar,angling,Champawat,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-CPW-WATER-002,activities,Tanakpur,angling,Champawat,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-CPW-CAMP-001,activities,Champawat,camping,Champawat,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-CPW-LAND-001,activities,Champawat,nature_walk,Champawat,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-CPW-LAND-002,activities,Tanakpur,nature_walk,Champawat,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PID-LAND-001,activities,Munsiyari,nature_walk,Pithoragarh,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 1, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-PID-LAND-002,activities,Munsiyari,nature_walk,Pithoragarh,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PID-LAND-003,activities,Bhubneshwar,caving,Pithoragarh,EXCLUDED,0,LOW confidence; insufficient independent evidence
+ACT-PID-LAND-004,activities,Munsiyari,mountaineering,Pithoragarh,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PID-SNOW-001,activities,Munsiyari,skiing,Pithoragarh,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PID-AIR-001,activities,Pithoragarh,paragliding,Pithoragarh,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, mapped position; no sponsorship or payment consideration"
+ACT-PID-WATER-001,activities,Jauljibi,white_water_rafting,Pithoragarh,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-USN-WATER-001,activities,Nanakmatta,boating,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-USN-WATER-002,activities,Kashipur,boating,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-USN-WATER-003,activities,Udham Singh Nagar,angling,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-USN-LAND-001,activities,Gularbhoj,nature_walk,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-USN-CAMP-001,activities,Gularbhoj,camping,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-USN-BIKE-001,activities,Rudrapur,cycling,Udham Singh Nagar,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-SAFARI-001,activities,Pakhro,wildlife_safari,Pauri Garhwal,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-PAU-SAFARI-002,activities,Vatanvasa,wildlife_safari,Pauri Garhwal,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated; no sponsorship or payment consideration"
+ACT-PAU-WATER-001,activities,Lansdowne,boating,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-LAND-001,activities,Lansdowne,nature_walk,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-LAND-002,activities,Lansdowne,rock_climbing,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-PAU-CAMP-001,activities,Lansdowne,camping,Pauri Garhwal,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-RPR-WATER-001,activities,Rudraprayag,white_water_rafting,Rudraprayag,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-RPR-WATER-002,activities,Rudraprayag,kayaking,Rudraprayag,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-RPR-LAND-001,activities,Gaurikund,horse_riding,Rudraprayag,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-RPR-LAND-002,activities,Gaurikund,nature_walk,Rudraprayag,SELECTED,1,"selected on slot 1, operational, medium confidence, source tier 4, published safety rules, permit requirements stated, mapped position; no sponsorship or payment consideration"
+ACT-RPR-CAMP-001,activities,Rudraprayag,camping,Rudraprayag,EXCLUDED,0,operational status unverified; cannot imply availability
+ACT-RPR-LAND-003,activities,Rudraprayag,caving,Rudraprayag,EXCLUDED,0,operational status unverified; cannot imply availability
+OP-G-001,operators,,bungee_jumping;giant_swing;flying_fox,,SELECTED,1,slot 1 for giant_swing at Mohanchatti; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-G-002,operators,,white_water_rafting;bookings for bungee and other activities,,SELECTED,1,slot 1 for white_water_rafting at Shivpuri; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-G-003,operators,,white_water_rafting;rock_climbing;rappelling;boating,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-G-004,operators,,skiing;snowboarding;water_sports;jet_skiing;kayaking;boating;parasailing,,SELECTED,1,slot 1 for water_sports at Koti Colony; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-G-005,operators,,mountaineering;skiing,,SELECTED,1,slot 1 for skiing at Dayara Bugyal; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-G-006,operators,,white_water_rafting;trekking,,SELECTED,1,slot 1 for white_water_rafting at Harsil; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-G-007,operators,,kayaking;rafting,,SELECTED,1,slot 1 for rafting at Tapovan; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-G-008,operators,,kayaking;camping,,SELECTED,1,slot 2 for kayaking at Tapovan; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-G-009,operators,,kayaking,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-G-010,operators,,rope_course;ziplining;giant_swing,,SELECTED,1,slot 1 for ziplining at Rishikesh; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-G-011,operators,,rope_course;ziplining;giant_swing;rappelling;rock_climbing,,SELECTED,1,slot 2 for ziplining at Rishikesh; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-G-012,operators,,ziplining;rope_course;rock_climbing;rappelling;horse_riding;camping;mountain_biking;nature_walk,,SELECTED,1,slot 1 for ziplining at Buranskhanda; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-G-013,operators,,wildlife_safari,,SELECTED,1,slot 1 for wildlife_safari at Motichur; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-G-014,operators,,paragliding,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-G-015,operators,,paragliding;skydiving,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-G-016,operators,,camping,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-001,operators,,paragliding;boating;kayaking;cycling,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-002,operators,,paragliding,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-003,operators,,paragliding,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-004,operators,,ziplining;giant_swing;rock_climbing;horse_riding,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-005,operators,,boating;water_sports;kayaking;angling;parasailing,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-006,operators,,paragliding;camping;mountain_biking;rock_climbing;rappelling,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-007,operators,,nature_walk;rock_climbing;rappelling;mountain_biking;camping,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-008,operators,,nature_walk;camping,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-009,operators,,paragliding,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-010,operators,,paragliding;white_water_rafting,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-011,operators,,horse_riding;nature_walk,,SELECTED,1,slot 1 for nature_walk at Gaurikund; evidence-gated (registration/certification/insurance/confidence) and sponsorship-checked; no payment or advertising consideration
+OP-012,operators,,boating;canoeing,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
+OP-013,operators,,white_water_rafting,,EXCLUDED,0,excluded: insufficient operator evidence or max two per location+activity cap
