@@ -33,6 +33,9 @@ if os.path.exists(_ACC):
     _di = order.index("accommodation")
     BLANK["accommodation"] = []
     DET = {}
+    # shape group: homestay / hotel / hostel are drawn distinctly, the rest
+    # collapse to 'other' rather than being hidden
+    ACC_GRP = {"homestay": "homestay", "hotel": "hotel", "hostel": "hostel"}
     for r in _acc_rows:
         _nm = (r.get("name") or "").strip() or "(unnamed OSM element)"
         _lat, _lon = (r.get("lat") or "").strip(), (r.get("lon") or "").strip()
@@ -41,6 +44,7 @@ if os.path.exists(_ACC):
         # listing detail, keyed by id so the P tuple shape stays unchanged
         DET[r["accommodation_id"]] = {
             "type": _t,
+            "grp": ACC_GRP.get(_t, "other"),
             "phone": (r.get("phone") or "").strip(),
             "price": (r.get("price_inr") or "").strip(),
             "rating": (r.get("rating") or "").strip(),
@@ -124,6 +128,13 @@ svg.dragging{cursor:grabbing}
 .stat .n{font-variant-numeric:tabular-nums;font-weight:650}
 .stat label{display:flex;align-items:center;cursor:pointer;font-size:13px}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+/* accommodation sub-group swatches: shape carries the type, colour does not */
+.sw-homestay,.sw-hotel,.sw-hostel,.sw-other{display:inline-block;width:11px;height:11px;
+ margin-right:7px;vertical-align:-1px;background:#0C7C90}
+.sw-homestay,.sw-other{border-radius:50%}
+.sw-hostel{width:0;height:0;background:transparent;border-left:6px solid transparent;
+ border-right:6px solid transparent;border-bottom:11px solid #0C7C90;vertical-align:-2px}
+.sw-other{background:#8FA6AC}
 input[type=text],select{width:100%;padding:6px 8px;border:1px solid #cbd5e1;border-radius:6px;font:inherit;font-size:13px;background:#fff}
 label{font-size:12px;color:#475569;display:block;margin:6px 0 3px}
 details{background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:6px 9px;margin-bottom:5px}
@@ -141,6 +152,8 @@ li code{font:11px ui-monospace,Consolas,monospace;color:#0f172a;margin-right:4px
 <aside id="side">
 <div class="sec"><h2>Layers / coordinate coverage</h2><div id="stats"></div>
 <label style="display:flex;align-items:center;gap:7px;margin-top:7px"><input type="checkbox" id="showHQ" checked style="width:auto"> District HQ markers</label></div>
+<div class="sec"><h2>Accommodation</h2><div id="accgrp"></div>
+<p class="note">Shape identifies the type: <b>&#9679;</b> homestay <b>&#9632;</b> hotel <b>&#9650;</b> hostel. One shared colour keeps accommodation visually apart from the other layers.</p></div>
 <div class="sec"><h2>Filter</h2>
 <label for="q">Search ID, name, district or category</label><input id="q" type="text" placeholder="e.g. Corbett, EVT-NAI, Champawat">
 <label for="district">District</label><select id="district"><option value="">All districts</option></select>
@@ -201,6 +214,19 @@ DATA.order.forEach((k,di)=>{
 statBox.querySelectorAll('input[data-layer]').forEach(cb=>cb.addEventListener('change',()=>{
  shownLayers[cb.dataset.layer]=cb.checked; apply();
 }));
+/* Accommodation sub-groups: shape carries the type, colour does not */
+const ACC_GRP={homestay:'Homestay',hotel:'Hotel',hostel:'Hostel',other:'Other accommodation'};
+const accOn={homestay:true,hotel:true,hostel:true,other:true};
+const accBox=document.getElementById('accgrp'), accCount={homestay:0,hotel:0,hostel:0,other:0};
+DATA.P.forEach(p=>{ if(DATA.order[p[6]]==='accommodation'){
+  const g=(DATA.D&&DATA.D[p[0]]&&DATA.D[p[0]].grp)||'other'; accCount[g]=(accCount[g]||0)+1; }});
+['homestay','hotel','hostel','other'].forEach(g=>{
+ accBox.insertAdjacentHTML('beforeend','<div class="stat"><label><input type="checkbox" data-acc="'+g+'" checked style="width:auto">'+
+  '<i class="sw-'+g+'"></i>'+ACC_GRP[g]+'</label><span class="n">'+(accCount[g]||0)+'</span></div>');
+});
+accBox.querySelectorAll('input[data-acc]').forEach(cb=>cb.addEventListener('change',()=>{
+ accOn[cb.dataset.acc]=cb.checked; apply();
+}));
 const districts=[...new Set(DATA.HQ.map(h=>h[3]))].sort();
 districts.forEach(d=>document.getElementById('district').insertAdjacentHTML('beforeend','<option>'+esc(d)+'</option>'));
 DATA.order.forEach(k=>{const rows=DATA.BLANK[k]; if(!rows.length)return;
@@ -217,10 +243,25 @@ DATA.HQ.forEach(h=>{
 document.getElementById('showHQ').addEventListener('change',e=>hqLayer.style.display=e.target.checked?'':'none');
 // Points
 const ptsLayer=document.getElementById('pts'), nodes=[];
+const grpOf=p=>(DATA.order[p[6]]==='accommodation')?((DATA.D&&DATA.D[p[0]]&&DATA.D[p[0]].grp)||'other'):null;
 DATA.P.forEach((p,i)=>{
- const k=DATA.order[p[6]];
- const c=el('circle',{cx:px(p[5]),cy:py(p[4]),r:3.6,fill:DATA.colors[k],'fill-opacity':.82,stroke:'#ffffff','stroke-width':.5,
-   style:'cursor:pointer'});
+ const k=DATA.order[p[6]], cx=px(p[5]), cy=py(p[4]), g=grpOf(p);
+ let c;
+ if(g==='hotel'){
+   /* circleMarker cannot square: SVG rect, same size and halo as the circle */
+   c=el('rect',{x:cx-3.8,y:cy-3.8,width:7.6,height:7.6,fill:DATA.colors[k],'fill-opacity':.85,
+     stroke:'#ffffff','stroke-width':.5,style:'cursor:pointer'});
+ } else if(g==='hostel'){
+   c=el('polygon',{points:cx+','+(cy-4.7)+' '+(cx-4.3)+','+(cy+3.4)+' '+(cx+4.3)+','+(cy+3.4),
+     fill:DATA.colors[k],'fill-opacity':.85,stroke:'#ffffff','stroke-width':.5,
+     'stroke-linejoin':'round',style:'cursor:pointer'});
+ } else if(g==='other'){
+   c=el('circle',{cx:cx,cy:cy,r:3.3,fill:'#8FA6AC','fill-opacity':.9,stroke:'#ffffff',
+     'stroke-width':.5,style:'cursor:pointer'});
+ } else {
+   c=el('circle',{cx:cx,cy:cy,r:3.6,fill:DATA.colors[k],'fill-opacity':.82,stroke:'#ffffff','stroke-width':.5,
+     style:'cursor:pointer'});
+ }
  c.addEventListener('mousemove',e=>showTip(e,p));
  c.addEventListener('mouseleave',hideTip);
  c.addEventListener('click',e=>{e.stopPropagation();showDetail(p)});
@@ -270,7 +311,10 @@ function showDetail(p){
 function apply(){
  const q=document.getElementById('q').value.trim().toLowerCase(), d=document.getElementById('district').value;
  let n=0;
- nodes.forEach(o=>{const ok=shownLayers[DATA.order[o.p[6]]]&&(!d||o.p[2]===d)&&(!q||o.text.includes(q));
+ nodes.forEach(o=>{
+  const k=DATA.order[o.p[6]];
+  let ok=shownLayers[k]&&(!d||o.p[2]===d)&&(!q||o.text.includes(q));
+  if(ok&&k==='accommodation'){ const g=grpOf(o.p); ok=accOn[g]; }
   o.c.setAttribute('display',ok?'':'none'); if(ok)n++;});
  document.getElementById('shown').textContent=n+' of '+DATA.P.length+' mapped points shown';
 }
