@@ -25,23 +25,25 @@ Newest tasks on top. One item = one coherent research unit.
 - activities/master.csv + .json (133), operator-register.csv (29), district-coverage.md
 - wildlife/protected-areas.csv + .json (21)
 - events/master.csv + .json (86), rishikesh-tapovan.md, district-event-coverage.md
-- sources/phase-2-source-register.csv (214 distinct URLs), conflicts.md (21 entries A1-A21 + keyword inventory)
+- sources/phase-2-source-register.csv (886 distinct URLs after accommodation; 214 at finalisation), conflicts.md (21 entries A1-A21 + keyword inventory)
 - quality/missing-coordinates.csv (65), missing-evidence.csv (129, 15 HIGH), duplicate-records.csv (16)
 - C:\kumaon\FINAL-REPORT.md (section H)
 - Validation: 43/43 agent-side, then 20/20 independently re-verified (row counts, JSON parity, operator_ids, safari pa_id, projections, blank IDs, register sequencing).
 
-## FINAL STATE (2026-12-28 16:49) — STATUS: PARTIALLY COMPLETE (12/14 gate checks PASS)
-- QA2, QA3, QA4, 13-district coverage, integrity audit, final documentation: **DONE**.
-- QA1 geometry enrichment: **BLOCKED (B10)** — subagent hung on batched Overpass since 16:05; 65 deliberate blanks preserved, 0 coordinates accepted without provenance, 187 pre-existing points validated (0 outside bbox).
-- Next action: bounded per-row geocoding pass over `research/quality/missing-coordinates.csv`, write `geometry-fill-log.md`, rerun `qa3_curation.py --apply` + all validators.
+## FINAL STATE (2026-12-29) — STATUS: COMPLETE (14/14 gate checks PASS)
+- QA1, QA2, QA3, QA4, 13-district coverage, integrity audit, final documentation: **DONE**.
+- QA1 geometry enrichment: **COMPLETE** — 19 of 65 rows filled with row-level provenance in `geometry-fill-log.md`; 46 deliberately left blank, 0 coordinates accepted without provenance. B10 closed.
+- **Post-finalisation (2026-12-29):** accommodation dataset added (`research/accommodation/accommodation.csv`, 1,646 records, 1,638 with coordinates); source register 214 -> 886; both maps rebuilt with shape-coded accommodation sub-types and re-deployed to GitHub Pages; `FINAL-REPORT.md` geometry section corrected (was reporting PA 0/21 and facilities 0/12 through a column-name mismatch).
+- Next action: none blocking. Open user decisions remain **Q1** (Phase 1 data location) and **Q2** (execution stack approval).
 
 ## P2 — FINALISATION (2026-12-28, lead session)
 - QA0. **ID namespace collisions: RESOLVED for this run.** 15 re-keys logged in quality/duplicate-records.csv (5 PA, 7 activity, 2 event, 1 merge) plus 1 same-place two-layer note. Root cause: parallel agents each numbered from 001 in a shared ID space. **Rule for any future fan-out: assign disjoint ID ranges per agent up front (DECISIONS D8).** Resolution rule: the agent whose IDs are referenced by other files keeps its range.
-- QA1. Geometry completeness pass: **RUNNING** (`ses_d43ce3303ffewFyafxWfHbGIWG`). 65 original blank-coordinate rows, never invented. Independent validation pending on report; no geometry-fill-log.md yet. No official PA polygon exists anywhere open (B7) — PA rows are POINT centroids with geometry_source stated.
+- QA1. Geometry completeness pass: **COMPLETE**. 65 original blank-coordinate rows in scope; **19 filled with row-level provenance** in `research/quality/geometry-fill-log.md`, **46 left blank** (never invented). Activity coordinates 111 -> 119/133, events 51 -> 61/86, facilities 6 -> 7/12, PAs unchanged 19/21. No official PA polygon exists anywhere open (B7) - PA rows are POINT centroids with `geometry_source` stated. B10 closed.
 - QA2. Duplicate detection: **COMPLETE** (`ses_d43ce3302ffe4GKCmYON9EEdSV`). 42 programmatic candidates + 27 near-misses read; 1 pair appended (`FAC-011`/`SF-SITABANI-001`), 40 rejected; `duplicate-records.csv` at 17 rows, all 16 original preserved; full method in `quality/duplicate-scan.md`. No master file touched. Sitabani render decision still pending QA3/final docs (facility, safari zone and CR are three views of one place).
-- QA3. Editorial curation pass: **QUEUED** (blocked on QA1 releasing master files). Max 2 featured per location+activity; comprehensive inventory stays separate from selected records; every selection needs a documented reason.
-- QA4. Verification report + final dossier: **QUEUED** (blocked on QA1/QA3).
+- QA3. Editorial curation pass: **DONE** → `final/curation-decision-log.csv`, `final/exclusion-register.csv`, `final/editorial-methodology.md`. Max 2 featured per location+activity; comprehensive inventory stays separate from selected records; every selection carries a documented reason.
+- QA4. Verification report + final dossier: **DONE** → `final/verification-row-level.csv` (273 rows), `final/source-quality-assessment.csv`, `final/FINAL_VERIFICATION_REPORT.md` and the 11 `FINAL_*.md` deliverables. Acceptance gate: **14 / 14 checks pass**.
 - Baseline integrity audit: **DONE** 16:30 → `research/qa/integrity-audit.json` / `.md` (0 ERROR, 0 WARN, 295 INFO). Rerun after QA1/QA3/QA4.
 - Visual QA map: **DONE** 16:34 → `C:\kumaon\atlas-map.html` (standalone offline interactive SVG; rerun after QA1).
 - Pre-finalisation snapshot: **DONE** 16:13:22 → `C:\kumaon_snapshots\pre-final-20261228-161322`.
-- Governance + final documentation: **IN PROGRESS** (`STATE.md`, `QUEUE.md`, `DECISIONS.md`, `BLOCKERS.md`, `SAVEPOINTS.md`, `final/`).
+- Governance + final documentation: **DONE** → `STATE.md`, `QUEUE.md`, `DECISIONS.md` (D1-D14), `BLOCKERS.md` (B1-B10), `SAVEPOINTS.md`, `final/`.
+- **Accommodation dataset (added 2026-12-29, post-finalisation):** `research/accommodation/accommodation.csv`, **1,646 records** (homestay 985, hotel 385, guest_house 152, hostel 108, chalet 9, apartment 4, motel 3), **1,638 with coordinates**. State registry = Uttarastays catalogue (source_tier 1, 985 rows) + OpenStreetMap (tier 6, 661). Owner phone on 1,081, price and amenities on 977. Source register 214 -> **886** entries (SRC-215..SRC-886). Shape-coded as circle/square/triangle on both maps so accommodation reads as one group apart from the other layers.

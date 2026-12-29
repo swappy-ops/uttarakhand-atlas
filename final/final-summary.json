@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T16:51:14",
+  "generated": "2026-12-29T16:05:57",
   "repository_root": "C:\\kumaon",
   "records": {
     "activities": 133,
@@ -8,13 +8,13 @@
     "facilities": 12,
     "safari_zones": 21,
     "events": 86,
-    "sources": 214,
+    "sources": 886,
     "total_verified_rows": 273
   },
   "geometry": {
     "with_coords": {
       "activities": [
-        111,
+        119,
         133
       ],
       "protected_areas": [
@@ -22,22 +22,22 @@
         21
       ],
       "facilities": [
-        6,
+        7,
         12
       ],
       "events": [
-        51,
+        61,
         86
       ]
     },
-    "total_with_coords": 187,
+    "total_with_coords": 206,
     "total_records": 252,
-    "blank": 65,
+    "blank": 46,
     "original_missing_worklist": 65,
-    "geometry_provenance_log": false
+    "geometry_provenance_log": true
   },
   "duplicates": {
-    "register_rows": 17,
+    "register_rows": 57,
     "candidates_examined": 42,
     "near_misses_rejected": 27,
     "logged_new_qa2": 1,

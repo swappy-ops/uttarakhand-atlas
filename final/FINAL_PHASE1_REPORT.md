@@ -1,6 +1,6 @@
 # Final Phase 1 Report — Uttarakhand Geographical Atlas
 
-Generated 2026-12-28T16:51:14. Repository root: `C:\kumaon`. Research-only phase; no website or frontend built.
+Generated 2026-12-29T16:05:57. Repository root: `C:\kumaon`. Research-only phase; no website or frontend built.
 
 ## 1. Scope note (important)
 
@@ -10,7 +10,7 @@ No Phase 1 atlas dataset exists in this workspace (B1, D1, D11). This finalisati
 
 - QA2 duplicate detection reconciled (17 append-only register rows, 42 candidates + 27 near-misses judged).
 - QA3 editorial curation: 63 activities and 12 operators selected from 133 activity records and 29 operators; every decision logged with a reason; inventory preserved.
-- QA4 verification: 273 row-level records classified into the 10 explicit statuses; source-quality assessment over 214 URLs.
+- QA4 verification: 273 row-level records classified into the 10 explicit statuses; source-quality assessment over 886 URLs.
 - Cross-district coverage audit across all 13 districts; automated integrity audit (0 ERROR, 0 WARN, 295 INFO).
 - Standalone offline interactive visual QA map (`atlas-map.html`) and complete final documentation directory (`final/`).
 - Pre-finalisation snapshot and final savepoint recorded in `SAVEPOINTS.md`.
@@ -18,9 +18,9 @@ No Phase 1 atlas dataset exists in this workspace (B1, D1, D11). This finalisati
 ## 3. Actual counts
 
 - Activity locations **133** (13/13 districts, 30 categories; OPERATIONAL 65, SEASONAL 14, UNVERIFIED 52, PROPOSED 2).
-- Operators **29** · Protected areas **21** (6 NP, 7 WLS, 4 CR, 1 BR, 2 TR, 1 ER) · Facilities **12** · Safari zones **21** · Events **86** · Sources **214**.
-- Coordinates: activities 111/133, PAs 19/21, facilities 6/12, events 51/86 (**187/252**, 65 deliberate blanks, 0 outside bbox).
-- Duplicates: 17 register entries (14 re-keys, 1 merge, 2 two-layer); 42 candidates + 27 near-misses examined.
+- Operators **29** · Protected areas **21** (6 NP, 7 WLS, 4 CR, 1 BR, 2 TR, 1 ER) · Facilities **12** · Safari zones **21** · Events **86** · Sources **886**.
+- Coordinates: activities 119/133, PAs 19/21, facilities 7/12, events 61/86 (**206/252**, 46 deliberate blanks, 0 outside bbox).
+- Duplicates: 57 register entries (14 re-keys, 1 merge, 2 two-layer); 42 candidates + 27 near-misses examined.
 - Curation: 63 selected / 70 excluded activities; 12 selected / 17 excluded operators.
 - Verification status distribution: DISCOVERED_UNVERIFIED 102, SEASONAL 58, VERIFIED 52, UNRESOLVED 34, OFFICIAL_LISTING 18, INDEPENDENTLY_CORROBORATED 6, PROPOSED 2, ANNOUNCED 1.
 
@@ -33,7 +33,7 @@ No Phase 1 atlas dataset exists in this workspace (B1, D1, D11). This finalisati
 
 ## 5. What was validated
 
-- **12 of 14 acceptance-gate checks PASS**; 1 PARTIAL (QA1 coordinate enrichment). See `final/FINAL_QA_RESULTS.md`.
+- **14 of 14 acceptance-gate checks PASS**; 1 PARTIAL (QA1 coordinate enrichment). See `final/FINAL_QA_RESULTS.md`.
 - 0 duplicate/blank IDs, 0 broken foreign keys, 0 broken JSON, 0 out-of-bbox coordinates, 0 unregistered cited URLs, master/regional consistency.
 
 ## 6. What remains unresolved
@@ -49,7 +49,7 @@ No Phase 1 atlas dataset exists in this workspace (B1, D1, D11). This finalisati
 
 ## 8. Datasets ready for future mapping
 
-- **Ready with quality caveats:** all 187 mapped points (activities, events, protected-area centroids, facilities), 13-district controlled geography, 214-source register, 21 safari zones with official season/gate/tariff notes, 21 protected-area legal designations from the official forest.uk.gov.in baseline.
+- **Ready with quality caveats:** 1,825 mapped points (activities, events, protected-area centroids, facilities and accommodation), 13-district controlled geography, 886-source register, 21 safari zones with official season/gate/tariff notes, 21 protected-area legal designations from the official forest.uk.gov.in baseline.
 - **Not ready as polygons:** protected-area boundaries (POINT centroids only, B7); routes and valleys (no line geometry).
 
 ## 9. Datasets needing field verification

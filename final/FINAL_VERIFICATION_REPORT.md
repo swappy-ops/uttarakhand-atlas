@@ -1,8 +1,8 @@
 # Final Verification Report (QA4)
 
-Generated 2026-12-28T16:48:15.
+Generated 2026-12-29T16:03:37.
 Row-level evidence: `final/verification-row-level.csv` (273 rows).
-Source quality: `final/source-quality-assessment.csv` (214 sources).
+Source quality: `final/source-quality-assessment.csv` (886 sources).
 
 ## Explicit verification status distribution
 
@@ -27,7 +27,7 @@ Source quality: `final/source-quality-assessment.csv` (214 sources).
 
 ## Source quality assessment
 
-Source register holds 214 distinct URLs, tier distribution: tier : 85, tier 1: 21, tier 1,2: 16, tier 1,2;2: 3, tier 1,2;2;1;2,5: 1, tier 2: 3, tier 2,5: 4, tier 2;5: 1, tier 3: 4, tier 4: 25, tier 4;7: 1, tier 5: 14, tier 5;7: 1, tier 6: 2, tier 7: 31, tier 7;2: 2.
+Source register holds 886 distinct URLs, tier distribution: tier : 85, tier 1: 29, tier 1,2: 16, tier 1,2;2: 3, tier 1,2;2;1;2,5: 1, tier 2: 3, tier 2,5: 4, tier 2;5: 1, tier 3: 4, tier 4: 25, tier 4;7: 1, tier 5: 16, tier 5;7: 1, tier 6: 663, tier 7: 32, tier 7;2: 2.
 - Status is never upgraded solely because multiple websites repeat one original claim; `distinct_publishers` is recorded per row.
 - Recurring/historical events do not establish a future date: PAST and date-unconfirmed RECURRING rows carry `NEXT_DATE_UNCONFIRMED` or `HISTORICAL_EDITION_ONLY_NOT_FUTURE_EVIDENCE`.
 - Adventure operators with a live website are not assumed to be currently operating; `OPERATIONAL_CLAIM_LOW_EVIDENCE` flags weak operational claims.
@@ -52,7 +52,7 @@ Source register holds 214 distinct URLs, tier distribution: tier : 85, tier 1: 2
 - DATE_WITHOUT_UPCOMING_STATUS: 1
 
 - Records with no last-verified date: 28
-- Records with deliberately blank coordinates: 86
+- Records with deliberately blank coordinates: 67
 - Records flagged FAR_FROM_DISTRICT_HQ (>120 km): 0
 - Records outside Uttarakhand bbox: 0
 

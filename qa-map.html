@@ -318,9 +318,9 @@ tr.total td.dist{font-weight:600}
     </section>
 
     <section>
-      <h2>District index <span class="hint">click to fly</span></h2>
+      <h2>District index <span class="hint">click to filter</span></h2>
       <table>
-        <thead><tr><th>District</th><th class="num">Exact</th><th class="num">Gap</th></tr></thead>
+        <thead><tr><th>District</th><th class="num">Exact</th></tr></thead>
         <tbody id="tally"></tbody>
       </table>
     </section>
@@ -537,8 +537,7 @@ distKeys.forEach(function(d){
   var tr = document.createElement('tr');
   tr.tabIndex = 0;
   tr.innerHTML = '<td class="dist">'+esc(d)+'</td>' +
-    '<td class="num">'+e+'</td>' +
-    '<td class="num '+(a?'gap':'zero')+'">'+(a||'—')+'</td>';
+    '<td class="num">'+e+'</td>';
   function go(){
     /* clicking a district filters to it as well as flying there, so the map
        and the index agree instead of the index being a one-way jump */
@@ -564,12 +563,12 @@ if(on){
   var tr2 = document.createElement('tr');
   tr2.className = 'other';
   tr2.innerHTML = '<td class="dist">Other or multi-district ('+on+')</td>' +
-    '<td class="num">'+oe+'</td><td class="num '+(oa?'gap':'zero')+'">'+(oa||'—')+'</td>';
+    '<td class="num">'+oe+'</td>';
   tb.appendChild(tr2);
 }
 var trT = document.createElement('tr');
 trT.className = 'total';
-trT.innerHTML = '<td class="dist">Total</td><td class="num">'+te+'</td><td class="num gap">'+ta+'</td>';
+trT.innerHTML = '<td class="dist">Total</td><td class="num">'+te+'</td>';
 tb.appendChild(trT);
 
 /* ---------- filters ---------- */

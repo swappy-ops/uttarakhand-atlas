@@ -11,7 +11,7 @@ Generated 2026-12-28. Research-only phase; no website, map UI or directory was b
 - Activities verified OPERATIONAL: **65** (confidence: LOW 6, MEDIUM 59)
 - Activities with uncertain operating status: **68** (UNVERIFIED 52, SEASONAL 14, PROPOSED 2)
 - Operators registered: **29** (activities/operator-register.csv; commercial data kept separate per D2)
-- Editorial slots used: rank 0 = 56, rank 1 = 76, rank 2 = 1 (cap is 2 per location+activity; 0 violations)
+- Editorial slots used: rank 0 = 70, rank 1 = 62, rank 2 = 1 (cap is 2 per location+activity; 0 violations)
 
 ## Protected areas and wildlife
 - Protected area records: **21** (wildlife/protected-areas.csv)
@@ -41,21 +41,31 @@ Generated 2026-12-28. Research-only phase; no website, map UI or directory was b
 - Recurring events without a confirmed upcoming date: all **%d** RECURRING rows — D5 forbids inventing a next date, and none carries an organiser-confirmed next edition
 - Announced but dateless: Nanda Devi Raj Jat Yatra (full 12-year cycle from Nauti) (MEDIUM)
 
+## Accommodation
+- Accommodation records: **1646** (research/accommodation/accommodation.csv)
+- By type: homestay 985, hotel 385, guest_house 152, hostel 108, chalet 9, apartment 4, motel 3
+- With coordinates: **1638 / 1646** (100%)
+- Evidence tiers: tier 1 = 985, tier 6 = 661
+- Owner phone on 1081, price on 977, amenities on 977
+- Homestays: **985** (8 with no coordinate anywhere - left blank, never invented)
+- State-registry rows come from the Uttarastays catalogue (UTDB, source_tier 1); the rest are OpenStreetMap (tier 6).
+
 ## Geometry completeness
-- activities with coordinates: **111 / 133** (83%)
-- protected areas with coordinates: **0 / 21** (0%)
-- events with coordinates: **51 / 86** (59%)
-- facilities with coordinates: **0 / 12** (0%)
-- safari zones with coordinates: **0 / 21** (0%)
+- activities with coordinates: **119 / 133** (89%)
+- protected areas with coordinates: **19 / 21** (90%)
+- events with coordinates: **61 / 86** (71%)
+- facilities with coordinates: **7 / 12** (58%)
+- safari zones: **no coordinate column** in this dataset (21 rows inherit position from their parent record)
+- accommodation with coordinates: **1638 / 1646** (100%)
 - No official protected-area polygon exists in any open source (WDPA gated, BLOCKERS B4) — all 21 PA rows are POINT centroids with `geometry_source` stated
 - Rows with deliberately blank coordinates: **%d** (quality/missing-coordinates.csv) — never invented
 
 ## Evidence and quality
-- Distinct sources registered: **214** (sources/phase-2-source-register.csv, SRC-001..SRC-214)
+- Distinct sources registered: **886** (sources/phase-2-source-register.csv, SRC-001..SRC-886)
 - Records flagged as missing evidence: **129** (quality/missing-evidence.csv)
 -   - by priority: HIGH 15, MED 114
 - Conflicts documented: **21 numbered entries (A1-A21) plus a full keyword inventory** (sources/conflicts.md)
-- ID collisions detected and logged: **16** (quality/duplicate-records.csv) — 5 PA re-keys, 7 activity re-keys, 2 event re-keys, 1 merge, 1 same-place two-layer note
+- ID collisions detected and logged: **57** (quality/duplicate-records.csv) — 5 PA re-keys, 7 activity re-keys, 2 event re-keys, 1 merge, 1 same-place two-layer note
 
 ## Remaining district-level research gaps
 - Champawat: thinnest district — 5 activity records, all UNVERIFIED, no operator found

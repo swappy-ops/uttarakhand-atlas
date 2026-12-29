@@ -1,8 +1,8 @@
 # Final Duplicate Resolution Report (QA2)
 
-Updated 2026-12-28T16:51:03.
+Updated 2026-12-29T16:07:20.
 
-- Register: `research/quality/duplicate-records.csv` (append-only, **17** entries; 16 from Phase 2 merge + 1 from QA2).
+- Register: `research/quality/duplicate-records.csv` (append-only, **57** entries; 16 from Phase 2 merge + 1 from QA2).
 - Full candidate report with reproducible scripts and scores: `research/quality/duplicate-scan.md`.
 
 ## Before / after record counts

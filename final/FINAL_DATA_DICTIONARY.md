@@ -1,6 +1,6 @@
 # Final Data Dictionary — Uttarakhand Atlas Research Dataset
 
-Updated 2026-12-28T16:51:03. CRS: WGS84 (EPSG:4326), decimal degrees. Empty cell = unknown / deliberately unresolved; never interpolated.
+Updated 2026-12-29T16:07:20. CRS: WGS84 (EPSG:4326), decimal degrees. Empty cell = unknown / deliberately unresolved; never interpolated.
 
 ## Authoritative files and schemas
 
@@ -40,7 +40,7 @@ Controlled list of 13 districts + district-HQ reference points (UNVERIFIED HQ pr
 Columns: `district_code`, `district`, `division`, `hq_settlement`, `hq_lat`, `hq_lon`, `hq_coords_status`, `area_km2`, `notes`
 
 ### `research/sources/phase-2-source-register.csv`
-URL register SRC-001..SRC-214; every cited URL in master files resolves here.
+URL register SRC-001..SRC-002; every cited URL in master files resolves here.
 
 Columns: `record_id`, `dataset`, `claim`, `supporting_source_url`, `publisher`, `source_tier`, `accessed`, `claims_supported`
 

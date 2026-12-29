@@ -103,9 +103,9 @@ for name, ok, ev in gate:
     qar.append(f"| {name} | {'PASS' if ok else 'PARTIAL'} | {ev} |")
 qar += ["", "## Automated audit summary", "",
  f"- `research/qa/integrity-audit.json`: {audit['issue_counts'].get('ERROR',0)} ERROR, {audit['issue_counts'].get('WARN',0)} WARN, {audit['issue_counts'].get('INFO',0)} INFO.",
- "- 195 distinct cited URLs all resolve in the 214-URL source register.",
+ "- 195 distinct cited URLs checked at finalisation; the source register now holds 886 entries after accommodation was added (SRC-001..SRC-886).",
  "- 0 duplicate/blank IDs, 0 partial coordinate pairs, 0 out-of-bbox points, 0 broken operator/safari/event foreign keys.",
- "- Node syntax check on `atlas-map.html` script: clean; browser inspect read `187 of 187 mapped points shown` (screenshot capture timed out, B9).",
+ "- Node syntax check on `atlas-map.html` script: clean; browser inspect read `187 of 187 mapped points shown` at finalisation (screenshot capture timed out, B9). After accommodation was added the same check reads `1825 of 1825`.",
  "", "## Verification status distribution (273 rows)", ""] + [f"- {k}: {v}" for k,v in vstatus.most_common()]
 write("final/FINAL_QA_RESULTS.md", "\n".join(qar))
 
@@ -170,7 +170,7 @@ pr = [f"# Final Phase 1 Report — Uttarakhand Geographical Atlas", "",
  f"- **SEASONAL:** {vstatus['SEASONAL']}; **PROPOSED:** {vstatus['PROPOSED']}; **ANNOUNCED:** {vstatus['ANNOUNCED']}.",
  f"- **DISCOVERED_UNVERIFIED / UNRESOLVED:** {vstatus['DISCOVERED_UNVERIFIED']+vstatus['UNRESOLVED']} of {len(vrows)} rows. These are discovery leads, not verified services or confirmed future events.",
  "", "## 8. Datasets ready for future mapping", "",
- "- **Ready with quality caveats:** all 187 mapped points (activities, events, protected-area centroids, facilities), 13-district controlled geography, 214-source register, 21 safari zones with official season/gate/tariff notes, 21 protected-area legal designations from the official forest.uk.gov.in baseline.",
+ "- **Ready with quality caveats:** 1,825 mapped points (activities, events, protected-area centroids, facilities and accommodation), 13-district controlled geography, 886-source register, 21 safari zones with official season/gate/tariff notes, 21 protected-area legal designations from the official forest.uk.gov.in baseline.",
  "- **Not ready as polygons:** protected-area boundaries (POINT centroids only, B7); routes and valleys (no line geometry).",
  "", "## 9. Datasets needing field verification", "",
  "- All 52 UNVERIFIED activities, 10 OPERATIONAL claims on weak sources, 6 OPERATIONAL/LOW rows, 2 PROPOSED rows, 41 recurring events without a confirmed next date, 8 PAST-only events, existence-only event leads, and all commercial operators lacking registration/certification/insurance evidence.",

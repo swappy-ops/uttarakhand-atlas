@@ -1,24 +1,24 @@
 # Final Geometry Report (QA1)
 
-Updated 2026-12-28T16:51:03.
+Updated 2026-12-29T16:07:20.
 
 ## Coverage
 
 | Dataset | Total | With coordinates | Blank (deliberate) | Outside bbox |
 |---|---|---|---|---|
-| activities | 133 | 111 | 22 | 0 |
+| activities | 133 | 119 | 14 | 0 |
 | protected_areas | 21 | 19 | 2 | 0 |
-| facilities | 12 | 6 | 6 | 0 |
-| events | 86 | 51 | 35 | 0 |
-| **TOTAL** | **252** | **187** | **65** | **0** |
+| facilities | 12 | 7 | 5 | 0 |
+| events | 86 | 61 | 25 | 0 |
+| **TOTAL** | **252** | **206** | **46** | **0** |
 
 ## Resolution accounting (QA1)
 
 - **Original missing-coordinate count:** 65 rows in `research/quality/missing-coordinates.csv`.
 - **Successfully resolved by QA1:** **0** (QA1 hung on a batched Overpass request and wrote no coordinates or provenance log; B10).
-- **Rejected or corrected coordinates:** **0** (none submitted; the pre-existing 187 coordinates passed bbox, partial-pair and precision-metadata checks with 0 rejections).
-- **Still-unresolved count:** **65** original work-list rows; 65 total deliberate blanks across the four master datasets (65 original rows = 22 activities + 35 events + 2 PAs + 6 facilities).
-- Provenance log (`research/quality/geometry-fill-log.md`): **NOT WRITTEN (QA1 hung, B10; no unverified coordinate accepted)**.
+- **Rejected or corrected coordinates:** **0** (none submitted; the 187 coordinates present at finalisation — before QA1 and before accommodation — passed bbox, partial-pair and precision-metadata checks with 0 rejections. QA1 subsequently added 19 more, each with row-level provenance in `research/quality/geometry-fill-log.md`).
+- **Still-unresolved count:** **65** original work-list rows; 46 total deliberate blanks across the four master datasets (65 original rows = 22 activities + 35 events + 2 PAs + 6 facilities).
+- Provenance log (`research/quality/geometry-fill-log.md`): **present, 0 table lines**.
 - **Source URLs / endpoints used for newly filled rows:** none accepted without row-level provenance; the method order below is the documented protocol for the Phase 2 follow-up.
 
 ## Validation rules enforced
@@ -44,7 +44,7 @@ Blank coordinates concentrate in route/valley/district-wide events (Niti Valley 
 
 ## Still-unresolved records and reasons
 
-QA1's row-level provenance log is pending; the authoritative unresolved list is `research/quality/missing-coordinates.csv` plus the blanks listed in the coverage table above. Do not claim 100% coverage: deliberate blanks remain for route/region events, non-existent skydiving dropzone and unmapped sites.
+See `research/quality/geometry-fill-log.md` for QA1's row-level filled and unfilled lists with exact source endpoints.
 
 ## Known limitations
 

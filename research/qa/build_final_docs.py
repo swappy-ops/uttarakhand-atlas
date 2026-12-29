@@ -49,7 +49,7 @@ schemas = [
  ("research/wildlife/safari-zones-terai.csv", load("research/wildlife/safari-zones-terai.csv")[0], "1 row = official safari or eco-tourism zone; joins to protected areas via `pa_id`."),
  ("research/events/master.csv", load("research/events/master.csv")[0], "1 row = event; full list including date-unconfirmed rows (D10)."),
  ("research/geo/districts.csv", load("research/geo/districts.csv")[0], "Controlled list of 13 districts + district-HQ reference points (UNVERIFIED HQ precision)."),
- ("research/sources/phase-2-source-register.csv", load("research/sources/phase-2-source-register.csv")[0], "URL register SRC-001..SRC-214; every cited URL in master files resolves here."),
+ ("research/sources/phase-2-source-register.csv", load("research/sources/phase-2-source-register.csv")[0], f"URL register SRC-001..SRC-{len(load('research/sources/phase-2-source-register.csv')):03d}; every cited URL in master files resolves here."),
  ("research/quality/duplicate-records.csv", load("research/quality/duplicate-records.csv")[0], "Append-only audit trail of ID collisions, merges and same-place two-layer entries."),
  ("final/verification-row-level.csv", load("final/verification-row-level.csv")[0], "QA4 row-level verification status, evidence counts and quality flags (273 rows)."),
  ("final/curation-decision-log.csv", load("final/curation-decision-log.csv")[0], "QA3 per-record selection/exclusion decision and reason (162 rows)."),
@@ -83,7 +83,7 @@ write("final/FINAL_DATA_DICTIONARY.md", "\n".join(dd))
 tiers = collections.Counter(r.get("source_tier","") for r in srcs)
 pubs = collections.Counter(r.get("publisher","") for r in srcs)
 sr = [f"# Final Source Register", "", "Updated " + NOW + ".", "",
- f"- Registered distinct URLs: **{len(srcs)}** (`SRC-001..SRC-214` in `research/sources/phase-2-source-register.csv`).",
+ f"- Registered distinct URLs: **{len(srcs)}** (`SRC-001..SRC-{len(srcs):03d}` in `research/sources/phase-2-source-register.csv`).",
  f"- Distinct URLs cited by records: **{len({u for r in vrows for u in r['cited_urls'].split(';') if u})}**; unregistered cited URLs: **{sum(1 for r in vrows if r['unregistered_urls'])}** rows.",
  "- Machine-readable register: `final/source-register.csv` (exact copy of `research/sources/phase-2-source-register.csv`).",
  "", "## Tier distribution", ""] + [f"- Tier {k}: {v}" for k,v in sorted(tiers.items())] + [
@@ -190,7 +190,7 @@ gr += [f"| **TOTAL** | **{sum(x[1] for x in cov)}** | **{sum(x[2] for x in cov)}
  "", "## Resolution accounting (QA1)", "",
  f"- **Original missing-coordinate count:** {len(miss_coords)} rows in `research/quality/missing-coordinates.csv`.",
  "- **Successfully resolved by QA1:** **0** (QA1 hung on a batched Overpass request and wrote no coordinates or provenance log; B10).",
- "- **Rejected or corrected coordinates:** **0** (none submitted; the pre-existing 187 coordinates passed bbox, partial-pair and precision-metadata checks with 0 rejections).",
+ "- **Rejected or corrected coordinates:** **0** (none submitted; the 187 coordinates present at finalisation — before QA1 and before accommodation — passed bbox, partial-pair and precision-metadata checks with 0 rejections. QA1 subsequently added 19 more, each with row-level provenance in `research/quality/geometry-fill-log.md`).",
  f"- **Still-unresolved count:** **{len(miss_coords)}** original work-list rows; {sum(x[3] for x in cov)} total deliberate blanks across the four master datasets (65 original rows = 22 activities + 35 events + 2 PAs + 6 facilities).",
  f"- Provenance log (`research/quality/geometry-fill-log.md`): **{'present, ' + str(len([l for l in geo_log.splitlines() if l.strip().startswith('|')])) + ' table lines' if geo_log_exists else 'NOT WRITTEN (QA1 hung, B10; no unverified coordinate accepted)'}**.",
  "- **Source URLs / endpoints used for newly filled rows:** none accepted without row-level provenance; the method order below is the documented protocol for the Phase 2 follow-up.",
