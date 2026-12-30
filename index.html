@@ -37,6 +37,8 @@ ul.docs li{break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--rule-h
 ul.docs a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
 ul.docs a:hover{border-color:var(--ink)}
 ul.docs code{font:12.5px/1 var(--mono);color:var(--ink-3);display:block;margin-top:2px}
+ul.docs .sep{color:var(--rule);padding:0 4px}
+pre.snippet{margin:12px 0 18px;padding:14px 16px;background:var(--paper-hi);border:1px solid var(--rule);border-radius:3px;overflow-x:auto;font:12.5px/1.7 var(--mono);color:var(--ink-2)}
 section{margin-top:46px}
 .foot{margin-top:56px;padding-top:18px;border-top:1px solid var(--ink);font-size:13.5px;color:var(--ink-2);max-width:70ch}
 .foot p{margin:0 0 9px}
@@ -62,6 +64,26 @@ section{margin-top:46px}
   </a>
 
   <section>
+    <h2>Use the data</h2>
+    <a class="map" href="data/uttarakhand-atlas.json">
+      <h3>Canonical JSON bundle</h3>
+      <p>Every core layer in one CORS-enabled file, with WGS84 coordinates, derived counts, source-commit provenance and license terms. No key, login or rate limit.</p>
+      <span class="go">Open the data bundle &rarr;</span>
+    </a>
+    <pre class="snippet"><code>const atlas = await fetch('https://swappy-ops.github.io/uttarakhand-atlas/data/uttarakhand-atlas.json').then(r =&gt; r.json());</code></pre>
+    <ul class="docs">
+      <li><a href="DATA.md">Public data guide</a><code>endpoints, quick start, checksums</code></li>
+      <li><a href="data/index.json">Machine-readable manifest</a><code>derived counts and SHA-256</code></li>
+      <li><a href="data/activities.csv">Activities</a><span class="sep">/</span><a href="data/activities.json">JSON</a><code>activity sites, 30 categories</code></li>
+      <li><a href="data/protected-areas.csv">Protected areas</a><span class="sep">/</span><a href="data/protected-areas.json">JSON</a><code>POINT centroids, provenance per row</code></li>
+      <li><a href="data/events.csv">Events</a><span class="sep">/</span><a href="data/events.json">JSON</a><code>statuses and source evidence</code></li>
+      <li><a href="data/accommodation.csv">Accommodation</a><code>includes owner contact fields</code></li>
+      <li><a href="data/boundaries.json">State and district outline</a><code>OpenStreetMap, ODbL</code></li>
+      <li><a href="LICENSE">License (CC BY 4.0)</a><span class="sep">/</span><a href="DATA-LICENSE.md">Data terms</a><code>free reuse with attribution</code></li>
+    </ul>
+  </section>
+
+  <section>
     <h2>Report and decisions</h2>
     <ul class="docs">
       <li><a href="FINAL-REPORT.md">Final report</a><code>section H figures and gaps</code></li>
@@ -73,12 +95,13 @@ section{margin-top:46px}
       <li><a href="research/sources/conflicts.md">Conflicts A1&ndash;A21</a><code>every contradiction found</code></li>
       <li><a href="research/schema/data-dictionary.md">Data dictionary</a><code>schema and controlled vocabularies</code></li>
       <li><a href="research/sources/phase-2-source-register.csv">Source register</a><code>214 distinct URLs, tiered</code></li>
-      <li><a href="research/final/FINAL_VERIFICATION_REPORT.md">Verification report</a><code>row-level audit</code></li>
+      <li><a href="final/FINAL_VERIFICATION_REPORT.md">Verification report</a><code>row-level audit</code></li>
     </ul>
   </section>
 
   <div class="foot">
     <p>Every count on this site is derived from the dataset at build time, never typed in.</p>
+    <p>Dataset licensed <a href="LICENSE">CC BY 4.0</a> for free reuse with attribution; see <a href="DATA-LICENSE.md">data license and terms</a>. Research only, provided as-is with no warranty.</p>
     <p>Boundary geometry &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ODbL. Basemap on the coverage sheet &copy; Esri, HERE, Garmin, FAO, NOAA, USGS, OpenStreetMap contributors.</p>
     <p>Records with no coordinate are left blank on purpose. No coordinate was ever invented, interpolated or substituted with a district HQ.</p>
   </div>

@@ -1,0 +1,14 @@
+district_code,district,division,hq_settlement,hq_lat,hq_lon,hq_coords_status,area_km2,notes
+DD,Dehradun,Garhwal,Dehradun,30.3165,78.0322,UNVERIFIED,3088,
+HAR,Haridwar,Garhwal,Haridwar,29.9457,78.1642,UNVERIFIED,2360,
+TGH,Tehri Garhwal,Garhwal,New Tehri,30.3825,78.4778,UNVERIFIED,4080,
+UKT,Uttarkashi,Garhwal,Uttarkashi,30.7268,78.4366,UNVERIFIED,7951,
+CHM,Chamoli,Garhwal,Gopeshwar,30.5667,79.3125,UNVERIFIED,7692,
+PAU,Pauri Garhwal,Garhwal,Pauri,30.1447,79.0069,UNVERIFIED,5438,
+RPR,Rudraprayag,Garhwal,Rudraprayag,30.2856,78.9608,UNVERIFIED,1896,notified 2000
+NAI,Nainital,Kumaon,Nainital,29.3803,79.4651,UNVERIFIED,3837,district HQ Nainital; Ramnagar sub-HQ
+ALM,Almora,Kumaon,Almora,29.6097,79.6505,UNVERIFIED,3090,
+PID,Pithoragarh,Kumaon,Pithoragarh,29.5942,80.2176,UNVERIFIED,7110,
+BGS,Bageshwar,Kumaon,Bageshwar,29.8625,79.7683,UNVERIFIED,1446,district 1997
+CPW,Champawat,Kumaon,Champawat,29.3646,79.9367,UNVERIFIED,762,district 2001
+USN,Udham Singh Nagar,Kumaon,Rudrapur,28.9929,79.0090,UNVERIFIED,2912,district 1995

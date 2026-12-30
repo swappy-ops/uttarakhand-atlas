@@ -1,0 +1,145 @@
+[
+  {
+    "district_code": "DD",
+    "district": "Dehradun",
+    "division": "Garhwal",
+    "hq_settlement": "Dehradun",
+    "hq_lat": "30.3165",
+    "hq_lon": "78.0322",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "3088",
+    "notes": ""
+  },
+  {
+    "district_code": "HAR",
+    "district": "Haridwar",
+    "division": "Garhwal",
+    "hq_settlement": "Haridwar",
+    "hq_lat": "29.9457",
+    "hq_lon": "78.1642",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "2360",
+    "notes": ""
+  },
+  {
+    "district_code": "TGH",
+    "district": "Tehri Garhwal",
+    "division": "Garhwal",
+    "hq_settlement": "New Tehri",
+    "hq_lat": "30.3825",
+    "hq_lon": "78.4778",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "4080",
+    "notes": ""
+  },
+  {
+    "district_code": "UKT",
+    "district": "Uttarkashi",
+    "division": "Garhwal",
+    "hq_settlement": "Uttarkashi",
+    "hq_lat": "30.7268",
+    "hq_lon": "78.4366",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "7951",
+    "notes": ""
+  },
+  {
+    "district_code": "CHM",
+    "district": "Chamoli",
+    "division": "Garhwal",
+    "hq_settlement": "Gopeshwar",
+    "hq_lat": "30.5667",
+    "hq_lon": "79.3125",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "7692",
+    "notes": ""
+  },
+  {
+    "district_code": "PAU",
+    "district": "Pauri Garhwal",
+    "division": "Garhwal",
+    "hq_settlement": "Pauri",
+    "hq_lat": "30.1447",
+    "hq_lon": "79.0069",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "5438",
+    "notes": ""
+  },
+  {
+    "district_code": "RPR",
+    "district": "Rudraprayag",
+    "division": "Garhwal",
+    "hq_settlement": "Rudraprayag",
+    "hq_lat": "30.2856",
+    "hq_lon": "78.9608",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "1896",
+    "notes": "notified 2000"
+  },
+  {
+    "district_code": "NAI",
+    "district": "Nainital",
+    "division": "Kumaon",
+    "hq_settlement": "Nainital",
+    "hq_lat": "29.3803",
+    "hq_lon": "79.4651",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "3837",
+    "notes": "district HQ Nainital; Ramnagar sub-HQ"
+  },
+  {
+    "district_code": "ALM",
+    "district": "Almora",
+    "division": "Kumaon",
+    "hq_settlement": "Almora",
+    "hq_lat": "29.6097",
+    "hq_lon": "79.6505",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "3090",
+    "notes": ""
+  },
+  {
+    "district_code": "PID",
+    "district": "Pithoragarh",
+    "division": "Kumaon",
+    "hq_settlement": "Pithoragarh",
+    "hq_lat": "29.5942",
+    "hq_lon": "80.2176",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "7110",
+    "notes": ""
+  },
+  {
+    "district_code": "BGS",
+    "district": "Bageshwar",
+    "division": "Kumaon",
+    "hq_settlement": "Bageshwar",
+    "hq_lat": "29.8625",
+    "hq_lon": "79.7683",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "1446",
+    "notes": "district 1997"
+  },
+  {
+    "district_code": "CPW",
+    "district": "Champawat",
+    "division": "Kumaon",
+    "hq_settlement": "Champawat",
+    "hq_lat": "29.3646",
+    "hq_lon": "79.9367",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "762",
+    "notes": "district 2001"
+  },
+  {
+    "district_code": "USN",
+    "district": "Udham Singh Nagar",
+    "division": "Kumaon",
+    "hq_settlement": "Rudrapur",
+    "hq_lat": "28.9929",
+    "hq_lon": "79.0090",
+    "hq_coords_status": "UNVERIFIED",
+    "area_km2": "2912",
+    "notes": "district 1995"
+  }
+]

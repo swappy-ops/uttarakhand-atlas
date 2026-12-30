@@ -38,7 +38,7 @@ Generated 2026-12-28. Research-only phase; no website, map UI or directory was b
 - Events with no recurrence pattern recorded: **30**
 - Recurring-event projection rows: **49** (recurring-garhwal 16 + recurring-kumaon 33)
 - Unconfirmed projection rows: **63** (unconfirmed-garhwal 23 + unconfirmed-kumaon 40)
-- Recurring events without a confirmed upcoming date: all **%d** RECURRING rows — D5 forbids inventing a next date, and none carries an organiser-confirmed next edition
+- Recurring events without a confirmed upcoming date: all **42** RECURRING rows — D5 forbids inventing a next date, and none carries an organiser-confirmed next edition
 - Announced but dateless: Nanda Devi Raj Jat Yatra (full 12-year cycle from Nauti) (MEDIUM)
 
 ## Accommodation
@@ -58,7 +58,7 @@ Generated 2026-12-28. Research-only phase; no website, map UI or directory was b
 - safari zones: **no coordinate column** in this dataset (21 rows inherit position from their parent record)
 - accommodation with coordinates: **1638 / 1646** (100%)
 - No official protected-area polygon exists in any open source (WDPA gated, BLOCKERS B4) — all 21 PA rows are POINT centroids with `geometry_source` stated
-- Rows with deliberately blank coordinates: **%d** (quality/missing-coordinates.csv) — never invented
+- Rows with deliberately blank coordinates: **46** (quality/missing-coordinates.csv) — never invented
 
 ## Evidence and quality
 - Distinct sources registered: **886** (sources/phase-2-source-register.csv, SRC-001..SRC-886)
